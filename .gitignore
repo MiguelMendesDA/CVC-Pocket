@@ -1,0 +1,7 @@
+private-source/
+dist/
+node_modules/
+.DS_Store
+*.tsbuildinfo
+test-results/
+playwright-report/
