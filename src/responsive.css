@@ -1,6 +1,7 @@
 body,button,input,select,textarea,nav button,.brand b,.hero h1,.content h2,.card b{font-family:'Inter Variable',system-ui,sans-serif}
 body{-webkit-font-smoothing:antialiased;font-optical-sizing:auto}
 .hero h1{letter-spacing:-.045em;font-weight:750}.content h1,.content h2{letter-spacing:-.035em}.brand b{letter-spacing:-.035em}.card b{font-size:14px;font-weight:650}.card small{font-size:12px;line-height:1.55}.hero p{font-size:15px}.art{pointer-events:none}.mobile-header{display:none}
+.review-badge{display:inline-block;background:#fff0d6;color:#805719;border:1px solid #e6c889;border-radius:999px;padding:5px 10px;font-size:11px;font-weight:700;letter-spacing:.04em}
 @media(max-width:900px){
  .app>aside{display:none}.app .content{margin-left:0;width:100%;padding:calc(90px + env(safe-area-inset-top)) 24px 24px;min-width:0}
  .mobile-header{display:flex;align-items:center;justify-content:space-between;position:fixed;inset:0 0 auto;z-index:20;background:var(--card);color:var(--ink);border-bottom:1px solid #6f9c8d33;padding:calc(12px + env(safe-area-inset-top)) 20px 12px;box-shadow:0 4px 20px #103b4308}

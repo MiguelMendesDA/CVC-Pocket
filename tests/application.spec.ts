@@ -34,3 +34,10 @@ test('mobile menu has readable labels and closes after navigation and Escape',as
  await page.evaluate(()=>document.fonts.ready);
  expect(await page.evaluate(()=>document.fonts.check('16px "Inter Variable"'))).toBe(true);
 });
+test('review mode exposes draft topics with their status',async({page})=>{
+ await page.goto('/#Manutenção');
+ await expect(page.getByRole('button',{name:'Higiene das mãos'})).toBeVisible();
+ await page.getByRole('button',{name:'Higiene das mãos'}).click();
+ await expect(page.getByText('RASCUNHO · PENDENTE DE REVISÃO CLÍNICA')).toBeVisible();
+ await expect(page.getByText('Consulta detalhada e fundamentação')).toBeVisible();
+});

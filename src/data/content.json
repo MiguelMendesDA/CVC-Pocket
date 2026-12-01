@@ -1,1 +1,2023 @@
-[]
+[
+  {
+    "id": "A-01",
+    "title": "Fundamentos",
+    "category": "Conhecer os acessos",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "A-02",
+    "title": "Anatomia vascular",
+    "category": "Conhecer os acessos",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "A-03",
+    "title": "Posicionamento da extremidade",
+    "category": "Conhecer os acessos",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "A-04",
+    "title": "Seleção do dispositivo",
+    "category": "Conhecer os acessos",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "A-05",
+    "title": "Cateter não tunelizado",
+    "category": "Conhecer os acessos",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "A-06",
+    "title": "Hickman e Broviac",
+    "category": "Conhecer os acessos",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "A-07",
+    "title": "Reservatórios implantáveis",
+    "category": "Conhecer os acessos",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "A-08",
+    "title": "Agulhas não cortantes",
+    "category": "Conhecer os acessos",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "A-09",
+    "title": "PICC",
+    "category": "Conhecer os acessos",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "A-10",
+    "title": "Materiais",
+    "category": "Conhecer os acessos",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "A-11",
+    "title": "Calibre e número de lúmens",
+    "category": "Conhecer os acessos",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "id": "A-12",
+    "title": "Escolha do dispositivo em oncologia pediátrica",
+    "category": "Conhecer os acessos",
+    "summary": "A escolha deve considerar os riscos e as necessidades concretas do tratamento.",
+    "details": [
+      "Uma revisão sistemática publicada em 2024 descreveu complicações e falhas prematuras em dispositivos usados em crianças com cancro.",
+      "As comparações entre dispositivos são condicionadas pelos estudos disponíveis. A revisão identifica insuficiência de evidência para orientar definitivamente a seleção, incluindo o papel dos PICC."
+    ],
+    "precautions": [
+      "Não transformar frequências agregadas em previsão individual nem em preferência universal por um dispositivo."
+    ],
+    "references": [
+      {
+        "title": "Revisão sistemática e meta-análise, 2024",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11405478/",
+        "accessed": "2026-12-01"
+      }
+    ],
+    "reviewOnly": true
+  },
+  {
+    "id": "B-01",
+    "title": "Higiene das mãos",
+    "category": "Manutenção",
+    "summary": "Higienizar as mãos nos momentos indicados durante os cuidados ao CVC.",
+    "details": [
+      "A OMS inclui inserção, manutenção, acesso, substituição e remoção. A formação deve abranger os cinco momentos e a técnica de higiene."
+    ],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria: adequação clínica individual por validar"
+    ],
+    "precautions": [
+      "A escolha do produto e as precauções cutâneas requerem contextualização."
+    ],
+    "references": [
+      {
+        "title": "OMS: CVC, recomendações e boas práticas, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "accessed": "2026-12-01"
+      }
+    ],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": true,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "B-02",
+    "title": "Superfícies de trabalho",
+    "category": "Manutenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "B-03",
+    "title": "Técnica assética sem toque",
+    "category": "Manutenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "B-04",
+    "title": "Manipulação",
+    "category": "Manutenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "B-05",
+    "title": "Avaliação diária",
+    "category": "Manutenção",
+    "summary": "Inspecionar diariamente o local de inserção.",
+    "details": [
+      "Procurar rubor, edema, dor e secreções. A necessidade de manter o dispositivo deve ser reavaliada."
+    ],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria: adequação clínica individual por validar"
+    ],
+    "precautions": [
+      "A decisão de remoção exige avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "OMS: CVC, recomendações e boas práticas, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "accessed": "2026-12-01"
+      }
+    ],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": true,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "B-06",
+    "title": "Limpeza e antissepsia",
+    "category": "Manutenção",
+    "summary": "A limpeza com soro não substitui uma estratégia antisséptica validada.",
+    "details": [
+      "O CDC descreve alternativas à cloro-hexidina quando contraindicada, incluindo soluções iodadas ou álcool a 70%."
+    ],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria: adequação clínica individual por validar"
+    ],
+    "precautions": [
+      "Escolher segundo idade, tolerância, contraindicações e instruções do produto. Não assumir uma alternativa universal em neonatos."
+    ],
+    "references": [
+      {
+        "title": "CDC: recomendações de 2011, página atualizada em 2024",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": true,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "B-07",
+    "title": "Penso com compressa",
+    "category": "Periodicidades",
+    "summary": "Distinguir tipo de penso e tipo de cateter.",
+    "details": [
+      "O CDC indica mudança a cada dois dias para compressa em CVC de curta duração."
+    ],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria: adequação clínica individual por validar"
+    ],
+    "precautions": [
+      "Esta referência não autoriza extrapolação para todos os acessos. Penso húmido, solto ou sujo exige avaliação e substituição."
+    ],
+    "references": [
+      {
+        "title": "CDC: recomendações de 2011, página atualizada em 2024",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": true,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "B-08",
+    "title": "Integridade do penso",
+    "category": "Manutenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "B-09",
+    "title": "Conectores",
+    "category": "Manutenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "B-10",
+    "title": "Torneiras de três vias",
+    "category": "Manutenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "B-11",
+    "title": "Sistemas fechados",
+    "category": "Manutenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "B-12",
+    "title": "Desinfeção de conectores",
+    "category": "Manutenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "B-13",
+    "title": "Dispositivos de perfusão",
+    "category": "Manutenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "B-14",
+    "title": "Flushing",
+    "category": "Manutenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "B-15",
+    "title": "Push-pause",
+    "category": "Manutenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "B-16",
+    "title": "Locking",
+    "category": "Manutenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "B-17",
+    "title": "Salinização",
+    "category": "Manutenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "B-18",
+    "title": "Heparinização",
+    "category": "Manutenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "B-19",
+    "title": "Clampagem",
+    "category": "Manutenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "B-20",
+    "title": "Colheita sanguínea",
+    "category": "Manutenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "B-21",
+    "title": "Hemoculturas",
+    "category": "Manutenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "B-22",
+    "title": "Transfusão",
+    "category": "Manutenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "B-23",
+    "title": "Nutrição parentérica",
+    "category": "Manutenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "B-24",
+    "title": "Punção e despunção de reservatório",
+    "category": "Manutenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "B-25",
+    "title": "Suturas e fixação",
+    "category": "Manutenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "B-26",
+    "title": "Manutenção periódica",
+    "category": "Manutenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "B-27",
+    "title": "Alta e domicílio",
+    "category": "Manutenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "C-01",
+    "title": "Infeções da corrente sanguínea",
+    "category": "Prevenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "C-02",
+    "title": "Fatores de risco",
+    "category": "Prevenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "C-03",
+    "title": "Imunossupressão",
+    "category": "Prevenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "C-04",
+    "title": "Neutropenia",
+    "category": "Prevenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "id": "C-05",
+    "title": "Vias de contaminação",
+    "category": "Prevenção",
+    "summary": "Os microrganismos podem alcançar o cateter por diferentes vias.",
+    "details": [
+      "A migração desde a pele pode ocorrer ao longo da superfície externa. A contaminação do conector pode permitir a entrada no lúmen.",
+      "Também são descritas disseminação hematogénica de outro foco e contaminação do fluido administrado."
+    ],
+    "precautions": [
+      "O tempo de permanência não identifica isoladamente a via de contaminação."
+    ],
+    "references": [
+      {
+        "title": "CDC — Patogénese",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infection/pathogenesis.html",
+        "accessed": "2026-12-01"
+      }
+    ],
+    "reviewOnly": true
+  },
+  {
+    "id": "C-06",
+    "title": "Contaminação extraluminal",
+    "category": "Prevenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "C-07",
+    "title": "Biofilme",
+    "category": "Prevenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "C-08",
+    "title": "Persistência da infeção",
+    "category": "Prevenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "C-09",
+    "title": "Bundles",
+    "category": "Prevenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "C-10",
+    "title": "Necessidade diária",
+    "category": "Prevenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "C-11",
+    "title": "Sinais de alerta",
+    "category": "Prevenção",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "id": "C-12",
+    "title": "CLABSI e CRBSI",
+    "category": "Prevenção",
+    "summary": "Vigilância epidemiológica e diagnóstico clínico respondem a perguntas diferentes.",
+    "details": [
+      "CLABSI é uma definição de vigilância. CRBSI é uma definição clínica que procura demonstrar o cateter como origem da infeção através de critérios laboratoriais específicos.",
+      "Uma classificação de vigilância não demonstra, por si só, a origem clínica da infeção."
+    ],
+    "precautions": [
+      "Consultar a versão aplicável do manual de vigilância. Não usar a classificação isolada para orientar tratamento."
+    ],
+    "references": [
+      {
+        "title": "CDC — Terminologia e estimativas de risco",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infection/terminology-estimates-of-risk.html",
+        "accessed": "2026-12-01"
+      }
+    ],
+    "flashcards": [
+      {
+        "front": "CLABSI demonstra que o cateter causou a infeção?",
+        "back": "Não. É uma classificação de vigilância; a atribuição clínica exige avaliação própria."
+      }
+    ],
+    "questions": [
+      {
+        "id": "clabsi-1",
+        "kind": "mito",
+        "prompt": "CLABSI e CRBSI são termos intercambiáveis?",
+        "options": [
+          "Sim",
+          "Não"
+        ],
+        "correct": 1,
+        "explanation": "CLABSI serve a vigilância e CRBSI a avaliação clínica da origem da infeção."
+      }
+    ],
+    "reviewOnly": true
+  },
+  {
+    "id": "D-01",
+    "title": "Infeção",
+    "category": "Complicações",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "D-02",
+    "title": "Obstrução parcial e total",
+    "category": "Complicações",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "D-03",
+    "title": "Obstrução mecânica",
+    "category": "Complicações",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "D-04",
+    "title": "Precipitação",
+    "category": "Complicações",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "D-05",
+    "title": "Obstrução trombótica",
+    "category": "Complicações",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "D-06",
+    "title": "Bainha de fibrina",
+    "category": "Complicações",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "D-07",
+    "title": "Trombose venosa",
+    "category": "Complicações",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "D-08",
+    "title": "Flebite",
+    "category": "Complicações",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "D-09",
+    "title": "Infiltração",
+    "category": "Complicações",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "D-10",
+    "title": "Extravasamento",
+    "category": "Complicações",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "D-11",
+    "title": "Rutura e fratura",
+    "category": "Complicações",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "D-12",
+    "title": "Pinch-off",
+    "category": "Complicações",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "D-13",
+    "title": "Migração",
+    "category": "Complicações",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "D-14",
+    "title": "Embolia gasosa",
+    "category": "Complicações",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "E-01",
+    "title": "Diagnóstico diferencial",
+    "category": "Obstrução",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "E-02",
+    "title": "Permeabilidade",
+    "category": "Obstrução",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "E-03",
+    "title": "Alteplase: indicação",
+    "category": "Obstrução",
+    "summary": "A alteplase destina-se à oclusão trombótica, após avaliação de outras causas.",
+    "details": [
+      "O SmPC britânico descreve avaliações aos 30 e 120 minutos. Não valida uma regra geral de permanência até 72 horas."
+    ],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria: adequação clínica individual por validar"
+    ],
+    "precautions": [
+      "Confirmar apresentação e RCM aplicável em Portugal. Não forçar pressão ou sucção. Avaliar risco hemorrágico e infeção."
+    ],
+    "references": [
+      {
+        "title": "Actilyse Cathflo 2 mg: SmPC britânico, setembro 2024",
+        "url": "https://www.medicines.org.uk/emc/product/4617/smpc",
+        "accessed": "2026-12-01"
+      }
+    ],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": true,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "E-04",
+    "title": "Pressão negativa",
+    "category": "Obstrução",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "E-05",
+    "title": "Estabilidade da alteplase",
+    "category": "Obstrução",
+    "summary": "Distinguir estabilidade físico-química de segurança microbiológica.",
+    "details": [
+      "O SmPC britânico refere estabilidade de 24 horas a 2–8 °C e 8 horas a 25 °C, mas recomenda utilização imediata do ponto de vista microbiológico."
+    ],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria: adequação clínica individual por validar"
+    ],
+    "precautions": [
+      "Não converter estabilidade em autorização de reutilização. RCM português ainda não confirmado."
+    ],
+    "references": [
+      {
+        "title": "Actilyse Cathflo 2 mg: SmPC britânico, setembro 2024",
+        "url": "https://www.medicines.org.uk/emc/product/4617/smpc",
+        "accessed": "2026-12-01"
+      }
+    ],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": true,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "E-06",
+    "title": "Tempos de atuação",
+    "category": "Obstrução",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "E-07",
+    "title": "Avaliação após desobstrução",
+    "category": "Obstrução",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "E-08",
+    "title": "População pediátrica",
+    "category": "Obstrução",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "E-09",
+    "title": "Volumes internos",
+    "category": "Obstrução",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "E-10",
+    "title": "Escalada médica",
+    "category": "Obstrução",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "F-01",
+    "title": "Não tunelizados",
+    "category": "Dispositivos",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "F-02",
+    "title": "Hickman",
+    "category": "Dispositivos",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "F-03",
+    "title": "Reservatórios",
+    "category": "Dispositivos",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "F-04",
+    "title": "PICC",
+    "category": "Dispositivos",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "F-05",
+    "title": "Agulhas não cortantes",
+    "category": "Dispositivos",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "F-06",
+    "title": "Conectores sem agulha",
+    "category": "Dispositivos",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "F-07",
+    "title": "Torneiras",
+    "category": "Dispositivos",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  },
+  {
+    "id": "F-08",
+    "title": "Prolongadores",
+    "category": "Dispositivos",
+    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
+    "details": [],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria oncológica"
+    ],
+    "precautions": [],
+    "references": [],
+    "reviewedAt": null,
+    "version": "0.1.0",
+    "validation": "pendente-de-revisao-clinica",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": false,
+    "publication": false,
+    "clinicalApproval": null,
+    "reviewOnly": true
+  }
+]

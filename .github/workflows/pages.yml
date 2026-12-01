@@ -7,8 +7,8 @@ on:
         required: true
         type: boolean
         default: false
-      interface_only:
-        description: Publish interface only (requires empty clinical content)
+      review_mode:
+        description: Publish the 83 draft topics for review, clearly marked as unvalidated
         required: true
         type: boolean
         default: true
@@ -30,9 +30,9 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - if: inputs.interface_only
-        run: node scripts/check-release.mjs --interface-only
-      - if: ${{ !inputs.interface_only }}
+      - if: inputs.review_mode
+        run: node scripts/check-release.mjs --review-content
+      - if: ${{ !inputs.review_mode }}
         run: node scripts/check-release.mjs
       - run: npm run build -- --mode github-pages
       - run: node scripts/check-public-content.mjs

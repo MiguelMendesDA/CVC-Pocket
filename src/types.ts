@@ -1,4 +1,5 @@
 export interface Recommendation {
+ reviewOnly?:boolean;
  id:string; title:string; category:string; summary:string; details:string[];
  catheterTypes:string[]; population:string[]; precautions:string[];
  references:{title:string;url:string;accessed:string}[];

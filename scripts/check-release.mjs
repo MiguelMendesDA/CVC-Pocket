@@ -1,5 +1,10 @@
 import {readFileSync} from 'node:fs';
 const content=JSON.parse(readFileSync('src/data/content.json','utf8'));
+if(process.argv.includes('--review-content')){
+ if(!content.length||content.some(item=>item.reviewOnly!==true||item.validation!=='pendente-de-revisao-clinica'||item.publication!==false))throw Error('Review release must contain only explicitly marked draft content.');
+ console.log('Review release: draft content only; clinical publication remains blocked.');
+ process.exit(0);
+}
 if(process.argv.includes('--interface-only')){
  if(content.length)throw Error('Interface-only publication requires an empty clinical dataset.');
  console.log('Interface-only release: no clinical recommendations included.');
