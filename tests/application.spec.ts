@@ -21,3 +21,16 @@ test('mobile layout fits viewport',async({page})=>{
  await page.setViewportSize({width:390,height:844});await page.goto('/');
  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(390);
 });
+test('mobile menu has readable labels and closes after navigation and Escape',async({page})=>{
+ await page.setViewportSize({width:390,height:844});await page.goto('/');
+ const menu=page.locator('.mobile-menu');
+ await menu.locator('summary').click();
+ const target=page.getByRole('navigation',{name:'Navegação móvel'}).getByRole('button',{name:'Conhecer os acessos',exact:true});
+ await expect(target).toBeVisible();expect(await target.evaluate(el=>parseFloat(getComputedStyle(el).fontSize))).toBeGreaterThanOrEqual(14);
+ await target.click();await expect(page.getByRole('heading',{name:'Conhecer os acessos',exact:true})).toBeVisible();
+ await expect(menu).not.toHaveAttribute('open','');
+ await menu.locator('summary').click();await page.keyboard.press('Escape');await expect(menu).not.toHaveAttribute('open','');
+ await expect(menu.locator('summary')).toBeFocused();
+ await page.evaluate(()=>document.fonts.ready);
+ expect(await page.evaluate(()=>document.fonts.check('16px "Inter Variable"'))).toBe(true);
+});
