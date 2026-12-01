@@ -7,11 +7,6 @@ on:
         required: true
         type: boolean
         default: false
-      educational_mode:
-        description: Publish the 83 educational topics as working material
-        required: true
-        type: boolean
-        default: true
 permissions:
   contents: read
   pages: write
@@ -30,10 +25,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - if: inputs.educational_mode
-        run: node scripts/check-release.mjs --educational-content
-      - if: ${{ !inputs.educational_mode }}
-        run: node scripts/check-release.mjs
+      - run: node scripts/check-release.mjs --final-educational
       - run: npm run build -- --mode github-pages
       - run: node scripts/check-public-content.mjs
       - uses: actions/configure-pages@v5

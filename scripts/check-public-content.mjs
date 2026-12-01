@@ -8,7 +8,11 @@ const walk=p=>readdirSync(p,{withFileTypes:true}).flatMap(e=>excluded.has(e.name
 export function auditRecord(item){
  if(!item.id||!item.title||!item.summary||!item.category||!Array.isArray(item.details)||!Array.isArray(item.references))throw Error('Incomplete content record');
  if(item.reviewOnly===true){if(item.validation!=='pendente-de-revisao-clinica'||item.publication!==false)throw Error('Invalid review-only content');return;}
- if(item.validation==='rascunho'&&item.publication===true){for(const ref of item.references)if(!/^https:\/\//.test(ref.url)||!ref.title||!ref.accessed)throw Error('Invalid educational reference');return;}
+ if(item.validation==='final-educativo'&&item.publication===true){
+  if(!item.details.length||item.version!=='1.0.0')throw Error('Incomplete final educational record');
+  for(const ref of item.references)if(!/^https:\/\//.test(ref.url)||!ref.title||!ref.accessed)throw Error('Invalid educational reference');
+  return;
+ }
  if(item.validation!=='revisto-clinicamente'||item.publication!==true)throw Error('Unauthorized clinical record');
  if(!item.clinicalApproval?.reviewer||!item.clinicalApproval?.date||item.clinicalApproval.version!==item.version)throw Error('Missing explicit clinical approval');
  for(const ref of item.references)if(!/^https:\/\//.test(ref.url)||!ref.title||!ref.accessed)throw Error('Invalid scientific reference');

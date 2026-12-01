@@ -4,7 +4,7 @@ export interface Recommendation {
  catheterTypes:string[]; population:string[]; precautions:string[];
  references:{title:string;url:string;accessed:string}[];
  reviewedAt:string|null; version:string;
- validation:'rascunho'|'pendente-de-revisao-clinica'|'revisto-clinicamente';
+ validation:'final-educativo'|'rascunho'|'pendente-de-revisao-clinica'|'revisto-clinicamente';
  institutionalProtocol:boolean; manufacturerInstructions:boolean; publication:boolean;
  clinicalApproval:{reviewer:string;date:string;version:string}|null;
  checklist?:{moment:string;items:{id:string;text:string;rationale:string}[]}[];

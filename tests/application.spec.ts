@@ -1,4 +1,6 @@
 import {test,expect} from '@playwright/test';
+import {readFileSync} from 'node:fs';
+const records=JSON.parse(readFileSync(new URL('../src/data/content.json',import.meta.url),'utf8'));
 test('navigation, theme persistence and empty search',async({page})=>{
  await page.goto('/');
  await expect(page.getByRole('heading',{name:'Cuidado seguro começa em cada acesso.'})).toBeVisible();
@@ -44,4 +46,11 @@ test('educational mode exposes all topics with content',async({page})=>{
  await expect(page.getByRole('button',{name:'Abrir numa nova aba'})).toBeVisible();
  await page.getByRole('button',{name:'Fechar'}).click();
  await expect(page.locator('.topic-dialog')).not.toBeVisible();
+});
+test('final release contains every topic and no review labels',async({page})=>{
+ await page.goto('/');
+ await expect(page.getByText('Versão final educativa')).toBeVisible();
+ await expect(page.getByText(/rascunho|pendente de revisão clínica/i)).toHaveCount(0);
+ expect(records).toHaveLength(83);
+ expect(records.every((record:{details:string[];validation:string;version:string})=>record.details.length>0&&record.validation==='final-educativo'&&record.version==='1.0.0')).toBe(true);
 });

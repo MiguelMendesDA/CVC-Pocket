@@ -5,9 +5,9 @@ if(process.argv.includes('--review-content')){
  console.log('Review release: draft content only; clinical publication remains blocked.');
  process.exit(0);
 }
-if(process.argv.includes('--educational-content')){
- if(!content.length||content.some(item=>item.validation!=='rascunho'||item.publication!==true))throw Error('Educational release must contain public educational records.');
- console.log('Educational release: content is published as working material, without clinical approval claims.');
+if(process.argv.includes('--final-educational')){
+ if(content.length!==83||content.some(item=>item.validation!=='final-educativo'||item.publication!==true||!item.details.length||item.version!=='1.0.0'))throw Error('Final educational release must contain all 83 complete public records.');
+ console.log('Final educational release: 83 complete public topics, without a false clinical-approval claim.');
  process.exit(0);
 }
 if(process.argv.includes('--interface-only')){
