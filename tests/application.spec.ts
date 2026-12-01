@@ -65,3 +65,11 @@ test('all 83 chapters render their specific text and references',async({page})=>
   await expect(article).not.toContainText(/manual fornecido|de acordo com o fabricante|texto ainda por redigir/i);
  }
 });
+test('changing section closes a topic carried in the URL',async({page})=>{
+ await page.goto('/?section=Conhecer%20os%20acessos&topic=A-12');
+ await expect(page.locator('.topic-dialog')).toBeVisible();
+ await page.getByRole('navigation').getByRole('button',{name:'Manutenção',exact:true}).click();
+ await expect(page.locator('.topic-dialog')).not.toBeVisible();
+ await page.locator('button.card').filter({hasText:'Higiene das mãos'}).first().click();
+ await expect(page.locator('.topic-content h2')).toHaveText('Higiene das mãos');
+});

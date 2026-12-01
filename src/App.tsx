@@ -14,7 +14,7 @@ export default function App(){
  const [query,setQuery]=useState('');const [detail,setDetail]=useState<string|null>(initialParams.get('topic'));
  useEffect(()=>{const update=()=>{const params=new URLSearchParams(location.search);setPage(params.get('section')||decodeURIComponent(location.hash.slice(1))||'Início');setDetail(params.get('topic'));setQuery('')};addEventListener('hashchange',update);return()=>removeEventListener('hashchange',update)},[]);
  useEffect(()=>{try{localStorage.setItem('cvc-theme',dark?'dark':'light')}catch{}},[dark]);
- const go=(p:string)=>{location.hash=encodeURIComponent(p)};
+ const go=(p:string)=>{setDetail(null);const url=new URL(location.href);url.searchParams.delete('topic');url.searchParams.delete('section');history.replaceState(null,'',url.pathname+(url.search?'?'+url.searchParams.toString():'')+url.hash);location.hash=encodeURIComponent(p)};
  const openNewTab=()=>{if(!selected)return;const url=new URL(location.href);url.searchParams.set('section',page);url.searchParams.set('topic',selected.id);url.hash='';window.open(url.toString(),'_blank','noopener,noreferrer')};
  const matching=content.filter(r=>(page==='Início'||r.category===page)&&[r.title,r.summary,...r.catheterTypes].join(' ').toLocaleLowerCase('pt').includes(query.toLocaleLowerCase('pt')));
  const selected=matching.find(r=>r.id===detail);
