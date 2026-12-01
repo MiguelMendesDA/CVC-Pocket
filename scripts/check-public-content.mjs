@@ -9,7 +9,8 @@ export function auditRecord(item){
  if(!item.id||!item.title||!item.summary||!item.category||!Array.isArray(item.details)||!Array.isArray(item.references))throw Error('Incomplete content record');
  if(item.reviewOnly===true){if(item.validation!=='pendente-de-revisao-clinica'||item.publication!==false)throw Error('Invalid review-only content');return;}
  if(item.validation==='final-educativo'&&item.publication===true){
-  if(!item.details.length||item.version!=='1.0.0')throw Error('Incomplete final educational record');
+  if(item.details.length<3||!/^\d+\.\d+\.\d+$/.test(item.version))throw Error('Incomplete educational record');
+  if(/manual fornecido|o manual|de acordo com o fabricante|texto ainda por redigir/i.test([item.summary,...item.details].join(' ')))throw Error('Generic placeholder text: '+item.id);
   for(const ref of item.references)if(!/^https:\/\//.test(ref.url)||!ref.title||!ref.accessed)throw Error('Invalid educational reference');
   return;
  }

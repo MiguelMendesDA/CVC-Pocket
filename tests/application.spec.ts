@@ -41,7 +41,7 @@ test('educational mode exposes all topics with content',async({page})=>{
  const hygiene=page.locator('button.card').filter({hasText:'Higiene das mãos'}).first();
  await expect(hygiene).toBeVisible();
  await hygiene.click();
- await expect(page.getByText('A OMS inclui inserção, manutenção, acesso, substituição e remoção. A formação deve abranger os cinco momentos e a técnica de higiene.')).toBeVisible();
+ await expect(page.locator('.topic-content').getByText(/Fundamentação — as mãos transportam/)).toBeVisible();
  await expect(page.locator('.topic-dialog')).toBeVisible();
  await expect(page.getByRole('button',{name:'Abrir numa nova aba'})).toBeVisible();
  await page.getByRole('button',{name:'Fechar'}).click();
@@ -52,5 +52,16 @@ test('final release contains every topic and no review labels',async({page})=>{
  await expect(page.getByText('Versão final educativa')).toBeVisible();
  await expect(page.getByText(/rascunho|pendente de revisão clínica/i)).toHaveCount(0);
  expect(records).toHaveLength(83);
- expect(records.every((record:{details:string[];validation:string;version:string})=>record.details.length>0&&record.validation==='final-educativo'&&record.version==='1.0.0')).toBe(true);
+ expect(records.every((record:{details:string[];validation:string;version:string})=>record.details.length>=3&&record.validation==='final-educativo'&&record.version==='1.1.0')).toBe(true);
+});
+test('all 83 chapters render their specific text and references',async({page})=>{
+ test.setTimeout(120000);
+ for(const record of records){
+  await page.goto('/?section='+encodeURIComponent(record.category)+'&topic='+record.id);
+  const article=page.locator('.topic-content');
+  await expect(article.getByRole('heading',{name:record.title,exact:true})).toBeVisible();
+  await expect(article.getByText(record.details[0],{exact:true})).toBeVisible();
+  expect(await article.locator('a').count()).toBe(record.references.length);
+  await expect(article).not.toContainText(/manual fornecido|de acordo com o fabricante|texto ainda por redigir/i);
+ }
 });

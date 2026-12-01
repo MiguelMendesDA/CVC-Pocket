@@ -3,7 +3,7 @@ export interface Recommendation {
  id:string; title:string; category:string; summary:string; details:string[];
  catheterTypes:string[]; population:string[]; precautions:string[];
  references:{title:string;url:string;accessed:string}[];
- reviewedAt:string|null; version:string;
+ reviewedAt:string|null; version:string; evidenceCheckedAt?:string;
  validation:'final-educativo'|'rascunho'|'pendente-de-revisao-clinica'|'revisto-clinicamente';
  institutionalProtocol:boolean; manufacturerInstructions:boolean; publication:boolean;
  clinicalApproval:{reviewer:string;date:string;version:string}|null;

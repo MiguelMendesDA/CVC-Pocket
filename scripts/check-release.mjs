@@ -6,7 +6,7 @@ if(process.argv.includes('--review-content')){
  process.exit(0);
 }
 if(process.argv.includes('--final-educational')){
- if(content.length!==83||content.some(item=>item.validation!=='final-educativo'||item.publication!==true||!item.details.length||item.version!=='1.0.0'))throw Error('Final educational release must contain all 83 complete public records.');
+ if(content.length!==83||content.some(item=>item.validation!=='final-educativo'||item.publication!==true||item.details.length<3||!/^\d+\.\d+\.\d+$/.test(item.version)))throw Error('Educational release must contain all 83 authored public records.');
  console.log('Final educational release: 83 complete public topics, without a false clinical-approval claim.');
  process.exit(0);
 }
