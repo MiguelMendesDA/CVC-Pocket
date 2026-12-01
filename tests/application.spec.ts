@@ -43,7 +43,7 @@ test('educational mode exposes all topics with content',async({page})=>{
  await hygiene.click();
  await expect(page.locator('.topic-content').getByText(/Fundamentação — as mãos transportam/)).toBeVisible();
  await expect(page.locator('.topic-dialog')).toBeVisible();
- await expect(page.getByRole('button',{name:'Abrir numa nova aba'})).toBeVisible();
+ await expect(page.getByRole('button',{name:'Abrir numa nova aba'})).toHaveCount(0);
  await page.getByRole('button',{name:'Fechar'}).click();
  await expect(page.locator('.topic-dialog')).not.toBeVisible();
 });
