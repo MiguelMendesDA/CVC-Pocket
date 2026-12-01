@@ -1,4 +1,4 @@
-name: Publish approved release
+name: Publish CVC Pocket
 on:
   workflow_dispatch:
     inputs:
@@ -7,6 +7,11 @@ on:
         required: true
         type: boolean
         default: false
+      interface_only:
+        description: Publish interface only (requires empty clinical content)
+        required: true
+        type: boolean
+        default: true
 permissions:
   contents: read
   pages: write
@@ -25,8 +30,12 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: node scripts/check-release.mjs
+      - if: inputs.interface_only
+        run: node scripts/check-release.mjs --interface-only
+      - if: ${{ !inputs.interface_only }}
+        run: node scripts/check-release.mjs
       - run: npm run build -- --mode github-pages
+      - run: node scripts/check-public-content.mjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
