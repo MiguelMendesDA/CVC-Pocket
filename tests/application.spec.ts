@@ -40,5 +40,8 @@ test('educational mode exposes all topics with content',async({page})=>{
  await expect(hygiene).toBeVisible();
  await hygiene.click();
  await expect(page.getByText('A OMS inclui inserção, manutenção, acesso, substituição e remoção. A formação deve abranger os cinco momentos e a técnica de higiene.')).toBeVisible();
- await expect(page.getByText('Consulta detalhada e fundamentação')).toBeVisible();
+ await expect(page.locator('.topic-dialog')).toBeVisible();
+ await expect(page.getByRole('button',{name:'Abrir numa nova aba'})).toBeVisible();
+ await page.getByRole('button',{name:'Fechar'}).click();
+ await expect(page.locator('.topic-dialog')).not.toBeVisible();
 });

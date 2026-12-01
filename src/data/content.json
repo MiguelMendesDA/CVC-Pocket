@@ -6,7 +6,7 @@
     "summary": "Fundamentos: Conhecer o acesso vascular começa por relacionar dispositivo, anatomia, idade e tratamento.",
     "details": [
       "O manual descreve acessos não tunelizados, tunelizados e totalmente implantados e salienta a escolha pelo diagnóstico, duração, necessidades de infusão, calibre, comprimento, lúmens e material.",
-      "Um CVC termina num vaso central e permite administrar terapias ou colher sangue.",
+      "Um CVC termina num vaso central e permite administrar terapias, recolher amostras e manter acesso quando a terapêutica o justifica. A finalidade, duração prevista e risco individual devem orientar a escolha.",
       "A informação do fabricante e a avaliação clínica definem a aplicação concreta."
     ],
     "catheterTypes": [
@@ -47,7 +47,7 @@
     "summary": "Anatomia vascular: Conhecer o acesso vascular começa por relacionar dispositivo, anatomia, idade e tratamento.",
     "details": [
       "O manual descreve acessos não tunelizados, tunelizados e totalmente implantados e salienta a escolha pelo diagnóstico, duração, necessidades de infusão, calibre, comprimento, lúmens e material.",
-      "A posição, o vaso escolhido e as estruturas adjacentes condicionam benefícios e complicações.",
+      "A anatomia vascular, o trajeto subcutâneo e a proximidade de estruturas críticas influenciam inserção, fixação, manutenção e avaliação de complicações.",
       "A informação do fabricante e a avaliação clínica definem a aplicação concreta."
     ],
     "catheterTypes": [
@@ -88,7 +88,7 @@
     "summary": "Posicionamento da extremidade: Conhecer o acesso vascular começa por relacionar dispositivo, anatomia, idade e tratamento.",
     "details": [
       "O manual descreve acessos não tunelizados, tunelizados e totalmente implantados e salienta a escolha pelo diagnóstico, duração, necessidades de infusão, calibre, comprimento, lúmens e material.",
-      "O manual usa como referência a veia cava superior distal ou a junção cavo-auricular para acessos superiores.",
+      "O manual usa como referência a veia cava superior distal ou a junção cavo-auricular para acessos superiores. A posição deve ser confirmada pelo método definido pela equipa e pelo dispositivo.",
       "A informação do fabricante e a avaliação clínica definem a aplicação concreta."
     ],
     "catheterTypes": [
@@ -129,7 +129,7 @@
     "summary": "Seleção do dispositivo: Conhecer o acesso vascular começa por relacionar dispositivo, anatomia, idade e tratamento.",
     "details": [
       "O manual descreve acessos não tunelizados, tunelizados e totalmente implantados e salienta a escolha pelo diagnóstico, duração, necessidades de infusão, calibre, comprimento, lúmens e material.",
-      "Escolher o menor número de lúmens que satisfaça as necessidades atuais e previsíveis.",
+      "Escolher o menor número de lúmens que satisfaça as necessidades atuais e previsíveis, ponderando terapias incompatíveis, duração, risco de infeção e possibilidade de remoção precoce.",
       "A informação do fabricante e a avaliação clínica definem a aplicação concreta."
     ],
     "catheterTypes": [
@@ -170,7 +170,7 @@
     "summary": "Cateter não tunelizado: Conhecer o acesso vascular começa por relacionar dispositivo, anatomia, idade e tratamento.",
     "details": [
       "O manual descreve acessos não tunelizados, tunelizados e totalmente implantados e salienta a escolha pelo diagnóstico, duração, necessidades de infusão, calibre, comprimento, lúmens e material.",
-      "Cateteres não tunelizados são geralmente usados por períodos curtos ou em situações críticas.",
+      "Cateteres não tunelizados são geralmente usados por períodos curtos ou em situações críticas. O local, a fixação e a necessidade diária devem ser reavaliados.",
       "A informação do fabricante e a avaliação clínica definem a aplicação concreta."
     ],
     "catheterTypes": [
@@ -211,7 +211,7 @@
     "summary": "Hickman e Broviac: Conhecer o acesso vascular começa por relacionar dispositivo, anatomia, idade e tratamento.",
     "details": [
       "O manual descreve acessos não tunelizados, tunelizados e totalmente implantados e salienta a escolha pelo diagnóstico, duração, necessidades de infusão, calibre, comprimento, lúmens e material.",
-      "Cateteres tunelizados percorrem um trajeto subcutâneo e usam cuff para estabilização.",
+      "Cateteres tunelizados percorrem um trajeto subcutâneo e usam cuff para estabilização. Hickman e Broviac são exemplos de famílias de dispositivos, não equivalentes universais entre fabricantes.",
       "A informação do fabricante e a avaliação clínica definem a aplicação concreta."
     ],
     "catheterTypes": [
@@ -252,7 +252,7 @@
     "summary": "Reservatórios implantáveis: Conhecer o acesso vascular começa por relacionar dispositivo, anatomia, idade e tratamento.",
     "details": [
       "O manual descreve acessos não tunelizados, tunelizados e totalmente implantados e salienta a escolha pelo diagnóstico, duração, necessidades de infusão, calibre, comprimento, lúmens e material.",
-      "Reservatórios implantáveis ficam sob a pele e são acedidos com uma agulha não cortante.",
+      "Reservatórios implantáveis ficam sob a pele e são acedidos com uma agulha não cortante. A utilização exige localização do septo, técnica assética e confirmação da permeabilidade.",
       "A informação do fabricante e a avaliação clínica definem a aplicação concreta."
     ],
     "catheterTypes": [
@@ -293,7 +293,7 @@
     "summary": "Agulhas não cortantes: Conhecer o acesso vascular começa por relacionar dispositivo, anatomia, idade e tratamento.",
     "details": [
       "O manual descreve acessos não tunelizados, tunelizados e totalmente implantados e salienta a escolha pelo diagnóstico, duração, necessidades de infusão, calibre, comprimento, lúmens e material.",
-      "Agulhas não cortantes protegem o septo do reservatório e devem ser compatíveis com o modelo.",
+      "Agulhas não cortantes protegem o septo do reservatório e devem ser compatíveis com o modelo, comprimento, tempo de utilização e sistema de fixação previstos pelo fabricante.",
       "A informação do fabricante e a avaliação clínica definem a aplicação concreta."
     ],
     "catheterTypes": [
@@ -334,7 +334,7 @@
     "summary": "PICC: Conhecer o acesso vascular começa por relacionar dispositivo, anatomia, idade e tratamento.",
     "details": [
       "O manual descreve acessos não tunelizados, tunelizados e totalmente implantados e salienta a escolha pelo diagnóstico, duração, necessidades de infusão, calibre, comprimento, lúmens e material.",
-      "PICC é um acesso inserido perifericamente com ponta central; o manual não fornece dados operacionais de PICC.",
+      "PICC é um acesso inserido perifericamente com ponta central. Este módulo apresenta o conceito; medidas, confirmação da ponta e manutenção devem seguir o dispositivo e a orientação local.",
       "A informação do fabricante e a avaliação clínica definem a aplicação concreta."
     ],
     "catheterTypes": [
@@ -375,7 +375,7 @@
     "summary": "Materiais: Conhecer o acesso vascular começa por relacionar dispositivo, anatomia, idade e tratamento.",
     "details": [
       "O manual descreve acessos não tunelizados, tunelizados e totalmente implantados e salienta a escolha pelo diagnóstico, duração, necessidades de infusão, calibre, comprimento, lúmens e material.",
-      "Poliuretano e silicone são materiais descritos no manual, com propriedades diferentes.",
+      "Poliuretano e silicone são materiais descritos no manual, com propriedades diferentes de flexibilidade, resistência, compatibilidade e manipulação. Não se deve extrapolar a propriedade de um material para outro.",
       "A informação do fabricante e a avaliação clínica definem a aplicação concreta."
     ],
     "catheterTypes": [
@@ -416,7 +416,7 @@
     "summary": "Calibre e número de lúmens: Conhecer o acesso vascular começa por relacionar dispositivo, anatomia, idade e tratamento.",
     "details": [
       "O manual descreve acessos não tunelizados, tunelizados e totalmente implantados e salienta a escolha pelo diagnóstico, duração, necessidades de infusão, calibre, comprimento, lúmens e material.",
-      "O calibre não permite inferir sozinho o volume interno ou a pressão tolerada.",
+      "O calibre não permite inferir sozinho o volume interno, a pressão tolerada ou a taxa de fluxo. Consultar sempre a identificação do lúmen e a documentação do fabricante.",
       "A informação do fabricante e a avaliação clínica definem a aplicação concreta."
     ],
     "catheterTypes": [
@@ -524,7 +524,7 @@
     "summary": "Superfícies de trabalho: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
     "details": [
       "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
-      "O tema superfícies de trabalho deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Preparar uma superfície limpa, seca, organizada e dedicada ao procedimento. Remover material desnecessário, respeitar o tempo de contacto do produto e evitar que material estéril toque superfícies contaminadas.",
       "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
     ],
     "catheterTypes": [
@@ -565,7 +565,7 @@
     "summary": "Técnica assética sem toque: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
     "details": [
       "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
-      "O tema técnica assética sem toque deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Manter técnica assética sem toque: não tocar nas partes críticas do sistema, extremidade do cateter, conexão, seringa ou material estéril. Se ocorrer toque ou dúvida sobre a assepsia, substituir o componente contaminado.",
       "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
     ],
     "catheterTypes": [
@@ -606,7 +606,7 @@
     "summary": "Manipulação: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
     "details": [
       "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
-      "O tema manipulação deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Antes de manipular, confirmar identidade do dispositivo, indicação, permeabilidade e material necessário. Explicar à criança, higienizar as mãos, desinfetar conexões, realizar a tarefa sem interromper a assepsia e documentar apenas quando o contexto assistencial o exigir.",
       "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
     ],
     "catheterTypes": [
@@ -746,7 +746,7 @@
     "summary": "Integridade do penso: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
     "details": [
       "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
-      "O tema integridade do penso deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Um penso íntegro deve estar aderente, seco, limpo, sem descolamento, fuga ou acumulação de secreções. Não reforçar indefinidamente um penso comprometido sem avaliar e corrigir a causa.",
       "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
     ],
     "catheterTypes": [
@@ -787,7 +787,7 @@
     "summary": "Conectores: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
     "details": [
       "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
-      "O tema conectores deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Conectores sem agulha reduzem desconexões abertas, mas não eliminam a necessidade de desinfeção. Confirmar compatibilidade, integridade, tipo de deslocamento e instruções do fabricante.",
       "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
     ],
     "catheterTypes": [
@@ -828,7 +828,7 @@
     "summary": "Torneiras de três vias: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
     "details": [
       "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
-      "O tema torneiras de três vias deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Torneiras de três vias aumentam o número de conexões e superfícies de manipulação. Manter tampas, vias e posições identificadas, fechar vias não utilizadas e evitar abrir o sistema ao ambiente.",
       "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
     ],
     "catheterTypes": [
@@ -869,7 +869,7 @@
     "summary": "Sistemas fechados: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
     "details": [
       "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
-      "O tema sistemas fechados deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Sistemas fechados procuram reduzir exposição do lúmen e desconexões. Mantê-los montados de acordo com o fabricante e substituir componentes que percam integridade, fiquem contaminados ou atinjam o intervalo aplicável.",
       "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
     ],
     "catheterTypes": [
@@ -910,7 +910,7 @@
     "summary": "Desinfeção de conectores: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
     "details": [
       "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
-      "O tema desinfeção de conectores deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Desinfetar a superfície do conector com fricção vigorosa durante o tempo exigido pelo produto e deixar secar completamente. O tempo não deve ser inventado nem transferido entre marcas; seguir instruções verificáveis.",
       "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
     ],
     "catheterTypes": [
@@ -951,7 +951,7 @@
     "summary": "Dispositivos de perfusão: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
     "details": [
       "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
-      "O tema dispositivos de perfusão deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "A substituição de extensões e sistemas de perfusão depende do fluido, da utilização contínua ou intermitente, de sangue ou lípidos e das instruções do fabricante. Identificar sempre a categoria antes de aplicar uma periodicidade.",
       "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
     ],
     "catheterTypes": [
@@ -992,7 +992,7 @@
     "summary": "Flushing: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
     "details": [
       "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
-      "O tema flushing deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Flushing verifica e ajuda a manter a permeabilidade, mas o volume deve ser compatível com o lúmen, extensão e população. Usar seringa e solução autorizadas; parar perante resistência, dor, edema ou fuga.",
       "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
     ],
     "catheterTypes": [
@@ -1033,7 +1033,7 @@
     "summary": "Push-pause: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
     "details": [
       "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
-      "O tema push-pause deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "A técnica push-pause cria turbulência e pode ajudar a limpar resíduos da parede interna. Executar com volume e pressão apropriados ao dispositivo, sem forçar a resistência e sem transformar a técnica num protocolo universal.",
       "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
     ],
     "catheterTypes": [
@@ -1074,7 +1074,7 @@
     "summary": "Locking: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
     "details": [
       "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
-      "O tema locking deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Locking preenche o lúmen quando o cateter não está em uso, conforme o tipo de dispositivo e a solução autorizada. Confirmar volume interno e sequência de clampagem na documentação aplicável.",
       "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
     ],
     "catheterTypes": [
@@ -1115,7 +1115,7 @@
     "summary": "Salinização: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
     "details": [
       "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
-      "O tema salinização deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "A salinização utiliza solução salina para flushing ou locking quando indicada pelo dispositivo e protocolo. Não assumir que a salinização substitui todos os locks ou todas as finalidades clínicas.",
       "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
     ],
     "catheterTypes": [
@@ -1156,7 +1156,7 @@
     "summary": "Heparinização: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
     "details": [
       "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
-      "O tema heparinização deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "A heparinização só deve ser usada quando indicada para aquele dispositivo e contexto. Concentração, volume, compatibilidade e risco hemorrágico exigem validação local e não são calculados pela aplicação.",
       "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
     ],
     "catheterTypes": [
@@ -1197,7 +1197,7 @@
     "summary": "Clampagem: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
     "details": [
       "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
-      "O tema clampagem deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "A sequência de clampagem depende do desenho do conector e do cateter. Seguir o fabricante; uma sequência adequada para um sistema pode não ser adequada para outro.",
       "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
     ],
     "catheterTypes": [
@@ -1238,7 +1238,7 @@
     "summary": "Colheita sanguínea: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
     "details": [
       "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
-      "O tema colheita sanguínea deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Colher sangue apenas quando clinicamente indicado, evitando volume desnecessário. Identificar lúmen, desinfetar a conexão, respeitar a sequência definida e considerar descarte ou retorno apenas se permitido pelo procedimento local.",
       "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
     ],
     "catheterTypes": [
@@ -1279,7 +1279,7 @@
     "summary": "Hemoculturas: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
     "details": [
       "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
-      "O tema hemoculturas deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Para hemoculturas, colher os conjuntos e locais definidos pela avaliação clínica, com técnica rigorosa e registo do lúmen. A interpretação deve considerar colheitas periféricas, tempo diferencial e critérios laboratoriais locais.",
       "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
     ],
     "catheterTypes": [
@@ -1320,7 +1320,7 @@
     "summary": "Transfusão: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
     "details": [
       "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
-      "O tema transfusão deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Antes de administrar componentes sanguíneos, confirmar compatibilidade, permeabilidade, linha dedicada quando requerida e monitorização. Seguir o produto, o dispositivo e o procedimento transfusional local.",
       "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
     ],
     "catheterTypes": [
@@ -1361,7 +1361,7 @@
     "summary": "Nutrição parentérica: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
     "details": [
       "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
-      "O tema nutrição parentérica deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "A nutrição parentérica exige sistema compatível, manipulação minimizada e vigilância da conexão, integridade e sinais de infeção. Não interromper ou alterar a composição sem indicação da equipa responsável.",
       "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
     ],
     "catheterTypes": [
@@ -1402,7 +1402,7 @@
     "summary": "Punção e despunção de reservatório: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
     "details": [
       "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
-      "O tema punção e despunção de reservatório deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "A punção e despunção de um reservatório requerem localização do septo, agulha não cortante adequada, assepsia, fixação e avaliação da permeabilidade. Remover a agulha com técnica e sequência de lock definidas.",
       "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
     ],
     "catheterTypes": [
@@ -1443,7 +1443,7 @@
     "summary": "Suturas e fixação: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
     "details": [
       "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
-      "O tema suturas e fixação deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Avaliar suturas, cuff, asas, estabilizador e pele adjacente. Não cortar, reposicionar ou apertar um sistema comprometido sem orientação; comunicar deslocação, tração, rutura ou sinais inflamatórios.",
       "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
     ],
     "catheterTypes": [
@@ -1484,7 +1484,7 @@
     "summary": "Manutenção periódica: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
     "details": [
       "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
-      "O tema manutenção periódica deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "A manutenção periódica inclui verificar necessidade, integridade, permeabilidade e sistema de fixação nos intervalos definidos para o dispositivo. Registar o essencial apenas no sistema assistencial autorizado.",
       "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
     ],
     "catheterTypes": [
@@ -1525,7 +1525,7 @@
     "summary": "Alta e domicílio: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
     "details": [
       "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
-      "O tema alta e domicílio deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Na alta, ensinar sinais de alerta, proteção do penso, higiene, atividades permitidas, resposta a desconexão e contactos de emergência definidos localmente. A família deve demonstrar compreensão sem receber instruções não validadas.",
       "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
     ],
     "catheterTypes": [
@@ -1566,7 +1566,7 @@
     "summary": "Infeções da corrente sanguínea: A prevenção procura reduzir contaminação intraluminal e extraluminal e reconhecer cedo infeção ou deterioração clínica.",
     "details": [
       "Imunossupressão, neutropenia, mucosite, nutrição parentérica, transfusões e manipulações repetidas são fatores descritos no manual.",
-      "O tema infeções da corrente sanguínea deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Uma infeção da corrente sanguínea pode ter origem no cateter ou noutra fonte. Em crianças imunossuprimidas, febre ou deterioração clínica exigem avaliação célere segundo o circuito local.",
       "CLABSI é vigilância epidemiológica; CRBSI é avaliação clínica da relação causal com o cateter."
     ],
     "catheterTypes": [
@@ -1607,7 +1607,7 @@
     "summary": "Fatores de risco: A prevenção procura reduzir contaminação intraluminal e extraluminal e reconhecer cedo infeção ou deterioração clínica.",
     "details": [
       "Imunossupressão, neutropenia, mucosite, nutrição parentérica, transfusões e manipulações repetidas são fatores descritos no manual.",
-      "O tema fatores de risco deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Risco aumenta com manipulações repetidas, duração, neutropenia, imunossupressão, nutrição parentérica, múltiplos lúmens, penso comprometido e falhas de assepsia.",
       "CLABSI é vigilância epidemiológica; CRBSI é avaliação clínica da relação causal com o cateter."
     ],
     "catheterTypes": [
@@ -1648,7 +1648,7 @@
     "summary": "Imunossupressão: A prevenção procura reduzir contaminação intraluminal e extraluminal e reconhecer cedo infeção ou deterioração clínica.",
     "details": [
       "Imunossupressão, neutropenia, mucosite, nutrição parentérica, transfusões e manipulações repetidas são fatores descritos no manual.",
-      "O tema imunossupressão deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "A imunossupressão pode atenuar sinais locais e aumentar consequências sistémicas. Avaliar a criança globalmente, não esperar sempre por eritema ou secreção exuberante.",
       "CLABSI é vigilância epidemiológica; CRBSI é avaliação clínica da relação causal com o cateter."
     ],
     "catheterTypes": [
@@ -1689,7 +1689,7 @@
     "summary": "Neutropenia: A prevenção procura reduzir contaminação intraluminal e extraluminal e reconhecer cedo infeção ou deterioração clínica.",
     "details": [
       "Imunossupressão, neutropenia, mucosite, nutrição parentérica, transfusões e manipulações repetidas são fatores descritos no manual.",
-      "O tema neutropenia deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Neutropenia reduz a resposta inflamatória e altera a urgência da avaliação. Febre, calafrios, hipotensão ou mudança de estado devem seguir o protocolo de neutropenia e emergência local.",
       "CLABSI é vigilância epidemiológica; CRBSI é avaliação clínica da relação causal com o cateter."
     ],
     "catheterTypes": [
@@ -1764,7 +1764,7 @@
     "summary": "Contaminação extraluminal: A prevenção procura reduzir contaminação intraluminal e extraluminal e reconhecer cedo infeção ou deterioração clínica.",
     "details": [
       "Imunossupressão, neutropenia, mucosite, nutrição parentérica, transfusões e manipulações repetidas são fatores descritos no manual.",
-      "O tema contaminação extraluminal deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "A contaminação extraluminal pode progredir a partir da pele e do ponto de inserção. Antissepsia, penso íntegro e vigilância do trajeto ajudam a reduzir este mecanismo.",
       "CLABSI é vigilância epidemiológica; CRBSI é avaliação clínica da relação causal com o cateter."
     ],
     "catheterTypes": [
@@ -1805,7 +1805,7 @@
     "summary": "Biofilme: A prevenção procura reduzir contaminação intraluminal e extraluminal e reconhecer cedo infeção ou deterioração clínica.",
     "details": [
       "Imunossupressão, neutropenia, mucosite, nutrição parentérica, transfusões e manipulações repetidas são fatores descritos no manual.",
-      "O tema biofilme deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Biofilme é uma comunidade microbiana aderente a uma superfície e protegida por matriz. Pode favorecer persistência e dificultar erradicação; prevenção e avaliação clínica são prioritárias.",
       "CLABSI é vigilância epidemiológica; CRBSI é avaliação clínica da relação causal com o cateter."
     ],
     "catheterTypes": [
@@ -1846,7 +1846,7 @@
     "summary": "Persistência da infeção: A prevenção procura reduzir contaminação intraluminal e extraluminal e reconhecer cedo infeção ou deterioração clínica.",
     "details": [
       "Imunossupressão, neutropenia, mucosite, nutrição parentérica, transfusões e manipulações repetidas são fatores descritos no manual.",
-      "O tema persistência da infeção deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "A persistência pode relacionar-se com biofilme, colonização do dispositivo, fonte não controlada ou terapêutica inadequada. Não tentar “limpar” uma infeção presumida apenas com manipulação do lúmen.",
       "CLABSI é vigilância epidemiológica; CRBSI é avaliação clínica da relação causal com o cateter."
     ],
     "catheterTypes": [
@@ -1887,7 +1887,7 @@
     "summary": "Bundles: A prevenção procura reduzir contaminação intraluminal e extraluminal e reconhecer cedo infeção ou deterioração clínica.",
     "details": [
       "Imunossupressão, neutropenia, mucosite, nutrição parentérica, transfusões e manipulações repetidas são fatores descritos no manual.",
-      "O tema bundles deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Um bundle agrupa medidas que funcionam em conjunto: higiene das mãos, assepsia, desinfeção, penso, revisão da necessidade e resposta a sinais de alerta. É ferramenta educativa, não auditoria oficial.",
       "CLABSI é vigilância epidemiológica; CRBSI é avaliação clínica da relação causal com o cateter."
     ],
     "catheterTypes": [
@@ -1928,7 +1928,7 @@
     "summary": "Necessidade diária: A prevenção procura reduzir contaminação intraluminal e extraluminal e reconhecer cedo infeção ou deterioração clínica.",
     "details": [
       "Imunossupressão, neutropenia, mucosite, nutrição parentérica, transfusões e manipulações repetidas são fatores descritos no manual.",
-      "O tema necessidade diária deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Perguntar diariamente se o CVC continua necessário, se cada lúmen é necessário e se o dispositivo permanece íntegro. Remover quando deixar de ser necessário segundo decisão clínica.",
       "CLABSI é vigilância epidemiológica; CRBSI é avaliação clínica da relação causal com o cateter."
     ],
     "catheterTypes": [
@@ -1969,7 +1969,7 @@
     "summary": "Sinais de alerta: A prevenção procura reduzir contaminação intraluminal e extraluminal e reconhecer cedo infeção ou deterioração clínica.",
     "details": [
       "Imunossupressão, neutropenia, mucosite, nutrição parentérica, transfusões e manipulações repetidas são fatores descritos no manual.",
-      "O tema sinais de alerta deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Dor, eritema, calor, secreção, febre, calafrios, deterioração, fuga, edema, resistência ou deslocação são sinais de alerta. Interromper a utilização quando a segurança estiver em dúvida e escalar.",
       "CLABSI é vigilância epidemiológica; CRBSI é avaliação clínica da relação causal com o cateter."
     ],
     "catheterTypes": [
@@ -2044,7 +2044,7 @@
     "summary": "Infeção: As complicações podem ser infecciosas, mecânicas, trombóticas, químicas ou relacionadas com administração de terapêutica.",
     "details": [
       "Avaliar sinais, preservar a segurança da criança, interromper a utilização quando necessário e comunicar a equipa responsável.",
-      "O tema infeção deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Suspeitar de infeção perante sinais locais, sistémicos ou alteração inexplicada da criança. Avaliar sinais vitais, local, conexões e necessidade de colheitas; escalar segundo gravidade e protocolo.",
       "Não aplicar uma intervenção farmacológica ou manipulação corretiva sem indicação específica."
     ],
     "catheterTypes": [
@@ -2085,7 +2085,7 @@
     "summary": "Obstrução parcial e total: As complicações podem ser infecciosas, mecânicas, trombóticas, químicas ou relacionadas com administração de terapêutica.",
     "details": [
       "Avaliar sinais, preservar a segurança da criança, interromper a utilização quando necessário e comunicar a equipa responsável.",
-      "O tema obstrução parcial e total deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Obstrução parcial permite algum fluxo ou aspiração; total impede ambos. Confirmar primeiro posição, clamps, dobras, conectores e técnica, sem exercer pressão excessiva.",
       "Não aplicar uma intervenção farmacológica ou manipulação corretiva sem indicação específica."
     ],
     "catheterTypes": [
@@ -2126,7 +2126,7 @@
     "summary": "Obstrução mecânica: As complicações podem ser infecciosas, mecânicas, trombóticas, químicas ou relacionadas com administração de terapêutica.",
     "details": [
       "Avaliar sinais, preservar a segurança da criança, interromper a utilização quando necessário e comunicar a equipa responsável.",
-      "O tema obstrução mecânica deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Obstrução mecânica pode resultar de clamp fechado, dobra, migração, compressão, agulha mal posicionada ou componente incompatível. Corrigir apenas causas simples e seguras, sem forçar.",
       "Não aplicar uma intervenção farmacológica ou manipulação corretiva sem indicação específica."
     ],
     "catheterTypes": [
@@ -2167,7 +2167,7 @@
     "summary": "Precipitação: As complicações podem ser infecciosas, mecânicas, trombóticas, químicas ou relacionadas com administração de terapêutica.",
     "details": [
       "Avaliar sinais, preservar a segurança da criança, interromper a utilização quando necessário e comunicar a equipa responsável.",
-      "O tema precipitação deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Precipitação química pode ocorrer por incompatibilidade de soluções ou administração inadequada. Rever terapêutica, compatibilidade e sequência; não misturar soluções para “dissolver” o bloqueio.",
       "Não aplicar uma intervenção farmacológica ou manipulação corretiva sem indicação específica."
     ],
     "catheterTypes": [
@@ -2208,7 +2208,7 @@
     "summary": "Obstrução trombótica: As complicações podem ser infecciosas, mecânicas, trombóticas, químicas ou relacionadas com administração de terapêutica.",
     "details": [
       "Avaliar sinais, preservar a segurança da criança, interromper a utilização quando necessário e comunicar a equipa responsável.",
-      "O tema obstrução trombótica deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Obstrução trombótica pode estar relacionada com coágulo, refluxo, bainha de fibrina ou trombo. A alteplase só é considerada após avaliação e indicação específica, nunca como resposta automática.",
       "Não aplicar uma intervenção farmacológica ou manipulação corretiva sem indicação específica."
     ],
     "catheterTypes": [
@@ -2249,7 +2249,7 @@
     "summary": "Bainha de fibrina: As complicações podem ser infecciosas, mecânicas, trombóticas, químicas ou relacionadas com administração de terapêutica.",
     "details": [
       "Avaliar sinais, preservar a segurança da criança, interromper a utilização quando necessário e comunicar a equipa responsável.",
-      "O tema bainha de fibrina deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Uma bainha de fibrina pode funcionar como válvula, permitindo infusão mas dificultando aspiração. O padrão de permeabilidade deve ser comunicado e investigado.",
       "Não aplicar uma intervenção farmacológica ou manipulação corretiva sem indicação específica."
     ],
     "catheterTypes": [
@@ -2290,7 +2290,7 @@
     "summary": "Trombose venosa: As complicações podem ser infecciosas, mecânicas, trombóticas, químicas ou relacionadas com administração de terapêutica.",
     "details": [
       "Avaliar sinais, preservar a segurança da criança, interromper a utilização quando necessário e comunicar a equipa responsável.",
-      "O tema trombose venosa deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Trombose venosa relacionada com cateter pode causar edema, dor, alteração de circulação ou perda de função. Não massajar nem manipular vigorosamente; escalar para avaliação clínica.",
       "Não aplicar uma intervenção farmacológica ou manipulação corretiva sem indicação específica."
     ],
     "catheterTypes": [
@@ -2331,7 +2331,7 @@
     "summary": "Flebite: As complicações podem ser infecciosas, mecânicas, trombóticas, químicas ou relacionadas com administração de terapêutica.",
     "details": [
       "Avaliar sinais, preservar a segurança da criança, interromper a utilização quando necessário e comunicar a equipa responsável.",
-      "O tema flebite deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Flebite é inflamação venosa e é mais típica de acessos periféricos, mas pode surgir ao longo de um trajeto ou após irritação. Distinguir de infeção, infiltração e trombose.",
       "Não aplicar uma intervenção farmacológica ou manipulação corretiva sem indicação específica."
     ],
     "catheterTypes": [
@@ -2372,7 +2372,7 @@
     "summary": "Infiltração: As complicações podem ser infecciosas, mecânicas, trombóticas, químicas ou relacionadas com administração de terapêutica.",
     "details": [
       "Avaliar sinais, preservar a segurança da criança, interromper a utilização quando necessário e comunicar a equipa responsável.",
-      "O tema infiltração deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Infiltração é saída de solução não vesicante para o tecido. Parar a administração, avaliar o local e seguir o procedimento aplicável ao produto e ao dispositivo.",
       "Não aplicar uma intervenção farmacológica ou manipulação corretiva sem indicação específica."
     ],
     "catheterTypes": [
@@ -2413,7 +2413,7 @@
     "summary": "Extravasamento: As complicações podem ser infecciosas, mecânicas, trombóticas, químicas ou relacionadas com administração de terapêutica.",
     "details": [
       "Avaliar sinais, preservar a segurança da criança, interromper a utilização quando necessário e comunicar a equipa responsável.",
-      "O tema extravasamento deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Extravasamento envolve solução vesicante ou irritante fora do vaso e pode causar lesão grave. Parar, manter o acesso apenas se o procedimento do fármaco o indicar, não lavar e escalar imediatamente.",
       "Não aplicar uma intervenção farmacológica ou manipulação corretiva sem indicação específica."
     ],
     "catheterTypes": [
@@ -2454,7 +2454,7 @@
     "summary": "Rutura e fratura: As complicações podem ser infecciosas, mecânicas, trombóticas, químicas ou relacionadas com administração de terapêutica.",
     "details": [
       "Avaliar sinais, preservar a segurança da criança, interromper a utilização quando necessário e comunicar a equipa responsável.",
-      "O tema rutura e fratura deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Rutura ou fratura pode causar fuga, embolização ou perda de esterilidade. Parar a utilização, proteger a extremidade conforme orientação e comunicar urgentemente.",
       "Não aplicar uma intervenção farmacológica ou manipulação corretiva sem indicação específica."
     ],
     "catheterTypes": [
@@ -2495,7 +2495,7 @@
     "summary": "Pinch-off: As complicações podem ser infecciosas, mecânicas, trombóticas, químicas ou relacionadas com administração de terapêutica.",
     "details": [
       "Avaliar sinais, preservar a segurança da criança, interromper a utilização quando necessário e comunicar a equipa responsável.",
-      "O tema pinch-off deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Pinch-off é compressão de um cateter entre estruturas ósseas, podendo causar disfunção ou fratura. Dor, resistência ou alteração do trajeto exigem suspensão e avaliação.",
       "Não aplicar uma intervenção farmacológica ou manipulação corretiva sem indicação específica."
     ],
     "catheterTypes": [
@@ -2536,7 +2536,7 @@
     "summary": "Migração: As complicações podem ser infecciosas, mecânicas, trombóticas, químicas ou relacionadas com administração de terapêutica.",
     "details": [
       "Avaliar sinais, preservar a segurança da criança, interromper a utilização quando necessário e comunicar a equipa responsável.",
-      "O tema migração deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Migração altera a posição da ponta ou do segmento externo e pode afetar função e segurança. Comparar com a referência inicial e comunicar deslocação, exteriorização ou mudança do comprimento.",
       "Não aplicar uma intervenção farmacológica ou manipulação corretiva sem indicação específica."
     ],
     "catheterTypes": [
@@ -2577,7 +2577,7 @@
     "summary": "Embolia gasosa: As complicações podem ser infecciosas, mecânicas, trombóticas, químicas ou relacionadas com administração de terapêutica.",
     "details": [
       "Avaliar sinais, preservar a segurança da criança, interromper a utilização quando necessário e comunicar a equipa responsável.",
-      "O tema embolia gasosa deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Embolia gasosa é uma emergência potencial associada à entrada de ar no sistema. Prevenir mantendo conexões seguras e o sistema purgado; perante suspeita, interromper e ativar resposta de emergência.",
       "Não aplicar uma intervenção farmacológica ou manipulação corretiva sem indicação específica."
     ],
     "catheterTypes": [
@@ -2618,7 +2618,7 @@
     "summary": "Diagnóstico diferencial: A obstrução deve ser diferenciada em mecânica, química e trombótica antes de qualquer desobstrução farmacológica.",
     "details": [
       "O algoritmo fornecido orienta avaliação da permeabilidade e consideração de alteplase; a informação profissional consultada descreve avaliação aos 30 e 120 minutos.",
-      "O tema diagnóstico diferencial deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Distinguir obstrução mecânica, química e trombótica antes de considerar alteplase. Verificar clamps, dobras, posição, conectores, precipitados, refluxo e alterações clínicas.",
       "Os volumes internos e a farmacoterapia devem ser confirmados no dispositivo, RCM e protocolo aplicáveis."
     ],
     "catheterTypes": [
@@ -2659,7 +2659,7 @@
     "summary": "Permeabilidade: A obstrução deve ser diferenciada em mecânica, química e trombótica antes de qualquer desobstrução farmacológica.",
     "details": [
       "O algoritmo fornecido orienta avaliação da permeabilidade e consideração de alteplase; a informação profissional consultada descreve avaliação aos 30 e 120 minutos.",
-      "O tema permeabilidade deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Avaliar permeabilidade por infusão e aspiração apenas com a técnica, seringa e volume permitidos. Nunca testar com força; resistência, dor, edema ou fuga são motivos para parar.",
       "Os volumes internos e a farmacoterapia devem ser confirmados no dispositivo, RCM e protocolo aplicáveis."
     ],
     "catheterTypes": [
@@ -2733,7 +2733,7 @@
     "summary": "Pressão negativa: A obstrução deve ser diferenciada em mecânica, química e trombótica antes de qualquer desobstrução farmacológica.",
     "details": [
       "O algoritmo fornecido orienta avaliação da permeabilidade e consideração de alteplase; a informação profissional consultada descreve avaliação aos 30 e 120 minutos.",
-      "O tema pressão negativa deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "A pressão negativa permite instilar solução no lúmen sem empurrar um coágulo com pressão elevada. Deve ser realizada por profissional treinado, com seringa e técnica autorizadas pelo protocolo e pelo fabricante.",
       "Os volumes internos e a farmacoterapia devem ser confirmados no dispositivo, RCM e protocolo aplicáveis."
     ],
     "catheterTypes": [
@@ -2807,7 +2807,7 @@
     "summary": "Tempos de atuação: A obstrução deve ser diferenciada em mecânica, química e trombótica antes de qualquer desobstrução farmacológica.",
     "details": [
       "O algoritmo fornecido orienta avaliação da permeabilidade e consideração de alteplase; a informação profissional consultada descreve avaliação aos 30 e 120 minutos.",
-      "O tema tempos de atuação deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "A informação profissional consultada prevê reavaliação em tempos definidos, incluindo 30 e 120 minutos. O tempo de permanência não deve ser prolongado automaticamente nem extrapolado para qualquer cateter ou criança.",
       "Os volumes internos e a farmacoterapia devem ser confirmados no dispositivo, RCM e protocolo aplicáveis."
     ],
     "catheterTypes": [
@@ -2848,7 +2848,7 @@
     "summary": "Avaliação após desobstrução: A obstrução deve ser diferenciada em mecânica, química e trombótica antes de qualquer desobstrução farmacológica.",
     "details": [
       "O algoritmo fornecido orienta avaliação da permeabilidade e consideração de alteplase; a informação profissional consultada descreve avaliação aos 30 e 120 minutos.",
-      "O tema avaliação após desobstrução deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Após desobstrução, confirmar aspiração e infusão sem resistência, avaliar o local e fazer o flushing/locking aplicável. Se a função não for restaurada, parar e escalar.",
       "Os volumes internos e a farmacoterapia devem ser confirmados no dispositivo, RCM e protocolo aplicáveis."
     ],
     "catheterTypes": [
@@ -2889,7 +2889,7 @@
     "summary": "População pediátrica: A obstrução deve ser diferenciada em mecânica, química e trombótica antes de qualquer desobstrução farmacológica.",
     "details": [
       "O algoritmo fornecido orienta avaliação da permeabilidade e consideração de alteplase; a informação profissional consultada descreve avaliação aos 30 e 120 minutos.",
-      "O tema população pediátrica deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Em pediatria, considerar volume interno reduzido, peso, acesso difícil, risco hemorrágico e necessidade de minimizar volume. Não calcular dose, volume ou concentração na aplicação.",
       "Os volumes internos e a farmacoterapia devem ser confirmados no dispositivo, RCM e protocolo aplicáveis."
     ],
     "catheterTypes": [
@@ -2930,7 +2930,7 @@
     "summary": "Volumes internos: A obstrução deve ser diferenciada em mecânica, química e trombótica antes de qualquer desobstrução farmacológica.",
     "details": [
       "O algoritmo fornecido orienta avaliação da permeabilidade e consideração de alteplase; a informação profissional consultada descreve avaliação aos 30 e 120 minutos.",
-      "O tema volumes internos deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "O volume interno varia com fabricante, modelo, comprimento, calibre, lúmen, extensão e conector. Usar apenas o valor verificável do dispositivo identificado; não extrapolar por French.",
       "Os volumes internos e a farmacoterapia devem ser confirmados no dispositivo, RCM e protocolo aplicáveis."
     ],
     "catheterTypes": [
@@ -2971,7 +2971,7 @@
     "summary": "Escalada médica: A obstrução deve ser diferenciada em mecânica, química e trombótica antes de qualquer desobstrução farmacológica.",
     "details": [
       "O algoritmo fornecido orienta avaliação da permeabilidade e consideração de alteplase; a informação profissional consultada descreve avaliação aos 30 e 120 minutos.",
-      "O tema escalada médica deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Escalar perante suspeita de infeção, trombose, extravasamento, fratura, embolia, dor, edema, resistência persistente ou falha da desobstrução. A decisão farmacológica é da equipa autorizada.",
       "Os volumes internos e a farmacoterapia devem ser confirmados no dispositivo, RCM e protocolo aplicáveis."
     ],
     "catheterTypes": [
@@ -3012,7 +3012,7 @@
     "summary": "Não tunelizados: A biblioteca organiza dispositivos e componentes usados no acesso vascular central.",
     "details": [
       "Calibre, lúmens, comprimento, conector, agulha e prolongadores alteram volume interno e compatibilidade.",
-      "O tema não tunelizados deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "A biblioteca identifica cateteres não tunelizados como categoria de curta duração. Não apresenta volume interno operacional sem fabricante, modelo, lúmen e fonte verificáveis.",
       "Sem identificação inequívoca do fabricante e modelo, não apresentar um valor como referência operacional."
     ],
     "catheterTypes": [
@@ -3053,7 +3053,7 @@
     "summary": "Hickman: A biblioteca organiza dispositivos e componentes usados no acesso vascular central.",
     "details": [
       "Calibre, lúmens, comprimento, conector, agulha e prolongadores alteram volume interno e compatibilidade.",
-      "O tema hickman deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Hickman e Broviac são categorias de cateter tunelizado com variantes por fabricante e configuração. Confirmar sempre lúmens, material, diâmetro, comprimento e volume no produto específico.",
       "Sem identificação inequívoca do fabricante e modelo, não apresentar um valor como referência operacional."
     ],
     "catheterTypes": [
@@ -3094,7 +3094,7 @@
     "summary": "Reservatórios: A biblioteca organiza dispositivos e componentes usados no acesso vascular central.",
     "details": [
       "Calibre, lúmens, comprimento, conector, agulha e prolongadores alteram volume interno e compatibilidade.",
-      "O tema reservatórios deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Reservatórios implantáveis diferem em câmara, septo, material, agulha compatível e volume. A seleção da agulha e o lock dependem do modelo identificado.",
       "Sem identificação inequívoca do fabricante e modelo, não apresentar um valor como referência operacional."
     ],
     "catheterTypes": [
@@ -3135,7 +3135,7 @@
     "summary": "PICC: A biblioteca organiza dispositivos e componentes usados no acesso vascular central.",
     "details": [
       "Calibre, lúmens, comprimento, conector, agulha e prolongadores alteram volume interno e compatibilidade.",
-      "O tema picc deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "PICC combina inserção periférica com ponta central e apresenta variações de calibre, lúmens, material e comprimento. Consultar a ficha técnica específica.",
       "Sem identificação inequívoca do fabricante e modelo, não apresentar um valor como referência operacional."
     ],
     "catheterTypes": [
@@ -3176,7 +3176,7 @@
     "summary": "Agulhas não cortantes: A biblioteca organiza dispositivos e componentes usados no acesso vascular central.",
     "details": [
       "Calibre, lúmens, comprimento, conector, agulha e prolongadores alteram volume interno e compatibilidade.",
-      "O tema agulhas não cortantes deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Agulhas não cortantes variam em calibre, comprimento, desenho e tempo de uso autorizado. Só usar uma combinação compatível com o reservatório e a indicação.",
       "Sem identificação inequívoca do fabricante e modelo, não apresentar um valor como referência operacional."
     ],
     "catheterTypes": [
@@ -3217,7 +3217,7 @@
     "summary": "Conectores sem agulha: A biblioteca organiza dispositivos e componentes usados no acesso vascular central.",
     "details": [
       "Calibre, lúmens, comprimento, conector, agulha e prolongadores alteram volume interno e compatibilidade.",
-      "O tema conectores sem agulha deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Conectores sem agulha diferem no desenho, deslocamento, desinfeção, compatibilidade e sequência de clampagem. Não transferir a recomendação de uma marca para outra.",
       "Sem identificação inequívoca do fabricante e modelo, não apresentar um valor como referência operacional."
     ],
     "catheterTypes": [
@@ -3258,7 +3258,7 @@
     "summary": "Torneiras: A biblioteca organiza dispositivos e componentes usados no acesso vascular central.",
     "details": [
       "Calibre, lúmens, comprimento, conector, agulha e prolongadores alteram volume interno e compatibilidade.",
-      "O tema torneiras deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Torneiras de três vias acrescentam conexões e volume morto. A biblioteca serve para identificação e comparação; a montagem e manutenção seguem o sistema concreto.",
       "Sem identificação inequívoca do fabricante e modelo, não apresentar um valor como referência operacional."
     ],
     "catheterTypes": [
@@ -3299,7 +3299,7 @@
     "summary": "Prolongadores: A biblioteca organiza dispositivos e componentes usados no acesso vascular central.",
     "details": [
       "Calibre, lúmens, comprimento, conector, agulha e prolongadores alteram volume interno e compatibilidade.",
-      "O tema prolongadores deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Prolongadores podem alterar volume interno, número de conexões e necessidade de fixação. Registar o componente instalado quando for necessário conhecer o volume total do sistema.",
       "Sem identificação inequívoca do fabricante e modelo, não apresentar um valor como referência operacional."
     ],
     "catheterTypes": [
