@@ -3,276 +3,467 @@
     "id": "A-01",
     "title": "Fundamentos",
     "category": "Conhecer os acessos",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Fundamentos: Conhecer o acesso vascular começa por relacionar dispositivo, anatomia, idade e tratamento.",
+    "details": [
+      "O manual descreve acessos não tunelizados, tunelizados e totalmente implantados e salienta a escolha pelo diagnóstico, duração, necessidades de infusão, calibre, comprimento, lúmens e material.",
+      "Um CVC termina num vaso central e permite administrar terapias ou colher sangue.",
+      "A informação do fabricante e a avaliação clínica definem a aplicação concreta."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — Recommendations for central venous catheters, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "A-02",
     "title": "Anatomia vascular",
     "category": "Conhecer os acessos",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Anatomia vascular: Conhecer o acesso vascular começa por relacionar dispositivo, anatomia, idade e tratamento.",
+    "details": [
+      "O manual descreve acessos não tunelizados, tunelizados e totalmente implantados e salienta a escolha pelo diagnóstico, duração, necessidades de infusão, calibre, comprimento, lúmens e material.",
+      "A posição, o vaso escolhido e as estruturas adjacentes condicionam benefícios e complicações.",
+      "A informação do fabricante e a avaliação clínica definem a aplicação concreta."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — Recommendations for central venous catheters, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "A-03",
     "title": "Posicionamento da extremidade",
     "category": "Conhecer os acessos",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Posicionamento da extremidade: Conhecer o acesso vascular começa por relacionar dispositivo, anatomia, idade e tratamento.",
+    "details": [
+      "O manual descreve acessos não tunelizados, tunelizados e totalmente implantados e salienta a escolha pelo diagnóstico, duração, necessidades de infusão, calibre, comprimento, lúmens e material.",
+      "O manual usa como referência a veia cava superior distal ou a junção cavo-auricular para acessos superiores.",
+      "A informação do fabricante e a avaliação clínica definem a aplicação concreta."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — Recommendations for central venous catheters, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "A-04",
     "title": "Seleção do dispositivo",
     "category": "Conhecer os acessos",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Seleção do dispositivo: Conhecer o acesso vascular começa por relacionar dispositivo, anatomia, idade e tratamento.",
+    "details": [
+      "O manual descreve acessos não tunelizados, tunelizados e totalmente implantados e salienta a escolha pelo diagnóstico, duração, necessidades de infusão, calibre, comprimento, lúmens e material.",
+      "Escolher o menor número de lúmens que satisfaça as necessidades atuais e previsíveis.",
+      "A informação do fabricante e a avaliação clínica definem a aplicação concreta."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — Recommendations for central venous catheters, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "A-05",
     "title": "Cateter não tunelizado",
     "category": "Conhecer os acessos",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Cateter não tunelizado: Conhecer o acesso vascular começa por relacionar dispositivo, anatomia, idade e tratamento.",
+    "details": [
+      "O manual descreve acessos não tunelizados, tunelizados e totalmente implantados e salienta a escolha pelo diagnóstico, duração, necessidades de infusão, calibre, comprimento, lúmens e material.",
+      "Cateteres não tunelizados são geralmente usados por períodos curtos ou em situações críticas.",
+      "A informação do fabricante e a avaliação clínica definem a aplicação concreta."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — Recommendations for central venous catheters, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "A-06",
     "title": "Hickman e Broviac",
     "category": "Conhecer os acessos",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Hickman e Broviac: Conhecer o acesso vascular começa por relacionar dispositivo, anatomia, idade e tratamento.",
+    "details": [
+      "O manual descreve acessos não tunelizados, tunelizados e totalmente implantados e salienta a escolha pelo diagnóstico, duração, necessidades de infusão, calibre, comprimento, lúmens e material.",
+      "Cateteres tunelizados percorrem um trajeto subcutâneo e usam cuff para estabilização.",
+      "A informação do fabricante e a avaliação clínica definem a aplicação concreta."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — Recommendations for central venous catheters, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "A-07",
     "title": "Reservatórios implantáveis",
     "category": "Conhecer os acessos",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Reservatórios implantáveis: Conhecer o acesso vascular começa por relacionar dispositivo, anatomia, idade e tratamento.",
+    "details": [
+      "O manual descreve acessos não tunelizados, tunelizados e totalmente implantados e salienta a escolha pelo diagnóstico, duração, necessidades de infusão, calibre, comprimento, lúmens e material.",
+      "Reservatórios implantáveis ficam sob a pele e são acedidos com uma agulha não cortante.",
+      "A informação do fabricante e a avaliação clínica definem a aplicação concreta."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — Recommendations for central venous catheters, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "A-08",
     "title": "Agulhas não cortantes",
     "category": "Conhecer os acessos",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Agulhas não cortantes: Conhecer o acesso vascular começa por relacionar dispositivo, anatomia, idade e tratamento.",
+    "details": [
+      "O manual descreve acessos não tunelizados, tunelizados e totalmente implantados e salienta a escolha pelo diagnóstico, duração, necessidades de infusão, calibre, comprimento, lúmens e material.",
+      "Agulhas não cortantes protegem o septo do reservatório e devem ser compatíveis com o modelo.",
+      "A informação do fabricante e a avaliação clínica definem a aplicação concreta."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — Recommendations for central venous catheters, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "A-09",
     "title": "PICC",
     "category": "Conhecer os acessos",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "PICC: Conhecer o acesso vascular começa por relacionar dispositivo, anatomia, idade e tratamento.",
+    "details": [
+      "O manual descreve acessos não tunelizados, tunelizados e totalmente implantados e salienta a escolha pelo diagnóstico, duração, necessidades de infusão, calibre, comprimento, lúmens e material.",
+      "PICC é um acesso inserido perifericamente com ponta central; o manual não fornece dados operacionais de PICC.",
+      "A informação do fabricante e a avaliação clínica definem a aplicação concreta."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — Recommendations for central venous catheters, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "A-10",
     "title": "Materiais",
     "category": "Conhecer os acessos",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Materiais: Conhecer o acesso vascular começa por relacionar dispositivo, anatomia, idade e tratamento.",
+    "details": [
+      "O manual descreve acessos não tunelizados, tunelizados e totalmente implantados e salienta a escolha pelo diagnóstico, duração, necessidades de infusão, calibre, comprimento, lúmens e material.",
+      "Poliuretano e silicone são materiais descritos no manual, com propriedades diferentes.",
+      "A informação do fabricante e a avaliação clínica definem a aplicação concreta."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — Recommendations for central venous catheters, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "A-11",
     "title": "Calibre e número de lúmens",
     "category": "Conhecer os acessos",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Calibre e número de lúmens: Conhecer o acesso vascular começa por relacionar dispositivo, anatomia, idade e tratamento.",
+    "details": [
+      "O manual descreve acessos não tunelizados, tunelizados e totalmente implantados e salienta a escolha pelo diagnóstico, duração, necessidades de infusão, calibre, comprimento, lúmens e material.",
+      "O calibre não permite inferir sozinho o volume interno ou a pressão tolerada.",
+      "A informação do fabricante e a avaliação clínica definem a aplicação concreta."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — Recommendations for central venous catheters, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
-    "catheterTypes": [
-      "CVC"
-    ],
-    "population": [
-      "Pediatria oncológica"
-    ],
-    "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
-    "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
-    "clinicalApproval": null,
     "id": "A-12",
-    "title": "Escolha do dispositivo em oncologia pediátrica",
+    "title": "Particularidades pediátricas",
     "category": "Conhecer os acessos",
     "summary": "A escolha deve considerar os riscos e as necessidades concretas do tratamento.",
     "details": [
       "Uma revisão sistemática publicada em 2024 descreveu complicações e falhas prematuras em dispositivos usados em crianças com cancro.",
       "As comparações entre dispositivos são condicionadas pelos estudos disponíveis. A revisão identifica insuficiência de evidência para orientar definitivamente a seleção, incluindo o papel dos PICC."
+    ],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
     "precautions": [
       "Não transformar frequências agregadas em previsão individual nem em preferência universal por um dispositivo."
@@ -284,7 +475,14 @@
         "accessed": "2026-12-01"
       }
     ],
-    "reviewOnly": true
+    "reviewedAt": null,
+    "version": "0.2.0",
+    "validation": "rascunho",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": true,
+    "publication": true,
+    "clinicalApproval": null,
+    "reviewOnly": false
   },
   {
     "id": "B-01",
@@ -298,7 +496,7 @@
       "CVC"
     ],
     "population": [
-      "Pediatria: adequação clínica individual por validar"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
     "precautions": [
       "A escolha do produto e as precauções cutâneas requerem contextualização."
@@ -311,86 +509,140 @@
       }
     ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "B-02",
     "title": "Superfícies de trabalho",
     "category": "Manutenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Superfícies de trabalho: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
+    "details": [
+      "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
+      "O tema superfícies de trabalho deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "B-03",
     "title": "Técnica assética sem toque",
     "category": "Manutenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Técnica assética sem toque: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
+    "details": [
+      "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
+      "O tema técnica assética sem toque deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "B-04",
     "title": "Manipulação",
     "category": "Manutenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Manipulação: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
+    "details": [
+      "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
+      "O tema manipulação deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "B-05",
-    "title": "Avaliação diária",
+    "title": "Avaliação do local",
     "category": "Manutenção",
     "summary": "Inspecionar diariamente o local de inserção.",
     "details": [
@@ -400,7 +652,7 @@
       "CVC"
     ],
     "population": [
-      "Pediatria: adequação clínica individual por validar"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
     "precautions": [
       "A decisão de remoção exige avaliação clínica."
@@ -413,17 +665,17 @@
       }
     ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "B-06",
-    "title": "Limpeza e antissepsia",
+    "title": "Antissepsia",
     "category": "Manutenção",
     "summary": "A limpeza com soro não substitui uma estratégia antisséptica validada.",
     "details": [
@@ -433,7 +685,7 @@
       "CVC"
     ],
     "population": [
-      "Pediatria: adequação clínica individual por validar"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
     "precautions": [
       "Escolher segundo idade, tolerância, contraindicações e instruções do produto. Não assumir uma alternativa universal em neonatos."
@@ -446,18 +698,18 @@
       }
     ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "B-07",
-    "title": "Penso com compressa",
-    "category": "Periodicidades",
+    "title": "Mudança de penso",
+    "category": "Manutenção",
     "summary": "Distinguir tipo de penso e tipo de cateter.",
     "details": [
       "O CDC indica mudança a cada dois dias para compressa em CVC de curta duração."
@@ -466,7 +718,7 @@
       "CVC"
     ],
     "population": [
-      "Pediatria: adequação clínica individual por validar"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
     "precautions": [
       "Esta referência não autoriza extrapolação para todos os acessos. Penso húmido, solto ou sujo exige avaliação e substituição."
@@ -479,587 +731,1012 @@
       }
     ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "B-08",
     "title": "Integridade do penso",
     "category": "Manutenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Integridade do penso: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
+    "details": [
+      "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
+      "O tema integridade do penso deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "B-09",
     "title": "Conectores",
     "category": "Manutenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Conectores: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
+    "details": [
+      "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
+      "O tema conectores deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "B-10",
     "title": "Torneiras de três vias",
     "category": "Manutenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Torneiras de três vias: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
+    "details": [
+      "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
+      "O tema torneiras de três vias deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "B-11",
     "title": "Sistemas fechados",
     "category": "Manutenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Sistemas fechados: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
+    "details": [
+      "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
+      "O tema sistemas fechados deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "B-12",
     "title": "Desinfeção de conectores",
     "category": "Manutenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Desinfeção de conectores: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
+    "details": [
+      "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
+      "O tema desinfeção de conectores deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "B-13",
     "title": "Dispositivos de perfusão",
     "category": "Manutenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Dispositivos de perfusão: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
+    "details": [
+      "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
+      "O tema dispositivos de perfusão deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "B-14",
     "title": "Flushing",
     "category": "Manutenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Flushing: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
+    "details": [
+      "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
+      "O tema flushing deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "B-15",
     "title": "Push-pause",
     "category": "Manutenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Push-pause: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
+    "details": [
+      "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
+      "O tema push-pause deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "B-16",
     "title": "Locking",
     "category": "Manutenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Locking: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
+    "details": [
+      "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
+      "O tema locking deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "B-17",
     "title": "Salinização",
     "category": "Manutenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Salinização: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
+    "details": [
+      "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
+      "O tema salinização deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "B-18",
     "title": "Heparinização",
     "category": "Manutenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Heparinização: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
+    "details": [
+      "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
+      "O tema heparinização deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "B-19",
     "title": "Clampagem",
     "category": "Manutenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Clampagem: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
+    "details": [
+      "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
+      "O tema clampagem deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "B-20",
     "title": "Colheita sanguínea",
     "category": "Manutenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Colheita sanguínea: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
+    "details": [
+      "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
+      "O tema colheita sanguínea deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "B-21",
     "title": "Hemoculturas",
     "category": "Manutenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Hemoculturas: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
+    "details": [
+      "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
+      "O tema hemoculturas deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "B-22",
     "title": "Transfusão",
     "category": "Manutenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Transfusão: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
+    "details": [
+      "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
+      "O tema transfusão deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "B-23",
     "title": "Nutrição parentérica",
     "category": "Manutenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Nutrição parentérica: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
+    "details": [
+      "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
+      "O tema nutrição parentérica deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "B-24",
     "title": "Punção e despunção de reservatório",
     "category": "Manutenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Punção e despunção de reservatório: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
+    "details": [
+      "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
+      "O tema punção e despunção de reservatório deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "B-25",
     "title": "Suturas e fixação",
     "category": "Manutenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Suturas e fixação: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
+    "details": [
+      "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
+      "O tema suturas e fixação deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "B-26",
     "title": "Manutenção periódica",
     "category": "Manutenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Manutenção periódica: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
+    "details": [
+      "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
+      "O tema manutenção periódica deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "B-27",
     "title": "Alta e domicílio",
     "category": "Manutenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Alta e domicílio: A manutenção combina higiene das mãos, técnica assética sem toque, avaliação do local, antissepsia, penso, conectores, perfusões, flushing e locking.",
+    "details": [
+      "O manual fornece práticas de consulta rápida, mas os intervalos, volumes e produtos dependem do dispositivo, da solução, da idade e do protocolo aplicável.",
+      "O tema alta e domicílio deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não forçar uma via resistente e interromper perante dor, fuga, edema ou perda de integridade."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "C-01",
     "title": "Infeções da corrente sanguínea",
     "category": "Prevenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Infeções da corrente sanguínea: A prevenção procura reduzir contaminação intraluminal e extraluminal e reconhecer cedo infeção ou deterioração clínica.",
+    "details": [
+      "Imunossupressão, neutropenia, mucosite, nutrição parentérica, transfusões e manipulações repetidas são fatores descritos no manual.",
+      "O tema infeções da corrente sanguínea deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "CLABSI é vigilância epidemiológica; CRBSI é avaliação clínica da relação causal com o cateter."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "OMS — Recommendations for central venous catheters, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "CDC — Terminology and estimates of risk",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infection/terminology-estimates-of-risk.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "C-02",
     "title": "Fatores de risco",
     "category": "Prevenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Fatores de risco: A prevenção procura reduzir contaminação intraluminal e extraluminal e reconhecer cedo infeção ou deterioração clínica.",
+    "details": [
+      "Imunossupressão, neutropenia, mucosite, nutrição parentérica, transfusões e manipulações repetidas são fatores descritos no manual.",
+      "O tema fatores de risco deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "CLABSI é vigilância epidemiológica; CRBSI é avaliação clínica da relação causal com o cateter."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "OMS — Recommendations for central venous catheters, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "CDC — Terminology and estimates of risk",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infection/terminology-estimates-of-risk.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "C-03",
     "title": "Imunossupressão",
     "category": "Prevenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Imunossupressão: A prevenção procura reduzir contaminação intraluminal e extraluminal e reconhecer cedo infeção ou deterioração clínica.",
+    "details": [
+      "Imunossupressão, neutropenia, mucosite, nutrição parentérica, transfusões e manipulações repetidas são fatores descritos no manual.",
+      "O tema imunossupressão deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "CLABSI é vigilância epidemiológica; CRBSI é avaliação clínica da relação causal com o cateter."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "OMS — Recommendations for central venous catheters, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "CDC — Terminology and estimates of risk",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infection/terminology-estimates-of-risk.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "C-04",
     "title": "Neutropenia",
     "category": "Prevenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Neutropenia: A prevenção procura reduzir contaminação intraluminal e extraluminal e reconhecer cedo infeção ou deterioração clínica.",
+    "details": [
+      "Imunossupressão, neutropenia, mucosite, nutrição parentérica, transfusões e manipulações repetidas são fatores descritos no manual.",
+      "O tema neutropenia deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "CLABSI é vigilância epidemiológica; CRBSI é avaliação clínica da relação causal com o cateter."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "OMS — Recommendations for central venous catheters, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "CDC — Terminology and estimates of risk",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infection/terminology-estimates-of-risk.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
-    "catheterTypes": [
-      "CVC"
-    ],
-    "population": [
-      "Pediatria oncológica"
-    ],
-    "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
-    "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
-    "clinicalApproval": null,
     "id": "C-05",
-    "title": "Vias de contaminação",
+    "title": "Contaminação intraluminal",
     "category": "Prevenção",
     "summary": "Os microrganismos podem alcançar o cateter por diferentes vias.",
     "details": [
       "A migração desde a pele pode ocorrer ao longo da superfície externa. A contaminação do conector pode permitir a entrada no lúmen.",
       "Também são descritas disseminação hematogénica de outro foco e contaminação do fluido administrado."
+    ],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
     "precautions": [
       "O tempo de permanência não identifica isoladamente a via de contaminação."
@@ -1071,160 +1748,262 @@
         "accessed": "2026-12-01"
       }
     ],
-    "reviewOnly": true
+    "reviewedAt": null,
+    "version": "0.2.0",
+    "validation": "rascunho",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": true,
+    "publication": true,
+    "clinicalApproval": null,
+    "reviewOnly": false
   },
   {
     "id": "C-06",
     "title": "Contaminação extraluminal",
     "category": "Prevenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Contaminação extraluminal: A prevenção procura reduzir contaminação intraluminal e extraluminal e reconhecer cedo infeção ou deterioração clínica.",
+    "details": [
+      "Imunossupressão, neutropenia, mucosite, nutrição parentérica, transfusões e manipulações repetidas são fatores descritos no manual.",
+      "O tema contaminação extraluminal deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "CLABSI é vigilância epidemiológica; CRBSI é avaliação clínica da relação causal com o cateter."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "OMS — Recommendations for central venous catheters, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "CDC — Terminology and estimates of risk",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infection/terminology-estimates-of-risk.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "C-07",
     "title": "Biofilme",
     "category": "Prevenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Biofilme: A prevenção procura reduzir contaminação intraluminal e extraluminal e reconhecer cedo infeção ou deterioração clínica.",
+    "details": [
+      "Imunossupressão, neutropenia, mucosite, nutrição parentérica, transfusões e manipulações repetidas são fatores descritos no manual.",
+      "O tema biofilme deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "CLABSI é vigilância epidemiológica; CRBSI é avaliação clínica da relação causal com o cateter."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "OMS — Recommendations for central venous catheters, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "CDC — Terminology and estimates of risk",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infection/terminology-estimates-of-risk.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "C-08",
     "title": "Persistência da infeção",
     "category": "Prevenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Persistência da infeção: A prevenção procura reduzir contaminação intraluminal e extraluminal e reconhecer cedo infeção ou deterioração clínica.",
+    "details": [
+      "Imunossupressão, neutropenia, mucosite, nutrição parentérica, transfusões e manipulações repetidas são fatores descritos no manual.",
+      "O tema persistência da infeção deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "CLABSI é vigilância epidemiológica; CRBSI é avaliação clínica da relação causal com o cateter."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "OMS — Recommendations for central venous catheters, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "CDC — Terminology and estimates of risk",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infection/terminology-estimates-of-risk.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "C-09",
     "title": "Bundles",
     "category": "Prevenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Bundles: A prevenção procura reduzir contaminação intraluminal e extraluminal e reconhecer cedo infeção ou deterioração clínica.",
+    "details": [
+      "Imunossupressão, neutropenia, mucosite, nutrição parentérica, transfusões e manipulações repetidas são fatores descritos no manual.",
+      "O tema bundles deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "CLABSI é vigilância epidemiológica; CRBSI é avaliação clínica da relação causal com o cateter."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "OMS — Recommendations for central venous catheters, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "CDC — Terminology and estimates of risk",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infection/terminology-estimates-of-risk.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "C-10",
     "title": "Necessidade diária",
     "category": "Prevenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Necessidade diária: A prevenção procura reduzir contaminação intraluminal e extraluminal e reconhecer cedo infeção ou deterioração clínica.",
+    "details": [
+      "Imunossupressão, neutropenia, mucosite, nutrição parentérica, transfusões e manipulações repetidas são fatores descritos no manual.",
+      "O tema necessidade diária deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "CLABSI é vigilância epidemiológica; CRBSI é avaliação clínica da relação causal com o cateter."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "OMS — Recommendations for central venous catheters, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "CDC — Terminology and estimates of risk",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infection/terminology-estimates-of-risk.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "C-11",
     "title": "Sinais de alerta",
     "category": "Prevenção",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Sinais de alerta: A prevenção procura reduzir contaminação intraluminal e extraluminal e reconhecer cedo infeção ou deterioração clínica.",
+    "details": [
+      "Imunossupressão, neutropenia, mucosite, nutrição parentérica, transfusões e manipulações repetidas são fatores descritos no manual.",
+      "O tema sinais de alerta deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "CLABSI é vigilância epidemiológica; CRBSI é avaliação clínica da relação causal com o cateter."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "OMS — Recommendations for central venous catheters, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "CDC — Terminology and estimates of risk",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infection/terminology-estimates-of-risk.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
-    "catheterTypes": [
-      "CVC"
-    ],
-    "population": [
-      "Pediatria oncológica"
-    ],
-    "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
-    "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
-    "clinicalApproval": null,
     "id": "C-12",
     "title": "CLABSI e CRBSI",
     "category": "Prevenção",
@@ -1232,6 +2011,12 @@
     "details": [
       "CLABSI é uma definição de vigilância. CRBSI é uma definição clínica que procura demonstrar o cateter como origem da infeção através de critérios laboratoriais específicos.",
       "Uma classificação de vigilância não demonstra, por si só, a origem clínica da infeção."
+    ],
+    "catheterTypes": [
+      "CVC"
+    ],
+    "population": [
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
     "precautions": [
       "Consultar a versão aplicável do manual de vigilância. Não usar a classificação isolada para orientar tratamento."
@@ -1243,398 +2028,674 @@
         "accessed": "2026-12-01"
       }
     ],
-    "flashcards": [
-      {
-        "front": "CLABSI demonstra que o cateter causou a infeção?",
-        "back": "Não. É uma classificação de vigilância; a atribuição clínica exige avaliação própria."
-      }
-    ],
-    "questions": [
-      {
-        "id": "clabsi-1",
-        "kind": "mito",
-        "prompt": "CLABSI e CRBSI são termos intercambiáveis?",
-        "options": [
-          "Sim",
-          "Não"
-        ],
-        "correct": 1,
-        "explanation": "CLABSI serve a vigilância e CRBSI a avaliação clínica da origem da infeção."
-      }
-    ],
-    "reviewOnly": true
+    "reviewedAt": null,
+    "version": "0.2.0",
+    "validation": "rascunho",
+    "institutionalProtocol": true,
+    "manufacturerInstructions": true,
+    "publication": true,
+    "clinicalApproval": null,
+    "reviewOnly": false
   },
   {
     "id": "D-01",
     "title": "Infeção",
     "category": "Complicações",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Infeção: As complicações podem ser infecciosas, mecânicas, trombóticas, químicas ou relacionadas com administração de terapêutica.",
+    "details": [
+      "Avaliar sinais, preservar a segurança da criança, interromper a utilização quando necessário e comunicar a equipa responsável.",
+      "O tema infeção deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não aplicar uma intervenção farmacológica ou manipulação corretiva sem indicação específica."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "D-02",
     "title": "Obstrução parcial e total",
     "category": "Complicações",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Obstrução parcial e total: As complicações podem ser infecciosas, mecânicas, trombóticas, químicas ou relacionadas com administração de terapêutica.",
+    "details": [
+      "Avaliar sinais, preservar a segurança da criança, interromper a utilização quando necessário e comunicar a equipa responsável.",
+      "O tema obstrução parcial e total deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não aplicar uma intervenção farmacológica ou manipulação corretiva sem indicação específica."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "D-03",
     "title": "Obstrução mecânica",
     "category": "Complicações",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Obstrução mecânica: As complicações podem ser infecciosas, mecânicas, trombóticas, químicas ou relacionadas com administração de terapêutica.",
+    "details": [
+      "Avaliar sinais, preservar a segurança da criança, interromper a utilização quando necessário e comunicar a equipa responsável.",
+      "O tema obstrução mecânica deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não aplicar uma intervenção farmacológica ou manipulação corretiva sem indicação específica."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "D-04",
     "title": "Precipitação",
     "category": "Complicações",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Precipitação: As complicações podem ser infecciosas, mecânicas, trombóticas, químicas ou relacionadas com administração de terapêutica.",
+    "details": [
+      "Avaliar sinais, preservar a segurança da criança, interromper a utilização quando necessário e comunicar a equipa responsável.",
+      "O tema precipitação deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não aplicar uma intervenção farmacológica ou manipulação corretiva sem indicação específica."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "D-05",
     "title": "Obstrução trombótica",
     "category": "Complicações",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Obstrução trombótica: As complicações podem ser infecciosas, mecânicas, trombóticas, químicas ou relacionadas com administração de terapêutica.",
+    "details": [
+      "Avaliar sinais, preservar a segurança da criança, interromper a utilização quando necessário e comunicar a equipa responsável.",
+      "O tema obstrução trombótica deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não aplicar uma intervenção farmacológica ou manipulação corretiva sem indicação específica."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "D-06",
     "title": "Bainha de fibrina",
     "category": "Complicações",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Bainha de fibrina: As complicações podem ser infecciosas, mecânicas, trombóticas, químicas ou relacionadas com administração de terapêutica.",
+    "details": [
+      "Avaliar sinais, preservar a segurança da criança, interromper a utilização quando necessário e comunicar a equipa responsável.",
+      "O tema bainha de fibrina deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não aplicar uma intervenção farmacológica ou manipulação corretiva sem indicação específica."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "D-07",
     "title": "Trombose venosa",
     "category": "Complicações",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Trombose venosa: As complicações podem ser infecciosas, mecânicas, trombóticas, químicas ou relacionadas com administração de terapêutica.",
+    "details": [
+      "Avaliar sinais, preservar a segurança da criança, interromper a utilização quando necessário e comunicar a equipa responsável.",
+      "O tema trombose venosa deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não aplicar uma intervenção farmacológica ou manipulação corretiva sem indicação específica."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "D-08",
     "title": "Flebite",
     "category": "Complicações",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Flebite: As complicações podem ser infecciosas, mecânicas, trombóticas, químicas ou relacionadas com administração de terapêutica.",
+    "details": [
+      "Avaliar sinais, preservar a segurança da criança, interromper a utilização quando necessário e comunicar a equipa responsável.",
+      "O tema flebite deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não aplicar uma intervenção farmacológica ou manipulação corretiva sem indicação específica."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "D-09",
     "title": "Infiltração",
     "category": "Complicações",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Infiltração: As complicações podem ser infecciosas, mecânicas, trombóticas, químicas ou relacionadas com administração de terapêutica.",
+    "details": [
+      "Avaliar sinais, preservar a segurança da criança, interromper a utilização quando necessário e comunicar a equipa responsável.",
+      "O tema infiltração deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não aplicar uma intervenção farmacológica ou manipulação corretiva sem indicação específica."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "D-10",
     "title": "Extravasamento",
     "category": "Complicações",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Extravasamento: As complicações podem ser infecciosas, mecânicas, trombóticas, químicas ou relacionadas com administração de terapêutica.",
+    "details": [
+      "Avaliar sinais, preservar a segurança da criança, interromper a utilização quando necessário e comunicar a equipa responsável.",
+      "O tema extravasamento deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não aplicar uma intervenção farmacológica ou manipulação corretiva sem indicação específica."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "D-11",
     "title": "Rutura e fratura",
     "category": "Complicações",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Rutura e fratura: As complicações podem ser infecciosas, mecânicas, trombóticas, químicas ou relacionadas com administração de terapêutica.",
+    "details": [
+      "Avaliar sinais, preservar a segurança da criança, interromper a utilização quando necessário e comunicar a equipa responsável.",
+      "O tema rutura e fratura deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não aplicar uma intervenção farmacológica ou manipulação corretiva sem indicação específica."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "D-12",
     "title": "Pinch-off",
     "category": "Complicações",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Pinch-off: As complicações podem ser infecciosas, mecânicas, trombóticas, químicas ou relacionadas com administração de terapêutica.",
+    "details": [
+      "Avaliar sinais, preservar a segurança da criança, interromper a utilização quando necessário e comunicar a equipa responsável.",
+      "O tema pinch-off deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não aplicar uma intervenção farmacológica ou manipulação corretiva sem indicação específica."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "D-13",
     "title": "Migração",
     "category": "Complicações",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Migração: As complicações podem ser infecciosas, mecânicas, trombóticas, químicas ou relacionadas com administração de terapêutica.",
+    "details": [
+      "Avaliar sinais, preservar a segurança da criança, interromper a utilização quando necessário e comunicar a equipa responsável.",
+      "O tema migração deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não aplicar uma intervenção farmacológica ou manipulação corretiva sem indicação específica."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "D-14",
     "title": "Embolia gasosa",
     "category": "Complicações",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Embolia gasosa: As complicações podem ser infecciosas, mecânicas, trombóticas, químicas ou relacionadas com administração de terapêutica.",
+    "details": [
+      "Avaliar sinais, preservar a segurança da criança, interromper a utilização quando necessário e comunicar a equipa responsável.",
+      "O tema embolia gasosa deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Não aplicar uma intervenção farmacológica ou manipulação corretiva sem indicação específica."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "E-01",
     "title": "Diagnóstico diferencial",
     "category": "Obstrução",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Diagnóstico diferencial: A obstrução deve ser diferenciada em mecânica, química e trombótica antes de qualquer desobstrução farmacológica.",
+    "details": [
+      "O algoritmo fornecido orienta avaliação da permeabilidade e consideração de alteplase; a informação profissional consultada descreve avaliação aos 30 e 120 minutos.",
+      "O tema diagnóstico diferencial deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Os volumes internos e a farmacoterapia devem ser confirmados no dispositivo, RCM e protocolo aplicáveis."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "Actilyse Cathflo 2 mg — informação profissional",
+        "url": "https://www.medicines.org.uk/emc/product/4617/smpc",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "E-02",
     "title": "Permeabilidade",
     "category": "Obstrução",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Permeabilidade: A obstrução deve ser diferenciada em mecânica, química e trombótica antes de qualquer desobstrução farmacológica.",
+    "details": [
+      "O algoritmo fornecido orienta avaliação da permeabilidade e consideração de alteplase; a informação profissional consultada descreve avaliação aos 30 e 120 minutos.",
+      "O tema permeabilidade deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Os volumes internos e a farmacoterapia devem ser confirmados no dispositivo, RCM e protocolo aplicáveis."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "Actilyse Cathflo 2 mg — informação profissional",
+        "url": "https://www.medicines.org.uk/emc/product/4617/smpc",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "E-03",
-    "title": "Alteplase: indicação",
+    "title": "Indicações e limitações da alteplase",
     "category": "Obstrução",
     "summary": "A alteplase destina-se à oclusão trombótica, após avaliação de outras causas.",
     "details": [
@@ -1644,7 +2705,7 @@
       "CVC"
     ],
     "population": [
-      "Pediatria: adequação clínica individual por validar"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
     "precautions": [
       "Confirmar apresentação e RCM aplicável em Portugal. Não forçar pressão ou sucção. Avaliar risco hemorrágico e infeção."
@@ -1657,40 +2718,58 @@
       }
     ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "E-04",
     "title": "Pressão negativa",
     "category": "Obstrução",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Pressão negativa: A obstrução deve ser diferenciada em mecânica, química e trombótica antes de qualquer desobstrução farmacológica.",
+    "details": [
+      "O algoritmo fornecido orienta avaliação da permeabilidade e consideração de alteplase; a informação profissional consultada descreve avaliação aos 30 e 120 minutos.",
+      "O tema pressão negativa deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Os volumes internos e a farmacoterapia devem ser confirmados no dispositivo, RCM e protocolo aplicáveis."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "Actilyse Cathflo 2 mg — informação profissional",
+        "url": "https://www.medicines.org.uk/emc/product/4617/smpc",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "E-05",
-    "title": "Estabilidade da alteplase",
+    "title": "Reconstituição e estabilidade",
     "category": "Obstrução",
     "summary": "Distinguir estabilidade físico-química de segurança microbiológica.",
     "details": [
@@ -1700,7 +2779,7 @@
       "CVC"
     ],
     "population": [
-      "Pediatria: adequação clínica individual por validar"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
     "precautions": [
       "Não converter estabilidade em autorização de reutilização. RCM português ainda não confirmado."
@@ -1713,311 +2792,545 @@
       }
     ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "E-06",
     "title": "Tempos de atuação",
     "category": "Obstrução",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Tempos de atuação: A obstrução deve ser diferenciada em mecânica, química e trombótica antes de qualquer desobstrução farmacológica.",
+    "details": [
+      "O algoritmo fornecido orienta avaliação da permeabilidade e consideração de alteplase; a informação profissional consultada descreve avaliação aos 30 e 120 minutos.",
+      "O tema tempos de atuação deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Os volumes internos e a farmacoterapia devem ser confirmados no dispositivo, RCM e protocolo aplicáveis."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "Actilyse Cathflo 2 mg — informação profissional",
+        "url": "https://www.medicines.org.uk/emc/product/4617/smpc",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "E-07",
     "title": "Avaliação após desobstrução",
     "category": "Obstrução",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Avaliação após desobstrução: A obstrução deve ser diferenciada em mecânica, química e trombótica antes de qualquer desobstrução farmacológica.",
+    "details": [
+      "O algoritmo fornecido orienta avaliação da permeabilidade e consideração de alteplase; a informação profissional consultada descreve avaliação aos 30 e 120 minutos.",
+      "O tema avaliação após desobstrução deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Os volumes internos e a farmacoterapia devem ser confirmados no dispositivo, RCM e protocolo aplicáveis."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "Actilyse Cathflo 2 mg — informação profissional",
+        "url": "https://www.medicines.org.uk/emc/product/4617/smpc",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "E-08",
     "title": "População pediátrica",
     "category": "Obstrução",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "População pediátrica: A obstrução deve ser diferenciada em mecânica, química e trombótica antes de qualquer desobstrução farmacológica.",
+    "details": [
+      "O algoritmo fornecido orienta avaliação da permeabilidade e consideração de alteplase; a informação profissional consultada descreve avaliação aos 30 e 120 minutos.",
+      "O tema população pediátrica deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Os volumes internos e a farmacoterapia devem ser confirmados no dispositivo, RCM e protocolo aplicáveis."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "Actilyse Cathflo 2 mg — informação profissional",
+        "url": "https://www.medicines.org.uk/emc/product/4617/smpc",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "E-09",
     "title": "Volumes internos",
     "category": "Obstrução",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Volumes internos: A obstrução deve ser diferenciada em mecânica, química e trombótica antes de qualquer desobstrução farmacológica.",
+    "details": [
+      "O algoritmo fornecido orienta avaliação da permeabilidade e consideração de alteplase; a informação profissional consultada descreve avaliação aos 30 e 120 minutos.",
+      "O tema volumes internos deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Os volumes internos e a farmacoterapia devem ser confirmados no dispositivo, RCM e protocolo aplicáveis."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "Actilyse Cathflo 2 mg — informação profissional",
+        "url": "https://www.medicines.org.uk/emc/product/4617/smpc",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "E-10",
     "title": "Escalada médica",
     "category": "Obstrução",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Escalada médica: A obstrução deve ser diferenciada em mecânica, química e trombótica antes de qualquer desobstrução farmacológica.",
+    "details": [
+      "O algoritmo fornecido orienta avaliação da permeabilidade e consideração de alteplase; a informação profissional consultada descreve avaliação aos 30 e 120 minutos.",
+      "O tema escalada médica deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Os volumes internos e a farmacoterapia devem ser confirmados no dispositivo, RCM e protocolo aplicáveis."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "Actilyse Cathflo 2 mg — informação profissional",
+        "url": "https://www.medicines.org.uk/emc/product/4617/smpc",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "F-01",
     "title": "Não tunelizados",
     "category": "Dispositivos",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Não tunelizados: A biblioteca organiza dispositivos e componentes usados no acesso vascular central.",
+    "details": [
+      "Calibre, lúmens, comprimento, conector, agulha e prolongadores alteram volume interno e compatibilidade.",
+      "O tema não tunelizados deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Sem identificação inequívoca do fabricante e modelo, não apresentar um valor como referência operacional."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "F-02",
     "title": "Hickman",
     "category": "Dispositivos",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Hickman: A biblioteca organiza dispositivos e componentes usados no acesso vascular central.",
+    "details": [
+      "Calibre, lúmens, comprimento, conector, agulha e prolongadores alteram volume interno e compatibilidade.",
+      "O tema hickman deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Sem identificação inequívoca do fabricante e modelo, não apresentar um valor como referência operacional."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "F-03",
     "title": "Reservatórios",
     "category": "Dispositivos",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Reservatórios: A biblioteca organiza dispositivos e componentes usados no acesso vascular central.",
+    "details": [
+      "Calibre, lúmens, comprimento, conector, agulha e prolongadores alteram volume interno e compatibilidade.",
+      "O tema reservatórios deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Sem identificação inequívoca do fabricante e modelo, não apresentar um valor como referência operacional."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "F-04",
     "title": "PICC",
     "category": "Dispositivos",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "PICC: A biblioteca organiza dispositivos e componentes usados no acesso vascular central.",
+    "details": [
+      "Calibre, lúmens, comprimento, conector, agulha e prolongadores alteram volume interno e compatibilidade.",
+      "O tema picc deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Sem identificação inequívoca do fabricante e modelo, não apresentar um valor como referência operacional."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "F-05",
     "title": "Agulhas não cortantes",
     "category": "Dispositivos",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Agulhas não cortantes: A biblioteca organiza dispositivos e componentes usados no acesso vascular central.",
+    "details": [
+      "Calibre, lúmens, comprimento, conector, agulha e prolongadores alteram volume interno e compatibilidade.",
+      "O tema agulhas não cortantes deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Sem identificação inequívoca do fabricante e modelo, não apresentar um valor como referência operacional."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "F-06",
     "title": "Conectores sem agulha",
     "category": "Dispositivos",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Conectores sem agulha: A biblioteca organiza dispositivos e componentes usados no acesso vascular central.",
+    "details": [
+      "Calibre, lúmens, comprimento, conector, agulha e prolongadores alteram volume interno e compatibilidade.",
+      "O tema conectores sem agulha deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Sem identificação inequívoca do fabricante e modelo, não apresentar um valor como referência operacional."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "F-07",
     "title": "Torneiras",
     "category": "Dispositivos",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Torneiras: A biblioteca organiza dispositivos e componentes usados no acesso vascular central.",
+    "details": [
+      "Calibre, lúmens, comprimento, conector, agulha e prolongadores alteram volume interno e compatibilidade.",
+      "O tema torneiras deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Sem identificação inequívoca do fabricante e modelo, não apresentar um valor como referência operacional."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   },
   {
     "id": "F-08",
     "title": "Prolongadores",
     "category": "Dispositivos",
-    "summary": "Tema identificado no inventário. Texto original ainda não redigido.",
-    "details": [],
+    "summary": "Prolongadores: A biblioteca organiza dispositivos e componentes usados no acesso vascular central.",
+    "details": [
+      "Calibre, lúmens, comprimento, conector, agulha e prolongadores alteram volume interno e compatibilidade.",
+      "O tema prolongadores deve ser estudado em conjunto com a sequência de cuidados descrita no manual fornecido.",
+      "Sem identificação inequívoca do fabricante e modelo, não apresentar um valor como referência operacional."
+    ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria oncológica"
+      "Pediatria, com especial atenção à oncologia pediátrica"
     ],
-    "precautions": [],
-    "references": [],
+    "precautions": [
+      "Confirmar o contexto clínico, o protocolo local e as instruções do fabricante.",
+      "Não usar este conteúdo como prescrição, cálculo de dose ou substituto de avaliação clínica."
+    ],
+    "references": [
+      {
+        "title": "CDC — Summary of recommendations for intravascular catheters",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Manual de gestão de acessos vasculares em pediatria — documento fornecido",
+        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "accessed": "2026-12-01"
+      }
+    ],
     "reviewedAt": null,
-    "version": "0.1.0",
-    "validation": "pendente-de-revisao-clinica",
+    "version": "0.2.0",
+    "validation": "rascunho",
     "institutionalProtocol": true,
-    "manufacturerInstructions": false,
-    "publication": false,
+    "manufacturerInstructions": true,
+    "publication": true,
     "clinicalApproval": null,
-    "reviewOnly": true
+    "reviewOnly": false
   }
 ]

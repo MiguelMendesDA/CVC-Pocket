@@ -5,6 +5,11 @@ if(process.argv.includes('--review-content')){
  console.log('Review release: draft content only; clinical publication remains blocked.');
  process.exit(0);
 }
+if(process.argv.includes('--educational-content')){
+ if(!content.length||content.some(item=>item.validation!=='rascunho'||item.publication!==true))throw Error('Educational release must contain public educational records.');
+ console.log('Educational release: content is published as working material, without clinical approval claims.');
+ process.exit(0);
+}
 if(process.argv.includes('--interface-only')){
  if(content.length)throw Error('Interface-only publication requires an empty clinical dataset.');
  console.log('Interface-only release: no clinical recommendations included.');

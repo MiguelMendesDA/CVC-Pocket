@@ -7,8 +7,8 @@ on:
         required: true
         type: boolean
         default: false
-      review_mode:
-        description: Publish the 83 draft topics for review, clearly marked as unvalidated
+      educational_mode:
+        description: Publish the 83 educational topics as working material
         required: true
         type: boolean
         default: true
@@ -30,9 +30,9 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - if: inputs.review_mode
-        run: node scripts/check-release.mjs --review-content
-      - if: ${{ !inputs.review_mode }}
+      - if: inputs.educational_mode
+        run: node scripts/check-release.mjs --educational-content
+      - if: ${{ !inputs.educational_mode }}
         run: node scripts/check-release.mjs
       - run: npm run build -- --mode github-pages
       - run: node scripts/check-public-content.mjs

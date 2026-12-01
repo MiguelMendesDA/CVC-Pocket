@@ -34,10 +34,11 @@ test('mobile menu has readable labels and closes after navigation and Escape',as
  await page.evaluate(()=>document.fonts.ready);
  expect(await page.evaluate(()=>document.fonts.check('16px "Inter Variable"'))).toBe(true);
 });
-test('review mode exposes draft topics with their status',async({page})=>{
+test('educational mode exposes all topics with content',async({page})=>{
  await page.goto('/#Manutenção');
- await expect(page.getByRole('button',{name:'Higiene das mãos'})).toBeVisible();
- await page.getByRole('button',{name:'Higiene das mãos'}).click();
- await expect(page.getByText('RASCUNHO · PENDENTE DE REVISÃO CLÍNICA')).toBeVisible();
+ const hygiene=page.locator('button.card').filter({hasText:'Higiene das mãos'}).first();
+ await expect(hygiene).toBeVisible();
+ await hygiene.click();
+ await expect(page.getByText('A OMS inclui inserção, manutenção, acesso, substituição e remoção. A formação deve abranger os cinco momentos e a técnica de higiene.')).toBeVisible();
  await expect(page.getByText('Consulta detalhada e fundamentação')).toBeVisible();
 });
