@@ -7,7 +7,9 @@
     "details": [
       "Conceito — o que define um acesso como central é a localização da extremidade no sistema venoso central. O local de entrada na pele não basta para o classificar: um PICC entra por uma veia periférica e termina centralmente.",
       "Aplicação em oncologia — o dispositivo pode servir quimioterapia, suporte nutricional, transfusões e colheitas, reduzindo punções repetidas. A circulação central favorece a diluição das soluções; não elimina extravasamento, trombose ou infeção.",
-      "Decisão de cuidado — relacionar a necessidade terapêutica com o tipo de acesso, posição da ponta, função e estado da criança. Um cateter tecnicamente permeável pode continuar a ser inadequado para determinada administração."
+      "Decisão de cuidado — relacionar a necessidade terapêutica com o tipo de acesso, posição da ponta, função e estado da criança. Um cateter tecnicamente permeável pode continuar a ser inadequado para determinada administração.",
+      "Indicações — considerar terapêutica irritante ou vesicante, soluções de elevada osmolaridade, nutrição parentérica, transfusões, colheitas repetidas e dificuldade previsível de acesso periférico. A indicação deve ser revista durante todo o tratamento.",
+      "Raciocínio — comparar benefício de preservar a rede venosa com riscos de infeção, trombose, complicação mecânica, dor e sedação. O CVC é uma ferramenta terapêutica, não um objetivo permanente."
     ],
     "precautions": [
       "Distinguir a existência de um CVC da autorização para o utilizar: a confirmação inicial e a avaliação antes de cada acesso têm finalidades diferentes."
@@ -48,7 +50,9 @@
     "details": [
       "Anatomia — as veias jugulares e subclávias comunicam com as braquiocefálicas e a veia cava superior. Os acessos inferiores relacionam-se com a veia cava inferior. No PICC, o trajeto começa frequentemente numa veia do braço.",
       "Relações clínicas — o vaso, o trajeto subcutâneo e a ponta são estruturas diferentes. Dor no local de saída não localiza obrigatoriamente o problema na ponta; edema do braço ou do pescoço pode traduzir compromisso do retorno venoso.",
-      "Avaliação — observar o território drenado pelo vaso, comparar membros e integrar alterações de cor, circulação superficial, sensibilidade e função do acesso. Uma lesão profunda pode existir sem alteração evidente junto ao penso."
+      "Avaliação — observar o território drenado pelo vaso, comparar membros e integrar alterações de cor, circulação superficial, sensibilidade e função do acesso. Uma lesão profunda pode existir sem alteração evidente junto ao penso.",
+      "Avaliação clínica — conhecer o vaso de entrada e o território de drenagem permite reconhecer edema, circulação colateral, dor e alterações de perfusão. A criança pode não localizar bem a dor, pelo que a comparação entre lados é útil.",
+      "Inserção segura — a escolha do vaso depende de anatomia, experiência, indicação e risco mecânico. A ecografia pode reduzir tentativas quando utilizada por profissional treinado e com manutenção de assepsia."
     ],
     "precautions": [
       "Não interpretar uma pele normal como prova de normalidade do trajeto intravascular."
@@ -89,7 +93,9 @@
     "details": [
       "Posição — nos acessos superiores, a região distal da cava superior e a junção cavo-auricular são referências frequentes. A posição aceitável exige interpretação da anatomia, idade e técnica de confirmação; não se deduz pelo comprimento externo isolado.",
       "Antes da utilização — confirmar que existe documentação da posição e autorização para uso. Retorno sanguíneo é um dado de função, mas não demonstra por si só a localização anatómica.",
-      "Durante a manutenção — comparar o comprimento externo com a referência inicial e investigar disfunção nova, palpitações, dor, edema ou deslocação. Crescimento e movimento tornam a vigilância particularmente relevante na criança."
+      "Durante a manutenção — comparar o comprimento externo com a referência inicial e investigar disfunção nova, palpitações, dor, edema ou deslocação. Crescimento e movimento tornam a vigilância particularmente relevante na criança.",
+      "Confirmação — usar o método definido para o dispositivo e a situação clínica, que pode incluir imagem ou técnicas intracavitárias. Documentar a referência inicial evita interpretar um comprimento posterior sem comparação.",
+      "Sinais de mudança — palpitações, dor torácica, tosse durante administração, alteração de retorno, edema ou exteriorização devem suspender a utilização até esclarecimento."
     ],
     "precautions": [
       "Não reintroduzir na pele um segmento exteriorizado nem retomar terapêutica de risco sem esclarecimento de uma suspeita de migração."
@@ -130,7 +136,9 @@
     "details": [
       "Avaliação inicial — considerar duração e frequência das administrações, características das soluções, necessidade de colheitas, terapêuticas simultâneas e condição da rede vascular. Incluir antecedentes de trombose, infeção e acessos anteriores.",
       "Comparação — um acesso externo facilita utilização frequente; um reservatório reduz componentes externos nos períodos sem tratamento, mas exige punção. O PICC evita uma câmara subcutânea, embora mantenha cuidados com o segmento externo.",
-      "Decisão partilhada — ponderar dor, sedação, autonomia, escola, atividade física e capacidade de apoio familiar. A OMS 2026 favorece um lúmen em acessos de longa duração quando não existe necessidade específica de vários."
+      "Decisão partilhada — ponderar dor, sedação, autonomia, escola, atividade física e capacidade de apoio familiar. A OMS 2026 favorece um lúmen em acessos de longa duração quando não existe necessidade específica de vários.",
+      "Compatibilidade — considerar concentração, pH, osmolaridade, viscosidade e necessidade de infusões simultâneas. O número de lúmens deve refletir incompatibilidades reais e previsíveis, não uma preferência abstrata.",
+      "Participação — explicar opções à criança e cuidadores, incluindo cuidados diários, impacto na atividade, necessidade de punções e plano de remoção. A decisão deve ser multidisciplinar."
     ],
     "precautions": [
       "Mais lúmens não significam automaticamente melhor acesso: cada um acrescenta conexões e trabalho de manutenção."
@@ -171,7 +179,9 @@
     "details": [
       "Estrutura — o cateter entra na veia junto ao ponto de punção cutânea, sem um longo túnel subcutâneo nem cuff de integração. Possui um ou vários lúmens externos, habitualmente com saídas internas a diferentes níveis.",
       "Cuidados — o penso e a estabilização protegem um ponto de entrada continuamente presente. Identificar cada via, observar o local e prevenir tração durante mobilização, transferências e higiene.",
-      "Duração — curta duração descreve o uso habitual, não uma obrigação de remover ao sétimo dia. A necessidade, função, complicações e possibilidade de um acesso mais adequado determinam a continuidade."
+      "Duração — curta duração descreve o uso habitual, não uma obrigação de remover ao sétimo dia. A necessidade, função, complicações e possibilidade de um acesso mais adequado determinam a continuidade.",
+      "Indicações — útil em cuidados críticos, necessidade de acesso imediato ou utilização previsivelmente curta. Se a necessidade se prolongar, reavaliar se outra tecnologia oferece melhor equilíbrio de risco.",
+      "Vigilância — fixação, penso, conexões e local de inserção estão continuamente expostos. Cada lúmen deve ter função definida e ser removido logo que o acesso deixe de ser essencial."
     ],
     "precautions": [
       "Não substituir um CVC íntegro apenas porque atingiu uma data arbitrária; avaliar diariamente se continua necessário."
@@ -212,7 +222,9 @@
     "details": [
       "Estrutura — o cateter percorre um túnel entre a entrada venosa e a saída cutânea. O cuff promove integração tecidular e estabilização; não torna o trajeto imune a infeção nem dispensa fixação durante a cicatrização.",
       "Utilização — são úteis quando se prevê acesso frequente e prolongado. A ausência de punção a cada utilização pode reduzir sofrimento, mas o segmento externo exige proteção quotidiana e manutenção de cada lúmen.",
-      "Avaliação — distinguir ponto de saída, túnel e local de abordagem cirúrgica. Dor ou eritema ao longo do túnel, secreção e cuff visível requerem avaliação, mesmo que o cateter ainda permita perfusão."
+      "Avaliação — distinguir ponto de saída, túnel e local de abordagem cirúrgica. Dor ou eritema ao longo do túnel, secreção e cuff visível requerem avaliação, mesmo que o cateter ainda permita perfusão.",
+      "Cuff — a integração estabiliza o segmento e constitui uma barreira parcial ao avanço externo de microrganismos, mas não substitui pele íntegra, penso e técnica assética. Não manipular o cuff através da pele.",
+      "Seguimento — medir e observar o segmento externo, avaliar túnel e saída e ensinar proteção durante banho, roupa e mobilização. Um cateter estável pode continuar a ter infeção ou trombose."
     ],
     "precautions": [
       "Não definir cicatrização completa apenas por um número fixo de dias nem empurrar um cuff exteriorizado."
@@ -253,7 +265,9 @@
     "details": [
       "Estrutura — uma câmara com septo puncionável liga-se ao cateter intravascular. Quando a pele está cicatrizada e não existe agulha, o dispositivo não apresenta uma conexão externa aberta.",
       "Acesso — a punção atravessa pele e septo com agulha não cortante. Exige localização da câmara, analgesia adequada, assepsia, estabilização e confirmação de função antes da administração.",
-      "Vigilância — observar a pele sobre a câmara e o local da agulha. Edema, dor durante infusão, humidade ou perda de retorno podem indicar deslocação, extravasamento ou outra disfunção, mesmo sem alarme da bomba."
+      "Vigilância — observar a pele sobre a câmara e o local da agulha. Edema, dor durante infusão, humidade ou perda de retorno podem indicar deslocação, extravasamento ou outra disfunção, mesmo sem alarme da bomba.",
+      "Vantagens — reduz componentes externos nos intervalos sem tratamento e pode facilitar vida escolar e atividade. O acesso requer uma punção sempre que é utilizado e pode exigir analgesia e preparação emocional.",
+      "Riscos específicos — extravasamento, rotação da câmara, erosão da pele, infeção da bolsa e fratura do cateter. A inspeção inclui a área sobre toda a câmara, não apenas o ponto de punção."
     ],
     "precautions": [
       "A implantação total não elimina infeção ou extravasamento; uma câmara subcutânea também pode sofrer rotação ou erosão."
@@ -294,7 +308,9 @@
     "details": [
       "Seleção — comprimento e calibre são decisões distintas. O comprimento deve permitir alcançar a base da câmara sem deixar instabilidade ou provocar compressão excessiva da pele. O calibre influencia fluxo e requisitos da terapêutica.",
       "Aplicação — preparar e purgar o conjunto, localizar o septo, puncionar com controlo e fixar a agulha. Uma agulha aparentemente bem posicionada continua a exigir avaliação da permeabilidade.",
-      "Durante o uso — manter o ponto de punção observável e a extensão sem tração. Se surgir dor, edema ou fuga, parar a administração e esclarecer a causa antes de retomar."
+      "Durante o uso — manter o ponto de punção observável e a extensão sem tração. Se surgir dor, edema ou fuga, parar a administração e esclarecer a causa antes de retomar.",
+      "Escolha — verificar profundidade da câmara, calibre necessário, comprimento da agulha e compatibilidade com a pressão prevista. Agulha mais longa não é automaticamente mais segura.",
+      "Cuidados — não rodar ou corrigir a agulha enquanto está ligada. Se a ponta não estiver na câmara, a infusão pode lesar o tecido e o septo pode ser danificado."
     ],
     "precautions": [
       "Uma agulha comum pode lesar o septo. A designação “não cortante” também não demonstra compatibilidade com injeção de contraste sob pressão."
@@ -335,7 +351,9 @@
     "details": [
       "Estrutura — um cateter longo progride a partir de uma veia periférica até à circulação central. Um midline permanece periférico e não é equivalente a um PICC para a administração de soluções que exigem acesso central.",
       "Manutenção — observar a entrada cutânea, estabilizador, comprimento externo, braço e território venoso. O segmento externo pode sofrer tração durante vestir, brincar ou transferir a criança.",
-      "Complicações — edema unilateral, dor, dificuldade de aspiração ou alteração do comprimento externo exigem avaliação de trombose, migração ou obstrução. Não atribuir toda a disfunção a um lúmen estreito."
+      "Complicações — edema unilateral, dor, dificuldade de aspiração ou alteração do comprimento externo exigem avaliação de trombose, migração ou obstrução. Não atribuir toda a disfunção a um lúmen estreito.",
+      "Indicações — pode ser opção para tratamentos intermédios ou prolongados quando se pretende evitar um reservatório ou cirurgia torácica. A escolha depende do acesso periférico, duração e características da terapêutica.",
+      "Vigilância — medir o segmento externo, observar braço e penso, proteger da tração e avaliar risco de trombose. O retorno e a infusão devem ser avaliados antes de terapias de risco."
     ],
     "precautions": [
       "Não extrapolar taxas de fluxo, capacidade de colheita ou tolerância à pressão a partir do nome PICC."
@@ -376,7 +394,9 @@
     "details": [
       "Materiais — silicone e poliuretano apresentam propriedades diferentes de flexibilidade e resistência. A parede, o diâmetro interno e a construção do dispositivo influenciam o fluxo e a resposta à manipulação.",
       "Aplicação — uma solução adequada para a pele não é necessariamente adequada para imersão prolongada do cateter. Produtos de limpeza, adesivos, solventes e clamps podem alterar integridade ou superfície.",
-      "Inspeção — procurar fissuras, deformação, rigidez nova, fugas ou alteração das conexões. A aparência externa não quantifica a pressão máxima segura nem autoriza reparação improvisada."
+      "Inspeção — procurar fissuras, deformação, rigidez nova, fugas ou alteração das conexões. A aparência externa não quantifica a pressão máxima segura nem autoriza reparação improvisada.",
+      "Compatibilidade — o material do cateter deve ser relacionado com os fármacos, solventes, pressão e temperatura a que será exposto. Compatibilidade química e resistência mecânica são perguntas diferentes.",
+      "Ponto de decisão — consultar a ficha técnica específica quando se planeia injeção sob pressão, administração de contrastes, utilização de álcool ou contacto com adesivos. A ausência de informação não equivale a compatibilidade."
     ],
     "precautions": [
       "Não utilizar pinças traumáticas, tesouras junto ao cateter ou solventes não identificados para retirar adesivos."
@@ -417,7 +437,9 @@
     "details": [
       "Interpretação — um French corresponde a um terço de milímetro de diâmetro externo. Dois cateteres com o mesmo French podem ter diâmetros internos, comprimentos e volumes diferentes.",
       "Lúmens — num dispositivo multilúmen, cada via pode ter calibre, saída e volume próprios. A cor identifica uma via naquele modelo, não uma equivalência universal entre dispositivos.",
-      "Escolha — relacionar calibre com vaso disponível e necessidades de infusão, evitando ocupar desnecessariamente o lúmen venoso. O número de vias deve responder a terapias simultâneas que efetivamente o exigem."
+      "Escolha — relacionar calibre com vaso disponível e necessidades de infusão, evitando ocupar desnecessariamente o lúmen venoso. O número de vias deve responder a terapias simultâneas que efetivamente o exigem.",
+      "Fluxo e pressão — o fluxo depende do diâmetro interno, comprimento, viscosidade, altura da coluna e pressão aplicada. Aumentar a força sobre o êmbolo pode lesar o cateter sem produzir um fluxo seguro.",
+      "Decisão pediátrica — selecionar capacidade e número de lúmens pelo menor conjunto que cumpre as necessidades. Registar o modelo exato é parte do cuidado porque permite recuperar volumes e limites corretos."
     ],
     "precautions": [
       "Não calcular locking ou alteplase a partir do French, da cor ou do volume conhecido de outro cateter."
@@ -458,7 +480,9 @@
     "details": [
       "Dimensão física — pequenos volumes de sangue ou soluções podem ser relevantes. Somar flushing, diluentes e colheitas ao plano de cuidados, especialmente em lactentes ou restrição hídrica.",
       "Desenvolvimento — a criança pode não verbalizar ardor, dor ou dispneia. Observar choro, defesa do membro, mudança de comportamento e associação temporal com a manipulação.",
-      "Experiência do procedimento — preparar com linguagem adequada à idade, antecipar analgesia e usar distração e participação familiar. Uma contenção desnecessária pode aumentar sofrimento e tração do acesso."
+      "Experiência do procedimento — preparar com linguagem adequada à idade, antecipar analgesia e usar distração e participação familiar. Uma contenção desnecessária pode aumentar sofrimento e tração do acesso.",
+      "Comunicação — adaptar a explicação, utilizar escalas de dor adequadas e envolver cuidadores sem transferir para a família decisões técnicas. O medo pode provocar movimentos que comprometem a fixação.",
+      "Sinais não verbais — observar expressão, postura, proteção do membro, choro ao flush e alteração súbita de atividade. Estes sinais devem ser investigados, não atribuídos automaticamente à ansiedade."
     ],
     "precautions": [
       "Não aplicar automaticamente volumes, limiares ou estratégias estudadas em adultos a todas as idades pediátricas."
@@ -499,7 +523,9 @@
     "details": [
       "Consulta rápida — preparar o material, higienizar as mãos e evitar voltar a tocar em superfícies ambientais antes de aceder ao sistema. Repetir a higiene se o circuito de assepsia for interrompido.",
       "Fundamentação — as mãos transportam microrganismos entre pele, superfícies e componentes. As luvas funcionam como barreira, mas também se contaminam e não corrigem uma técnica inadequada.",
-      "Execução — friccionar todas as superfícies das mãos com solução alcoólica quando apropriado; utilizar água e sabão perante sujidade visível. Deixar secar antes de calçar luvas. Remover luvas contaminadas antes de tocar em material limpo."
+      "Execução — friccionar todas as superfícies das mãos com solução alcoólica quando apropriado; utilizar água e sabão perante sujidade visível. Deixar secar antes de calçar luvas. Remover luvas contaminadas antes de tocar em material limpo.",
+      "Momentos críticos — higienizar antes de preparar material, antes de tocar numa parte crítica, antes de aceder ao CVC e depois de terminar. Higienizar também após contacto com o ambiente ou com a criança.",
+      "Erro frequente — calçar luvas depois de tocar em superfícies não preparadas ou manter as mesmas luvas entre tarefa suja e tarefa assética. Planear o procedimento reduz interrupções."
     ],
     "precautions": [
       "Tocar no telemóvel, cortina, cama ou teclado com luvas invalida a pressuposta limpeza dessas luvas para continuar a tarefa."
@@ -540,7 +566,9 @@
     "details": [
       "Consulta rápida — retirar objetos desnecessários, limpar a sujidade e desinfetar a superfície antes de dispor o material. Manter zonas limpas e usadas fisicamente separadas.",
       "Execução — permitir que a superfície complete o tempo de contacto do desinfetante e seque. Abrir embalagens sem tocar em pontas, conexões ou superfícies estéreis. Manter líquidos e material usado afastados da área preparada.",
-      "Fundamentação — limpar remove matéria orgânica; desinfetar reduz a carga microbiana. Aplicar álcool sobre sangue ou resíduos não substitui a limpeza prévia. Uma superfície desinfetada não se transforma num campo estéril."
+      "Fundamentação — limpar remove matéria orgânica; desinfetar reduz a carga microbiana. Aplicar álcool sobre sangue ou resíduos não substitui a limpeza prévia. Uma superfície desinfetada não se transforma num campo estéril.",
+      "Preparação — organizar o material pela ordem de utilização e garantir iluminação suficiente. Deixar o material estéril fechado até ao momento de uso reduz exposição desnecessária.",
+      "Reavaliação — se houver derrame, queda de material ou entrada de pessoa na área, parar e decidir que componentes precisam de ser substituídos."
     ],
     "precautions": [
       "Se uma extremidade estéril tocar na mesa, não a considerar utilizável apenas porque a mesa foi desinfetada."
@@ -581,7 +609,9 @@
     "details": [
       "Consulta rápida — identificar partes críticas antes de começar: ponta da seringa, conexão, superfície desinfetada do conector, extremidade da agulha e local preparado para punção.",
       "Execução — manipular pelas zonas não críticas, limitar o tempo de exposição e evitar cruzar material usado sobre o campo. Quando o contacto com uma parte crítica for inevitável, utilizar uma barreira estéril adequada.",
-      "Fundamentação — a assepsia depende do percurso de cada componente, não apenas das luvas. A complexidade e duração do procedimento aumentam as oportunidades de contaminação e exigem planeamento do campo."
+      "Fundamentação — a assepsia depende do percurso de cada componente, não apenas das luvas. A complexidade e duração do procedimento aumentam as oportunidades de contaminação e exigem planeamento do campo.",
+      "Partes críticas — ponta do cateter, ponta da seringa, agulha, septo preparado e extremidade do conector não devem ser tocados. As zonas não críticas servem apenas para segurar e estabilizar.",
+      "Recuperação de falha — declarar a contaminação, afastar o item e substituí-lo. Prosseguir silenciosamente depois de um toque é uma fonte frequente de quebra de assepsia."
     ],
     "precautions": [
       "Perante toque acidental, interromper e substituir ou reprocessar o componente conforme a sua natureza; não prosseguir com assepsia duvidosa."
@@ -622,7 +652,9 @@
     "details": [
       "Consulta rápida — confirmar a tarefa, identificar o lúmen, avaliar criança e acesso, higienizar as mãos e preparar o material. Desinfetar a conexão e deixar secar antes de ligar.",
       "Execução — seguir visualmente a linha desde o recipiente até à criança, incluindo torneiras e clamps. Confirmar função, compatibilidade e ligações seguras; reduzir desconexões evitáveis e manter as partes críticas protegidas.",
-      "Conclusão — realizar a limpeza intraluminal necessária, terminar com a sequência de desconexão adequada à conexão presente e verificar ausência de tração, fuga ou via aberta."
+      "Conclusão — realizar a limpeza intraluminal necessária, terminar com a sequência de desconexão adequada à conexão presente e verificar ausência de tração, fuga ou via aberta.",
+      "Antes de iniciar — confirmar prescrição, solução, via e compatibilidade; explicar o procedimento e avaliar dor, ansiedade e posição da criança. Preparar um plano para uma desconexão inesperada.",
+      "Depois de terminar — verificar clamp, tampa, penso, fixação, volume residual e ausência de fugas. Comunicar qualquer diferença relativamente à avaliação inicial."
     ],
     "precautions": [
       "Um alarme de pressão ou uma resistência nova exige investigação; aumentar o limite da bomba não resolve a causa."
@@ -664,7 +696,9 @@
       "Consulta rápida — observar o ponto de inserção e perguntar por dor ou desconforto. Verificar humidade, descolamento, secreção e alterações da pele.",
       "Avaliação — um penso transparente permite inspeção sem desmontar a barreira. A palpação através do penso íntegro ajuda a identificar sensibilidade. A ausência de sinais externos não exclui infeção da corrente sanguínea.",
       "Perante suspeita — dor local, febre sem origem evidente ou outros sinais sugestivos justificam retirar o penso para examinar o local. A criança deve ser avaliada globalmente, incluindo evolução dos sintomas e tolerância à utilização do acesso.",
-      "Participação da criança — explicar que deve comunicar qualquer dor ou sensação diferente durante a perfusão. A família pode identificar alterações precoces, mas a avaliação clínica cabe à equipa."
+      "Participação da criança — explicar que deve comunicar qualquer dor ou sensação diferente durante a perfusão. A família pode identificar alterações precoces, mas a avaliação clínica cabe à equipa.",
+      "Inspeção sistemática — observar penso, pele, saída, túnel, suturas, estabilizador, extensões e comprimento externo. Comparar com a avaliação anterior torna alterações pequenas mais detetáveis.",
+      "Escalada — febre sem foco, dor nova, secreção, edema, linha que se exteriorizou ou alteração de função exigem comunicar antes de continuar a utilização."
     ],
     "references": [
       {
@@ -700,7 +734,9 @@
     "details": [
       "Consulta rápida — remover sujidade e resíduos, confirmar alergias, aplicar um antisséptico apropriado à pele e deixar secar completamente antes de puncionar ou colocar o penso.",
       "Escolha — a cloro-hexidina alcoólica é uma opção central na prevenção. Na contraindicação à cloro-hexidina, existem alternativas antissépticas, como iodóforos ou álcool a 70%; a escolha exige ponderação da idade e tolerância cutânea.",
-      "Pediatria — a pele neonatal, sobretudo prematura, tem maior vulnerabilidade a lesão química. Evitar acumulação de solução sob a criança ou materiais oclusivos e vigiar a pele após utilização."
+      "Pediatria — a pele neonatal, sobretudo prematura, tem maior vulnerabilidade a lesão química. Evitar acumulação de solução sob a criança ou materiais oclusivos e vigiar a pele após utilização.",
+      "Pele vulnerável — avaliar prematuridade, idade, dermatite, lesões, exposição anterior e localização. Retirar excesso de solução acumulada quando o produto e o procedimento o permitirem, evitando lesão química.",
+      "Registo educativo — ensinar que “limpar” e “desinfetar” não são sinónimos. Um produto pode remover sujidade sem reduzir suficientemente os microrganismos para uma punção."
     ],
     "precautions": [
       "Não soprar, abanar ou secar com compressa para acelerar a secagem. A alergia a um antisséptico não justifica substituir antissepsia por soro fisiológico."
@@ -744,7 +780,9 @@
       "Sequência de cuidado — avaliar o local, retirar a cobertura preservando a estabilidade do cateter, realizar antissepsia, deixar secar e aplicar a nova cobertura com técnica assética. Evitar tocar no local já preparado.",
       "Periodicidade — o CDC apresenta intervalos de dois dias para compressa e até sete dias para película em CVC de curta duração. Em pediatria, o risco de deslocação durante a troca pode justificar uma decisão individual diferente. Estes intervalos pertencem à guideline de 2011; não representam uma recomendação nova de 2024.",
       "Cateter tunelizado — a necessidade de manter penso num local de saída completamente cicatrizado permanece uma questão não resolvida nessa guideline. A cicatrização, por si só, não permite concluir que todos os locais possam ficar descobertos.",
-      "Atualização de 2026 — a OMS sugere intervalos de três dias ou mais quando se escolhe troca programada, com certeza muito baixa. A evidência desta recomendação refere-se a películas semipermeáveis íntegras e secas; não deve ser aplicada a pensos húmidos, descolados ou com compressa."
+      "Atualização de 2026 — a OMS sugere intervalos de três dias ou mais quando se escolhe troca programada, com certeza muito baixa. A evidência desta recomendação refere-se a películas semipermeáveis íntegras e secas; não deve ser aplicada a pensos húmidos, descolados ou com compressa.",
+      "Penso transparente — permite ver o local, mas não é adequado quando a humidade, sangue ou exsudado ficam retidos. Compressa pode ser preferível temporariamente, com inspeção mais frequente.",
+      "Troca — preparar todo o material antes de retirar a cobertura, manter uma mão a estabilizar o dispositivo e não contaminar o local preparado ao aplicar a nova película."
     ],
     "references": [
       {
@@ -785,7 +823,9 @@
     "details": [
       "Consulta rápida — observar bordos, janela de inspeção, humidade, sangue e exsudado. Avaliar também se a cobertura exerce pressão sobre a agulha ou se a extensão puxa o cateter.",
       "Interpretação — distinguir descolamento superficial de perda efetiva da barreira junto ao ponto de entrada. Avaliar a causa de falhas repetidas: transpiração, pele fragilizada, anatomia, adesivo ou fixação insuficiente.",
-      "Intervenção — substituir uma cobertura comprometida e corrigir a causa. Utilizar remoção cuidadosa para proteger a pele; lesão por adesivo pode criar nova porta de entrada e dificultar a manutenção."
+      "Intervenção — substituir uma cobertura comprometida e corrigir a causa. Utilizar remoção cuidadosa para proteger a pele; lesão por adesivo pode criar nova porta de entrada e dificultar a manutenção.",
+      "Critérios de falha — humidade, sangue, secreção, bordos levantados, janela deslocada e perda de fixação junto ao cateter exigem substituição ou avaliação.",
+      "Pele — remover adesivos devagar, na direção da pele, e inspecionar descamação ou maceração. Uma barreira cutânea lesada aumenta dor e dificulta adesão das coberturas seguintes."
     ],
     "precautions": [
       "Acrescentar sucessivas camadas de adesivo sobre humidade ou secreção pode esconder o problema e dificultar a observação."
@@ -826,7 +866,9 @@
     "details": [
       "Consulta rápida — identificar o modelo e o mecanismo, observar resíduos e integridade, desinfetar antes de aceder e manter a conexão seca e fechada.",
       "Funcionamento — a ligação e retirada da seringa podem deslocar líquido para dentro ou para fora do cateter. Essa característica ajuda a explicar refluxo e a necessidade de uma sequência de clampagem adequada.",
-      "Utilização — não assumir que todos os conectores têm o mesmo volume interno ou comportamento. Uma superfície externa limpa não permite excluir resíduos internos, fissuras ou contaminação por manipulação."
+      "Utilização — não assumir que todos os conectores têm o mesmo volume interno ou comportamento. Uma superfície externa limpa não permite excluir resíduos internos, fissuras ou contaminação por manipulação.",
+      "Acesso — antes de conectar, conferir que a tampa foi removida sem contaminar a membrana e que a seringa tem conexão compatível. Após desconectar, o ponto deve ficar protegido de imediato.",
+      "Falha — resistência ao conectar, fuga, fissura, tampa que não sela ou sangue persistente no conector justificam substituição e comunicação."
     ],
     "precautions": [
       "Não escolher a sequência de clampagem pela cor ou pelo nome genérico “bionector”; identificar o componente efetivamente instalado."
@@ -867,7 +909,9 @@
     "details": [
       "Consulta rápida — identificar as portas, a orientação do comando e a via fechada antes de qualquer administração. Proteger portas não utilizadas e evitar a comunicação do sistema com o ar.",
       "Execução — seguir o trajeto pretendido e confirmar que a mudança de posição não interrompe uma perfusão essencial nem conduz um medicamento à linha errada. Manter a montagem simples e acessível à inspeção.",
-      "Fundamentação — cada conexão cria uma oportunidade de toque e desconexão. O volume retido pode conter medicamento e ser administrado inadvertidamente ao alterar o fluxo ou realizar flushing."
+      "Fundamentação — cada conexão cria uma oportunidade de toque e desconexão. O volume retido pode conter medicamento e ser administrado inadvertidamente ao alterar o fluxo ou realizar flushing.",
+      "Segurança — rotular vias quando existe risco de confusão e manter o comando em posição que possa ser lida sem seguir a linha com a mão. Evitar torneiras escondidas sob o penso.",
+      "Após manipulação — confirmar visualmente o percurso aberto, fechar as portas não usadas e proteger a porta que será reutilizada."
     ],
     "precautions": [
       "Não usar uma porta descoberta e não rodar comandos sem compreender o efeito nas perfusões em curso."
@@ -908,7 +952,9 @@
     "details": [
       "Consulta rápida — manter ligações seguras, utilizar portas apropriadas para acesso e evitar desmontar o circuito para tarefas que possam ser realizadas sem o abrir.",
       "Vigilância — procurar ligações frouxas, fissuras, líquido nas conexões e componentes não utilizados. Sistemas complexos podem esconder vias abertas ou resíduos de terapias anteriores.",
-      "Fundamentação — fechado não significa estéril indefinidamente. O sistema continua a necessitar de assepsia, avaliação de integridade e substituição quando contaminado ou comprometido."
+      "Fundamentação — fechado não significa estéril indefinidamente. O sistema continua a necessitar de assepsia, avaliação de integridade e substituição quando contaminado ou comprometido.",
+      "Vantagem — reduzir desconexões diminui manipulação e oportunidade de entrada de ar ou microrganismos. O benefício depende de a montagem permanecer íntegra e acessível.",
+      "Limitação — muitos componentes podem aumentar volume morto, resistência e dificuldade de identificação. Simplificar o circuito quando já não existe indicação para cada ramal."
     ],
     "precautions": [
       "Não reconectar automaticamente uma linha que caiu ou cuja extremidade ficou exposta; preservar a segurança da criança e substituir o componente contaminado."
@@ -950,7 +996,9 @@
       "Consulta rápida — friccionar a superfície de acesso e zonas acessíveis com antisséptico adequado; respeitar o tempo de contacto validado e aguardar secagem completa.",
       "Execução — manter a superfície protegida após a desinfeção. Se houver novo toque, reiniciar a preparação. Resíduos de sangue ou sujidade exigem atenção antes de ligar uma seringa.",
       "Fundamentação — a eficácia resulta do produto, fricção, cobertura da superfície e tempo de contacto. Um número isolado de segundos não descreve toda a técnica. Tampas antissépticas também exigem utilização correta e não corrigem um componente danificado.",
-      "Referência nacional — a DGS 2022 especifica fricção durante 15 segundos com cloro-hexidina a 2% em álcool ou álcool a 70%, usando material estéril de uso único, seguida de secagem antes da conexão. A secagem completa continua necessária após a fricção."
+      "Referência nacional — a DGS 2022 especifica fricção durante 15 segundos com cloro-hexidina a 2% em álcool ou álcool a 70%, usando material estéril de uso único, seguida de secagem antes da conexão. A secagem completa continua necessária após a fricção.",
+      "Superfície — limpar sangue ou sujidade quando necessário e depois desinfetar a membrana e as zonas acessíveis. Fricção deve abranger toda a superfície de contacto, não apenas o centro.",
+      "Após secagem — não tocar, soprar ou voltar a cobrir o conector. Se a conexão cair ou tocar numa superfície, substituir a tampa ou componente conforme o procedimento."
     ],
     "precautions": [
       "Não ligar à superfície ainda molhada nem considerar uma passagem rápida equivalente a desinfeção completa."
@@ -1043,7 +1091,9 @@
     "details": [
       "Consulta rápida — avaliar o acesso, utilizar solução estéril compatível e observar a resposta durante a injeção. Interromper perante resistência, dor, edema ou fuga.",
       "Finalidade — resíduos de sangue, nutrição ou medicamentos podem permanecer no lúmen e nas extensões. A lavagem reduz contacto entre produtos incompatíveis e acumulação de material, mas não esteriliza o cateter.",
-      "Pediatria — definir o volume considerando o percurso completo e o balanço hídrico. A capacidade nominal da seringa não corresponde obrigatoriamente ao volume a administrar. Uma seringa de maior diâmetro também não torna seguro forçar o êmbolo."
+      "Pediatria — definir o volume considerando o percurso completo e o balanço hídrico. A capacidade nominal da seringa não corresponde obrigatoriamente ao volume a administrar. Uma seringa de maior diâmetro também não torna seguro forçar o êmbolo.",
+      "Sinais durante o flush — observar pressão necessária, dor, edema, fuga, alteração da pele e resposta do retorno. Registar se o problema ocorre apenas na aspiração, apenas na infusão ou em ambas.",
+      "Compatibilidade — usar flushing entre soluções incompatíveis quando indicado e após produtos viscosos, sangue ou nutrição parentérica. O volume deve ser definido para a montagem pediátrica concreta."
     ],
     "precautions": [
       "Uma perfusão que entra sem dificuldade não exclui uma disfunção de aspiração ou uma posição inadequada."
@@ -1084,7 +1134,9 @@
     "details": [
       "Consulta rápida — alternar pequenos impulsos e pausas, com controlo do êmbolo, mantendo a observação da criança e do acesso.",
       "Fundamentação — a interrupção do fluxo modifica o movimento do líquido dentro do lúmen. A técnica procura favorecer remoção de resíduos, mas não permite afirmar que impede, por si só, infeção ou biofilme.",
-      "Aplicação — o tamanho dos impulsos deve caber no volume total definido para a criança. Não transformar “impulsos de 2 mL” numa regra para todos os lactentes, cateteres e situações."
+      "Aplicação — o tamanho dos impulsos deve caber no volume total definido para a criança. Não transformar “impulsos de 2 mL” numa regra para todos os lactentes, cateteres e situações.",
+      "Aplicação — fazer impulsos controlados, permitindo pausas curtas sem perder a observação do acesso. A técnica não deve produzir dor nem alterar a pressão de forma brusca.",
+      "Limite — turbulência não substitui verificação de compatibilidade nem tratamento de oclusão. Se o lúmen oferece resistência, parar e seguir o algoritmo de obstrução."
     ],
     "precautions": [
       "Não administrar um medicamento em push-pause só porque essa técnica é usada no flushing: a velocidade do fármaco depende das suas propriedades."
@@ -1125,7 +1177,9 @@
     "details": [
       "Consulta rápida — distinguir lavagem de preenchimento final; confirmar solução, concentração quando aplicável e volume do percurso a preencher antes de fechar a via.",
       "Mecanismo — o lock permanece no espaço interno entre utilizações. Volume insuficiente pode não preencher o percurso; excesso pode levar parte da solução à circulação. As extensões e conexões instaladas fazem parte da avaliação.",
-      "Escolha — lock salino, anticoagulante e antimicrobiano têm finalidades e riscos diferentes. Um lock terapêutico exige indicação específica e não se confunde com manutenção corrente."
+      "Escolha — lock salino, anticoagulante e antimicrobiano têm finalidades e riscos diferentes. Um lock terapêutico exige indicação específica e não se confunde com manutenção corrente.",
+      "Verificação — calcular ou consultar o volume do sistema inteiro apenas quando todos os componentes estão identificados. Um lock excessivo pode ser administrado à criança quando o acesso é reaberto.",
+      "Seguimento — documentar solução, volume e data da manutenção no sistema assistencial autorizado; a aplicação educativa não guarda registos de doentes."
     ],
     "precautions": [
       "Não confundir concentração com dose total nem usar um volume idêntico em lúmens diferentes sem conhecer a sua capacidade."
@@ -1166,7 +1220,9 @@
     "details": [
       "Consulta rápida — utilizar solução compatível com a terapêutica, preparar cada acesso com assepsia e terminar a manipulação prevenindo refluxo e desconexão.",
       "Atualização — a OMS 2026 sugere solução salina em vez de salina heparinizada para lock-off, numa recomendação condicional com certeza muito baixa. Isso favorece evitar exposição desnecessária à heparina, mas não demonstra equivalência absoluta em todos os dispositivos.",
-      "Interpretação pediátrica — a revisão Cochrane de 2020 encontrou evidência insuficiente para resolver definitivamente a comparação em cateteres de longa duração na criança. Distinguir a preferência geral de uma decisão para um dispositivo específico."
+      "Interpretação pediátrica — a revisão Cochrane de 2020 encontrou evidência insuficiente para resolver definitivamente a comparação em cateteres de longa duração na criança. Distinguir a preferência geral de uma decisão para um dispositivo específico.",
+      "Escolha — a recomendação da OMS 2026 é condicional e baseada em evidência de certeza muito baixa. A salinização é uma opção de manutenção, não uma promessa de impedir todas as oclusões.",
+      "Boas práticas — usar ampolas ou seringas de uso único, evitar frascos multidose e verificar que a solução é adequada ao procedimento."
     ],
     "precautions": [
       "A solução salina não dissolve trombos estabelecidos nem serve como antisséptico da pele."
@@ -1207,7 +1263,9 @@
     "details": [
       "Consulta rápida — confirmar solução prescrita, concentração, volume e antecedentes relevantes. Evitar abreviaturas ou cálculos implícitos que confundam unidades com mililitros.",
       "Riscos — mesmo usada num lúmen, a heparina pode alcançar a circulação. Considerar hemorragia, hipersensibilidade e trombocitopenia induzida por heparina; “dose pequena” não significa ausência de risco.",
-      "Evidência — a escolha entre salino e heparina não deve assentar apenas no hábito. A incerteza dos estudos pediátricos e a recomendação condicional da OMS 2026 justificam revisão da necessidade de heparinização sistemática."
+      "Evidência — a escolha entre salino e heparina não deve assentar apenas no hábito. A incerteza dos estudos pediátricos e a recomendação condicional da OMS 2026 justificam revisão da necessidade de heparinização sistemática.",
+      "Segurança — rever plaquetas, hemorragia, alergias, exposição prévia e risco de trombocitopenia induzida por heparina. Uma concentração local não deve ser copiada para outra preparação.",
+      "Decisão — documentar a razão para usar heparina quando existe alternativa salina. A manutenção do acesso não deve ocultar uma indicação terapêutica de anticoagulação sistémica."
     ],
     "precautions": [
       "Não reutilizar uma concentração para outro produto nem associar heparina a alteplase na mesma instilação."
@@ -1248,7 +1306,9 @@
     "details": [
       "Consulta rápida — identificar se o cateter tem clamp e qual o mecanismo do conector. Fechar apenas no segmento destinado à compressão e verificar que a via fica segura.",
       "Mecanismo — a retirada da seringa pode gerar deslocamento de fluido. Fechar antes ou depois desse momento altera o comportamento do sistema; conectores de deslocamento diferente não partilham necessariamente a mesma sequência.",
-      "Aplicação — disponibilizar junto do material a sequência verificada para o modelo instalado. Se o modelo é desconhecido, identificá-lo antes de ensinar uma regra à equipa ou à família."
+      "Aplicação — disponibilizar junto do material a sequência verificada para o modelo instalado. Se o modelo é desconhecido, identificá-lo antes de ensinar uma regra à equipa ou à família.",
+      "Conectores — identificar deslocamento neutro, positivo ou negativo pela referência do produto e pela competência treinada. A sequência deve estar disponível no local de trabalho.",
+      "Falha — refluxo repetido após uma sequência correta sugere rever o conector, o volume e o trajeto, não aumentar a força de flushing."
     ],
     "precautions": [
       "Não usar pinças dentadas ou comprimir uma zona rígida. Não confundir pressão positiva no fim do flushing com permissão para forçar uma via resistente."
@@ -1289,7 +1349,9 @@
     "details": [
       "Consulta rápida — confirmar exames, tubos, lúmen escolhido e possibilidade de interferência das perfusões. Preparar e desinfetar a conexão, colher sem força e limpar o lúmen após a colheita.",
       "Qualidade — fluidos ou fármacos no espaço interno podem diluir a amostra ou alterar resultados. Uma concentração farmacológica não deve ser interpretada sem considerar se a amostra veio da via de administração.",
-      "Pediatria — o volume necessário ao exame, o volume de descarte e as perdas acumuladas devem ser avaliados. Não interromper uma perfusão crítica de modo automático para obter sangue; planear alternativa com a equipa."
+      "Pediatria — o volume necessário ao exame, o volume de descarte e as perdas acumuladas devem ser avaliados. Não interromper uma perfusão crítica de modo automático para obter sangue; planear alternativa com a equipa.",
+      "Qualidade da amostra — interromper perfusões que possam interferir quando for seguro, identificar o lúmen e respeitar o volume mínimo do laboratório. Considerar hemólise, diluição e tempo desde a última administração.",
+      "Depois — eliminar resíduos de sangue com solução compatível e confirmar que a linha voltou à perfusão prevista."
     ],
     "precautions": [
       "Não aplicar a sequência de colheita analítica habitual às hemoculturas sem considerar as diferenças de finalidade e técnica."
@@ -1325,7 +1387,9 @@
     "details": [
       "Consulta rápida — na febre e neutropenia oncológica pediátrica, a guideline de 2023 recomenda colheita de todos os lúmens e considerar colheita periférica simultânea. Identificar claramente origem e momento de cada amostra.",
       "Técnica — preparar pele ou conexão e frascos com assepsia, escolher frascos adequados e assegurar volume de sangue suficiente para a faixa pediátrica. Volume e contaminação influenciam a capacidade de detetar bacteriemia.",
-      "Interpretação — comparar resultados centrais e periféricos exige condições de colheita comparáveis. Positividade mais precoce no cateter pode contribuir para a avaliação causal, mas não substitui a interpretação microbiológica e clínica."
+      "Interpretação — comparar resultados centrais e periféricos exige condições de colheita comparáveis. Positividade mais precoce no cateter pode contribuir para a avaliação causal, mas não substitui a interpretação microbiológica e clínica.",
+      "Colheitas pareadas — identificar claramente amostra periférica e cada lúmen, colhendo em condições temporais comparáveis. O tempo diferencial de positividade só é interpretável quando a técnica e os volumes são adequados.",
+      "Depois da colheita — não atrasar antibiótico ou estabilização por dificuldades técnicas. Comunicar contaminação possível, volume insuficiente ou colheita após antibiótico."
     ],
     "precautions": [
       "Não atrasar tratamento urgente para completar colheitas difíceis. Febre isolada não estabelece uma regra universal de trocar agulha após 48 horas."
@@ -1361,7 +1425,9 @@
     "details": [
       "Consulta rápida — confirmar prescrição e compatibilidade, verificar identidade à cabeceira, avaliar acesso e parâmetros basais e utilizar sistema próprio para sangue com filtro apropriado.",
       "Execução — não adicionar medicamentos ao componente. A velocidade depende do produto e da condição clínica. Observar particularmente o início e investigar febre, calafrios, erupção, dispneia, dor ou alteração hemodinâmica.",
-      "Suspeita de reação — parar a transfusão, pedir avaliação, manter acesso venoso seguro com uma linha apropriada e seguir a investigação transfusional. Preservar produto e sistema para avaliação quando indicado."
+      "Suspeita de reação — parar a transfusão, pedir avaliação, manter acesso venoso seguro com uma linha apropriada e seguir a investigação transfusional. Preservar produto e sistema para avaliação quando indicado.",
+      "Monitorização — observar sinais vitais antes, durante e depois conforme o procedimento transfusional e permanecer atento no início. Crianças pequenas podem manifestar reação por irritabilidade, vómito ou mudança de perfusão.",
+      "Rastreabilidade — confirmar produto, unidade, hora de início e fim e resposta clínica no registo assistencial."
     ],
     "precautions": [
       "Não atribuir febre automaticamente à infeção do cateter nem retomar a mesma unidade sem decisão clínica. Não usar os limites de troca de sistemas comuns como tempo permitido para transfundir sangue."
@@ -1397,7 +1463,9 @@
     "details": [
       "Consulta rápida — confirmar formulação, via, identificação da linha, integridade da embalagem e plano de administração. Reduzir manipulações e evitar coadministração sem compatibilidade demonstrada.",
       "Composição — misturas com lípidos diferem das sem lípidos e têm requisitos próprios de sistema e conservação. Uma mistura visualmente normal pode continuar incompatível com outro medicamento.",
-      "Vigilância — observar sinais locais, resposta à perfusão e parâmetros metabólicos prescritos. Considerar o volume retido no sistema e planear interrupções para evitar alterações bruscas ou atraso nutricional."
+      "Vigilância — observar sinais locais, resposta à perfusão e parâmetros metabólicos prescritos. Considerar o volume retido no sistema e planear interrupções para evitar alterações bruscas ou atraso nutricional.",
+      "Linha dedicada — reservar a via para nutrição quando essa é a estratégia definida reduz incompatibilidades, mas a OMS não estabelece uma regra universal para um lúmen dedicado.",
+      "Interrupção — proteger a bolsa e o sistema, evitar bolus inadvertido do conteúdo residual e comunicar se a perfusão foi interrompida ou contaminada."
     ],
     "precautions": [
       "Não adicionar medicamentos à bolsa à cabeceira nem utilizar uma linha de nutrição como porta indiferenciada para todas as terapias."
@@ -1438,7 +1506,9 @@
     "details": [
       "Consulta rápida — avaliar pele e câmara, preparar analgesia e material, purgar a agulha não cortante e extensão, realizar antissepsia e aguardar secagem.",
       "Punção — estabilizar a câmara e introduzir a agulha através do septo com técnica controlada. Confirmar aspiração e infusão sem sinais de extravasamento antes da terapêutica. Fixar sem pressão excessiva e manter a extensão protegida de tração.",
-      "Despunção — terminar a administração, lavar e realizar o lock indicado, estabilizar a câmara e retirar a agulha com proteção contra picada. Inspecionar pele e hemostase, valorizando trombocitopenia."
+      "Despunção — terminar a administração, lavar e realizar o lock indicado, estabilizar a câmara e retirar a agulha com proteção contra picada. Inspecionar pele e hemostase, valorizando trombocitopenia.",
+      "Verificação — refluxo e infusão sem resistência são dados de função, não autorização para ignorar dor ou edema. Em suspeita de extravasamento, parar e seguir o procedimento do medicamento.",
+      "Despunção — manter controlo da agulha até estar completamente retirada, aplicar pressão adequada à hemostase e confirmar que o septo e a pele ficam íntegros."
     ],
     "precautions": [
       "Ausência de retorno, dor ou edema impedem assumir posição correta. Não corrigir uma agulha suspeita continuando a perfusão."
@@ -1479,7 +1549,9 @@
     "details": [
       "Consulta rápida — avaliar estabilizador, suturas, pele e tensão das extensões. Confirmar que a fixação permite observação e não comprime tecido ou cateter.",
       "Cicatrização — distinguir sutura da incisão, sutura de estabilização e integração do cuff. Fios absorvíveis e não absorvíveis têm percursos diferentes; a data de remoção depende da função da sutura e da evolução da ferida.",
-      "Durante a troca — preservar suporte do cateter enquanto se substitui a fixação. Pedir ajuda quando movimento, idade ou localização tornam difícil manter o controlo do acesso."
+      "Durante a troca — preservar suporte do cateter enquanto se substitui a fixação. Pedir ajuda quando movimento, idade ou localização tornam difícil manter o controlo do acesso.",
+      "Fixação — reduzir peso e alavanca das extensões, criar um trajeto sem tensão e posicionar a criança sem tracionar o acesso. A estabilização sem sutura pode reduzir movimento quando apropriada.",
+      "Escalada — sutura solta, cuff visível, cateter mais exteriorizado ou pele em sofrimento exigem avaliação antes de nova cobertura."
     ],
     "precautions": [
       "Não remover uma sutura de estabilização por calendário sem confirmar que existe suporte suficiente; não usar tesoura junto a uma extensão desprotegida."
@@ -1520,7 +1592,9 @@
     "details": [
       "Consulta rápida — identificar tipo de cateter, última utilização, sintomas, estado da pele e próximo tratamento. Distinguir reservatório despuncionado de acesso externo ou reservatório com agulha.",
       "Planeamento — programar lavagem, lock, avaliação e cuidados do penso conforme o acesso concreto. Um intervalo estudado em adultos com reservatórios não deve ser transferido automaticamente para crianças com dispositivos externos.",
-      "Seguimento — documentar episódios de resistência, perda de retorno, infeção ou trombose para orientar reavaliação. Se já não houver necessidade clínica, considerar remoção em vez de manutenção indefinida."
+      "Seguimento — documentar episódios de resistência, perda de retorno, infeção ou trombose para orientar reavaliação. Se já não houver necessidade clínica, considerar remoção em vez de manutenção indefinida.",
+      "Plano — incluir data, tipo de dispositivo, lúmens, solução, volume, função, pele e estado dos componentes. Alteração de função deve antecipar a manutenção programada.",
+      "Periodicidade — diferenciar intervalo de penso, intervalo de conector, intervalo de lavagem e intervalo de consulta. Cada um responde a um risco diferente."
     ],
     "precautions": [
       "Não apresentar “três a quatro semanas” como regra para todos os cateteres não utilizados."
@@ -1561,7 +1635,9 @@
     "details": [
       "Consulta rápida — explicar proteção do penso e das extensões, higiene, atividades permitidas, sinais de alerta e circuito de contacto. Confirmar compreensão por demonstração e repetição pelas próprias palavras.",
       "Preparação — entregar plano escrito com tipo de acesso, cuidados previstos, próxima manutenção e resposta a febre, fuga, desconexão ou exteriorização. Ajustar à idade, autonomia e condições do domicílio.",
-      "Continuidade — assegurar material e contacto com a equipa que dará seguimento. Um reservatório com agulha exige plano específico; a proximidade da consulta seguinte não é suficiente para decidir alta com punção mantida."
+      "Continuidade — assegurar material e contacto com a equipa que dará seguimento. Um reservatório com agulha exige plano específico; a proximidade da consulta seguinte não é suficiente para decidir alta com punção mantida.",
+      "Ensino — pedir à família para demonstrar como proteger o acesso durante banho e roupa, como reconhecer desconexão e a quem telefonar. Usar linguagem concreta e confirmação de entendimento.",
+      "Urgência — febre, dificuldade respiratória, sangramento persistente, dor nova, edema, fuga, cateter exteriorizado ou desconexão exigem contacto imediato pelo circuito definido."
     ],
     "precautions": [
       "A família não deve improvisar reparações ou reintroduzir cateter exteriorizado. A aplicação não guarda dados assistenciais da criança."
@@ -1602,7 +1678,9 @@
     "details": [
       "Conceito — o cateter pode permitir entrada e persistência de microrganismos, mas a presença simultânea de bacteriemia e CVC não demonstra causalidade.",
       "Oncologia — mucosite, neutropenia e alterações de barreiras podem permitir translocação microbiana. A avaliação deve abranger pele, túnel, câmara e possíveis focos extravasculares.",
-      "Implicação — reconhecer deterioração cedo, obter amostras adequadas e comunicar contexto terapêutico e relação temporal com a manipulação. A decisão de conservar ou remover o dispositivo exige avaliação do agente, gravidade e evolução."
+      "Implicação — reconhecer deterioração cedo, obter amostras adequadas e comunicar contexto terapêutico e relação temporal com a manipulação. A decisão de conservar ou remover o dispositivo exige avaliação do agente, gravidade e evolução.",
+      "Avaliação — integrar sinais vitais, perfusão, estado neurológico, pele, mucosas, local do CVC e resultados microbiológicos. A infeção associada ao cateter é um diagnóstico clínico, não apenas uma cultura positiva.",
+      "Prevenção secundária — após um episódio, procurar a falha que permitiu contaminação e rever necessidade, montagem, técnica e educação da equipa."
     ],
     "precautions": [
       "Não esperar por secreção no ponto de saída para considerar uma infeção sistémica."
@@ -1643,7 +1721,9 @@
     "details": [
       "Criança — doença oncológica, imunossupressão, lesão de mucosas e necessidade de terapêutica intensiva reduzem margem de segurança. A mesma exposição pode ter consequências diferentes conforme a situação clínica.",
       "Dispositivo — duração de exposição, número de vias, condição da pele e integridade do sistema influenciam oportunidades de contaminação. Cada manipulação acrescenta uma nova ocasião para falha técnica.",
-      "Prevenção — priorizar fatores modificáveis: indicação, número de acessos, assepsia, fixação e penso. Não usar risco elevado como justificação para inevitabilidade de infeção."
+      "Prevenção — priorizar fatores modificáveis: indicação, número de acessos, assepsia, fixação e penso. Não usar risco elevado como justificação para inevitabilidade de infeção.",
+      "Risco modificável — reduzir lúmens desnecessários, conexões, desconexões, penso comprometido e acessos sem indicação. Treino e competência são intervenções de prevenção, não apenas requisitos administrativos.",
+      "Risco não modificável — doença, idade e intensidade terapêutica devem informar vigilância mais próxima sem justificar falhas básicas de assepsia."
     ],
     "precautions": [
       "Um dispositivo de longa duração continua a exigir reavaliação da necessidade, mesmo que tenha sido indispensável no início do tratamento."
@@ -1684,7 +1764,9 @@
     "details": [
       "Mecanismo — quimioterapia, transplante e outras terapias podem alterar defesas celulares e barreiras. A resposta inflamatória visível pode ser menos expressiva do que a gravidade sistémica.",
       "Avaliação — comparar com o estado habitual: atividade, perfusão, respiração, tolerância alimentar e reação à manipulação. Integrar fase de tratamento, medicamentos e antecedentes de infeção.",
-      "Comunicação — transmitir alterações objetivas e evolução, evitando descrições vagas como “parece diferente”. Uma criança com pouco eritema pode necessitar de avaliação urgente."
+      "Comunicação — transmitir alterações objetivas e evolução, evitando descrições vagas como “parece diferente”. Uma criança com pouco eritema pode necessitar de avaliação urgente.",
+      "Sinais atenuados — dor, hipotermia, prostração ou alteração de alimentação podem ser mais informativos do que eritema exuberante. Comparar com a linha de base da criança.",
+      "Escalada — comunicar imediatamente alteração nova em criança imunossuprimida, mesmo antes de existir confirmação laboratorial."
     ],
     "precautions": [
       "Não usar ausência de pus, rubor ou febre isoladamente para excluir infeção."
@@ -1725,7 +1807,9 @@
     "details": [
       "Reconhecimento — considerar a contagem de neutrófilos e a evolução esperada, o tratamento recente e o estado clínico. Instabilidade pode ocorrer antes de uma resposta inflamatória evidente.",
       "Primeira abordagem — avaliar sinais vitais, perfusão e estado de consciência, comunicar à equipa e preparar colheitas e tratamento. A classificação de baixo risco exige uma estratégia validada, não apenas boa aparência num momento isolado.",
-      "CVC — as colheitas de diferentes lúmens ajudam a documentar bacteriemia. Avaliar simultaneamente mucosas, pele e outros focos; a investigação não deve atrasar terapêutica urgente."
+      "CVC — as colheitas de diferentes lúmens ajudam a documentar bacteriemia. Avaliar simultaneamente mucosas, pele e outros focos; a investigação não deve atrasar terapêutica urgente.",
+      "Avaliação inicial — colher hemoculturas de todos os lúmens e considerar periférica em simultâneo segundo a guideline pediátrica de 2023. Fazer avaliação de risco validada e não atrasar antibiótico por colheitas difíceis.",
+      "Reavaliação — acompanhar perfusão, respiração, pressão, estado mental e resposta ao tratamento; a ausência de febre persistente não elimina deterioração."
     ],
     "precautions": [
       "Deterioração, hipotermia ou má perfusão também exigem atenção mesmo sem febre documentada."
@@ -1761,7 +1845,9 @@
     "details": [
       "Via de entrada — microrganismos podem entrar por conexões manipuladas, extremidades expostas, componentes contaminados ou soluções. A superfície externa da pele pode permanecer normal.",
       "Evolução — após entrada, organismos podem aderir ao material e persistir. A circulação de líquido não garante remoção de todos os microrganismos ou de comunidades aderentes.",
-      "Prevenção — proteger partes críticas, desinfetar conexões, reduzir desconexões e manter linhas íntegras. Uma técnica consistente em todas as utilizações é mais importante do que uma intervenção ocasional isolada."
+      "Prevenção — proteger partes críticas, desinfetar conexões, reduzir desconexões e manter linhas íntegras. Uma técnica consistente em todas as utilizações é mais importante do que uma intervenção ocasional isolada.",
+      "Pontos vulneráveis — conectores, tampas, torneiras, ramais e sistemas de colheita são interfaces sucessivas. A contaminação de um único componente pode contaminar o espaço interno.",
+      "Prevenção — preferir montagem simples, proteger portas e substituir qualquer componente que tenha ficado aberto ou tocado numa superfície não limpa."
     ],
     "precautions": [
       "Não considerar o lúmen estéril porque foi lavado com solução salina."
@@ -1802,7 +1888,9 @@
     "details": [
       "Via de entrada — organismos da pele podem progredir ao longo do segmento que atravessa a barreira cutânea. Humidade, lesão da pele e deslocação dificultam a proteção deste percurso.",
       "Avaliação — observar ponto de saída, pele adjacente, túnel e estabilidade. Inflamação por adesivo pode imitar infeção local, mas também comprometer a barreira e exigir intervenção.",
-      "Prevenção — antissepsia correta, cobertura adequada, pele protegida e fixação que reduza movimento. O cuff de um tunelizado contribui para estabilidade sem garantir uma barreira microbiológica absoluta."
+      "Prevenção — antissepsia correta, cobertura adequada, pele protegida e fixação que reduza movimento. O cuff de um tunelizado contribui para estabilidade sem garantir uma barreira microbiológica absoluta.",
+      "Barreira cutânea — humidade, maceração e deslocação criam um percurso contínuo entre pele e cateter. A observação deve incluir a pele sob estabilizador quando isso for seguro.",
+      "Interpretação — dermatite de adesivo e infeção podem coexistir. Tratar apenas a irritação sem examinar o cateter pode atrasar reconhecimento."
     ],
     "precautions": [
       "Não tratar toda a alteração cutânea como simples alergia sem avaliar infeção e lesão mecânica."
@@ -1843,7 +1931,9 @@
     "details": [
       "Formação — a superfície do dispositivo pode adquirir proteínas e permitir adesão. Microrganismos aderentes multiplicam-se, organizam-se e produzem uma matriz que modifica o ambiente local.",
       "Persistência — células no biofilme podem ter atividade metabólica e sensibilidade diferentes das formas livres. Fragmentos ou células dispersas podem alcançar a circulação e contribuir para recorrência.",
-      "Aplicação — prevenir contaminação desde a inserção e em cada acesso. A limpeza intraluminal remove resíduos, mas não constitui tratamento comprovado de um biofilme estabelecido."
+      "Aplicação — prevenir contaminação desde a inserção e em cada acesso. A limpeza intraluminal remove resíduos, mas não constitui tratamento comprovado de um biofilme estabelecido.",
+      "Implicação — o biofilme pode contribuir para culturas recorrentes e resposta incompleta. A presença de biofilme não pode ser diagnosticada com segurança apenas pela aparência do cateter.",
+      "Prevenção — evitar entrada inicial de microrganismos é mais fiável do que tentar eliminar posteriormente uma comunidade aderente."
     ],
     "precautions": [
       "Não equiparar biofilme a um coágulo: podem coexistir, mas têm composição e abordagem diferentes."
@@ -1884,7 +1974,9 @@
     "details": [
       "Mecanismos — uma comunidade aderente, um foco profundo ou tratamento inadequado podem manter a infeção. Uma cultura inicialmente negativa não garante erradicação do problema.",
       "Avaliação — reunir agente identificado, resultados de diferentes locais, evolução clínica, tratamento recebido e sinais de infeção do túnel ou da câmara. Considerar também fontes que não envolvem o CVC.",
-      "Decisão — conservar o acesso, utilizar tratamento intraluminal específico ou removê-lo depende da gravidade, agente e resposta. É uma decisão clínica multidisciplinar, especialmente quando as opções vasculares são limitadas."
+      "Decisão — conservar o acesso, utilizar tratamento intraluminal específico ou removê-lo depende da gravidade, agente e resposta. É uma decisão clínica multidisciplinar, especialmente quando as opções vasculares são limitadas.",
+      "Persistência — repetir bacteriemia pelo mesmo agente, culturas positivas após tratamento ou sinais do túnel sugerem foco não controlado. Avaliar também fontes urinárias, respiratórias, cutâneas e mucosas.",
+      "Decisão — a preservação do acesso deve equilibrar necessidade vascular, gravidade, agente e resposta; não é uma decisão automática de enfermagem."
     ],
     "precautions": [
       "Não repetir apenas flushing ou troca de conector como resposta suficiente a bacteriemia persistente."
@@ -1925,7 +2017,9 @@
     "details": [
       "Antes — confirmar necessidade da manipulação, preparar superfície e material, higienizar mãos e identificar partes críticas.",
       "Durante e depois — desinfetar conexões, deixar secar, preservar assepsia, avaliar função e terminar com sistema fechado, fixado e sem tração.",
-      "Avaliação diária — verificar indicação, local, penso, fixação, conexões e sintomas. Utilizar falhas observadas para melhorar preparação, disponibilidade de material e formação."
+      "Avaliação diária — verificar indicação, local, penso, fixação, conexões e sintomas. Utilizar falhas observadas para melhorar preparação, disponibilidade de material e formação.",
+      "Implementação — definir quem pode manipular, como se demonstra competência, que material fica disponível e como se dá feedback. A adesão deve ser observada por competência, não apenas por assinatura.",
+      "Resultado — monitorizar infeções e falhas do processo para melhorar o bundle; não usar a checklist educativa como auditoria assistencial."
     ],
     "precautions": [
       "Assinalar uma checklist não demonstra que o procedimento foi executado corretamente. Nesta aplicação é um exercício educativo, sem identificação de doentes."
@@ -1971,7 +2065,9 @@
     "details": [
       "Pergunta central — que tratamento ou necessidade clínica justifica hoje este dispositivo? Considerar terapêutica atual e previsível, sem manter um acesso apenas por hábito.",
       "Revisão por lúmen — identificar para que serve cada via, se há terapias incompatíveis simultâneas e se a montagem pode ser simplificada. Um lúmen sem uso também integra o sistema de risco.",
-      "Decisão — combinar necessidade com função e integridade. Quando o acesso deixa de ser necessário, planear remoção; quando permanece necessário mas disfuncional, investigar e definir alternativa."
+      "Decisão — combinar necessidade com função e integridade. Quando o acesso deixa de ser necessário, planear remoção; quando permanece necessário mas disfuncional, investigar e definir alternativa.",
+      "Documentação — registar a indicação clínica do cateter e o motivo para manter cada lúmen ajuda a tornar a revisão diária objetiva.",
+      "Remoção — retirar logo que deixe de ser essencial, ponderando risco do procedimento e alternativa necessária. Manter um acesso “por segurança” sem plano também tem risco."
     ],
     "precautions": [
       "Não confundir revisão diária com substituição diária ou periódica de um cateter funcionante."
@@ -2012,7 +2108,9 @@
     "details": [
       "Locais — dor, calor, eritema, secreção, edema, fuga, alteração da pele ou do comprimento externo exigem avaliação dirigida.",
       "Durante a utilização — resistência, perda de retorno, alarmes repetidos, dor ou calafrios associados à manipulação podem revelar complicação. Observar a criança, não apenas a bomba.",
-      "Sistémicos — dispneia, alteração de consciência, má perfusão ou instabilidade exigem resposta urgente. Comunicar momento de início, terapia em curso, lúmen utilizado e medidas tomadas."
+      "Sistémicos — dispneia, alteração de consciência, má perfusão ou instabilidade exigem resposta urgente. Comunicar momento de início, terapia em curso, lúmen utilizado e medidas tomadas.",
+      "Prioridade — dispneia, alteração de consciência, má perfusão, sangramento importante ou suspeita de embolia exigem resposta urgente. Dor, edema e fuga durante infusão exigem parar a administração.",
+      "Comunicação — utilizar uma descrição temporal: o que mudou, em que lúmen, durante que produto e que sinais surgiram depois."
     ],
     "precautions": [
       "Não continuar a administração para testar se os sintomas desaparecem."
@@ -2053,7 +2151,9 @@
     "details": [
       "CLABSI — utiliza critérios de vigilância que associam uma infeção da corrente sanguínea a uma linha central elegível, após avaliação de outras origens. As regras e janelas temporais devem seguir a edição do sistema de vigilância utilizada.",
       "CRBSI — procura demonstrar que o cateter é a origem da infeção, através da integração clínica e microbiológica. Colheitas pareadas e comparação do tempo de positividade podem contribuir.",
-      "Oncologia — a categoria MBI-LCBI do NHSN reconhece situações com lesão de barreira mucosa e critérios específicos. Não é sinónimo de qualquer bacteriemia numa criança neutropénica."
+      "Oncologia — a categoria MBI-LCBI do NHSN reconhece situações com lesão de barreira mucosa e critérios específicos. Não é sinónimo de qualquer bacteriemia numa criança neutropénica.",
+      "Uso correto — CLABSI mede associação para vigilância e comparação; CRBSI procura causalidade para decisão clínica. Uma definição não substitui a outra.",
+      "NHSN — a edição de 2026 inclui critérios específicos para LCBI e MBI-LCBI. A aplicação exige a documentação de vigilância correspondente e pessoal treinado."
     ],
     "precautions": [
       "Não usar uma classificação de vigilância isolada para decidir remoção do cateter ou escolher antimicrobianos."
@@ -2714,7 +2814,9 @@
     "details": [
       "Consulta rápida — avaliar a criança e interromper a utilização se houver dor, edema, fuga ou suspeita de migração. Seguir visualmente o circuito, procurando clamp fechado, dobra ou conexão comprometida.",
       "História — estabelecer se a alteração é súbita ou progressiva, em que lúmen ocorre e quais soluções foram administradas. Relacionar o episódio com colheitas, mudanças de posição, transfusões e produtos incompatíveis.",
-      "Classificação — causa mecânica envolve trajeto ou componentes; causa química envolve precipitados ou depósitos; causa trombótica envolve formação de coágulo. Podem coexistir e não são distinguíveis apenas pelo alarme de pressão."
+      "Classificação — causa mecânica envolve trajeto ou componentes; causa química envolve precipitados ou depósitos; causa trombótica envolve formação de coágulo. Podem coexistir e não são distinguíveis apenas pelo alarme de pressão.",
+      "Sequência — primeiro tornar segura a criança e o acesso, depois verificar circuito, depois classificar mecanismo e só então discutir intervenção farmacológica.",
+      "Informação útil — registar posição, sintomas, último produto, retorno, resistência, tentativas e alterações de componentes permite uma decisão mais rápida e segura."
     ],
     "precautions": [
       "Não presumir trombo em toda a resistência nem experimentar sucessivamente agentes químicos sem diagnóstico."
@@ -2755,7 +2857,9 @@
     "details": [
       "Consulta rápida — verificar circuito e local antes de testar. Usar manobras suaves e parar se a tentativa desencadear dor, edema, fuga ou resistência inesperada.",
       "Interpretação — infusão possível com aspiração ausente é uma disfunção parcial e pode ter várias causas. Um refluxo presente também não substitui confirmação da posição inicial.",
-      "Documentação — descrever o que é e não é possível, em que via e em que condições. “Cateter permeável” é insuficiente se apenas uma das funções foi observada."
+      "Documentação — descrever o que é e não é possível, em que via e em que condições. “Cateter permeável” é insuficiente se apenas uma das funções foi observada.",
+      "Teste funcional — avaliar aspiração e infusão com manobra suave, comparando com a função anterior. Uma função isolada não define permeabilidade completa.",
+      "Resultado — se o acesso não for fiável, utilizar outra via para terapêutica de risco e comunicar a limitação até investigação."
     ],
     "precautions": [
       "Não utilizar uma seringa menor para ultrapassar resistência nem administrar vesicante por um acesso de função duvidosa."
@@ -2797,7 +2901,9 @@
       "Indicação — o RCM de Actilyse Cathflo 2 mg inclui a desobstrução trombótica de dispositivos venosos centrais. A apresentação de 2 mg é a especificada para esta utilização.",
       "Diagnóstico diferencial — mau posicionamento, falha mecânica, constrição por sutura, depósitos lipídicos e precipitados podem causar disfunção sem um trombo tratável. Uma dificuldade de aspiração não é, isoladamente, indicação de trombólise.",
       "Avaliação de segurança — considerar hipersensibilidade, risco de hemorragia e possibilidade de infeção no cateter. A instilação exige prescrição e avaliação clínica; a recuperação do fluxo não elimina a necessidade de investigar uma causa recorrente.",
-      "Manipulação — evitar pressão excessiva na instilação e sucção vigorosa na avaliação, devido ao risco de lesão e colapso de cateteres de parede macia. A associação de heparina à alteplase na mesma instilação não é recomendada pelo RCM."
+      "Manipulação — evitar pressão excessiva na instilação e sucção vigorosa na avaliação, devido ao risco de lesão e colapso de cateteres de parede macia. A associação de heparina à alteplase na mesma instilação não é recomendada pelo RCM.",
+      "Elegibilidade — confirmar que a disfunção é compatível com obstrução trombótica e que não existe uma causa mecânica ou química corrigível. Avaliar risco hemorrágico, plaquetas, coagulação e terapêutica simultânea.",
+      "Resultado esperado — restaurar a função do dispositivo, não tratar trombose venosa, infeção ou precipitado. Se o acesso continua disfuncional, a causa deve ser reavaliada."
     ],
     "references": [
       {
@@ -2833,7 +2939,9 @@
     "details": [
       "Princípio — um gradiente de pressão pode permitir entrada de solução sem empurrar diretamente contra a obstrução. A técnica não substitui o diagnóstico diferencial nem a prescrição.",
       "Preparação — identificar volume interno e componentes, purgar o percurso e garantir que as posições de uma eventual torneira não expõem o lúmen ao ar. A montagem deve ser conhecida pelo profissional que a executa.",
-      "Limite — sucção vigorosa pode colapsar cateteres de parede macia ou lesar estruturas. A incapacidade de obter entrada controlada exige parar e pedir avaliação, em vez de aumentar força."
+      "Limite — sucção vigorosa pode colapsar cateteres de parede macia ou lesar estruturas. A incapacidade de obter entrada controlada exige parar e pedir avaliação, em vez de aumentar força.",
+      "Controlo — utilizar material que permita controlar a pressão e evitar pressões elevadas. A técnica de vácuo é uma intervenção de profissional treinado, não uma manobra para cuidados domiciliários.",
+      "Depois — se não houver entrada controlada ou se surgir dor, parar, fechar o sistema com segurança e escalar."
     ],
     "precautions": [
       "Esta explicação é conceptual; a execução exige treino prático e supervisão de competência, sobretudo em dispositivos pediátricos de pequeno calibre."
@@ -2874,7 +2982,9 @@
     "details": [
       "Apresentação — a indicação de desobstrução consultada refere-se a Actilyse Cathflo 2 mg. Frascos destinados à trombólise sistémica não devem ser considerados automaticamente intercambiáveis.",
       "Reconstituição — utilizar a apresentação e diluente corretos, técnica assética e mistura cuidadosa, inspecionando a solução. O RCM descreve a preparação a 1 mg/mL; isto não é uma dose individual para a criança.",
-      "Conservação — demonstração de estabilidade físico-química não equivale a autorização para guardar ou reutilizar uma preparação manipulada. A utilização imediata e as condições microbiológicas são questões separadas."
+      "Conservação — demonstração de estabilidade físico-química não equivale a autorização para guardar ou reutilizar uma preparação manipulada. A utilização imediata e as condições microbiológicas são questões separadas.",
+      "Qualidade — verificar lote, prazo, diluente, aspeto e condições de utilização. A solução deve ser preparada em ambiente apropriado e identificada conforme regras de medicamentos.",
+      "Limitação — o RCM não autoriza extrapolar estabilidade para uma preparação, seringa ou condição de conservação diferentes."
     ],
     "precautions": [
       "Não preparar antecipadamente várias doses para utilização indiferenciada nem associar heparina no mesmo preparado."
@@ -2916,7 +3026,9 @@
       "Primeira avaliação — após 30 minutos, avaliar a função por tentativa de aspiração de sangue. Se não houver recuperação, o percurso descrito no RCM prevê nova avaliação aos 120 minutos.",
       "Ausência de resposta — aos 120 minutos, a decisão de repetir uma instilação cabe ao prescritor. Depois de duas tentativas sem recuperação, o RCM indica considerar substituição do cateter.",
       "Recuperação — a remoção por aspiração da alteplase e dos resíduos precede a irrigação suave com solução salina. O volume de aspiração é especificado no RCM por grupos de peso e exige confirmação na execução pediátrica.",
-      "Permanência prolongada — este esquema não fundamenta deixar alteplase durante a noite ou vários dias. Uma estratégia diferente requer fundamentação própria e avaliação do benefício e risco."
+      "Permanência prolongada — este esquema não fundamenta deixar alteplase durante a noite ou vários dias. Uma estratégia diferente requer fundamentação própria e avaliação do benefício e risco.",
+      "Reavaliação — os 30 e 120 minutos são momentos do RCM consultado para testar função; não significam que a solução possa permanecer indefinidamente. Cada tentativa deve ser acompanhada por registo e avaliação da criança.",
+      "Depois de duas tentativas — considerar substituição ou estudo do acesso conforme necessidade, risco e alternativas. Persistência do bloqueio pode revelar uma causa não trombótica."
     ],
     "references": [
       {
@@ -2952,7 +3064,9 @@
     "details": [
       "Consulta rápida — confirmar recuperação de aspiração e infusão suave, observando o local e a resposta da criança. A decisão de retomar terapêutica depende da avaliação global.",
       "Após trombólise — a solução e resíduos devem ser removidos por aspiração antes da lavagem. A quantidade e sequência exigem adequação ao medicamento e à população pediátrica.",
-      "Seguimento — registar função recuperada ou persistência de limitação, tratamento realizado e sinais associados. Recorrência rápida sugere necessidade de investigar causa estrutural ou trombótica persistente."
+      "Seguimento — registar função recuperada ou persistência de limitação, tratamento realizado e sinais associados. Recorrência rápida sugere necessidade de investigar causa estrutural ou trombótica persistente.",
+      "Critério de sucesso — retorno de sangue e lavagem suave sem resistência, sem dor e sem fuga. Depois, confirmar se a terapêutica prevista é compatível com o acesso recuperado.",
+      "Falha — persistência ou recorrência deve levar a investigação de causa e possível imagem, não a repetições indefinidas."
     ],
     "precautions": [
       "Não empurrar deliberadamente resíduos para a circulação nem considerar o episódio encerrado apenas porque a bomba deixou de alarmar."
@@ -2993,7 +3107,9 @@
     "details": [
       "Avaliação — integrar peso, dimensão do lúmen, trombocitopenia, alterações da coagulação, tratamentos em curso e antecedentes de hemorragia ou hipersensibilidade.",
       "Volume — um pequeno erro absoluto pode representar grande diferença proporcional num lúmen pediátrico. Confirmar toda a montagem e a via específica, sem recorrer a tabelas genéricas por calibre.",
-      "Vigilância — observar sinais de hemorragia, reação sistémica, dor ou alteração do local. Comunicar qualquer mudança durante e após a tentativa."
+      "Vigilância — observar sinais de hemorragia, reação sistémica, dor ou alteração do local. Comunicar qualquer mudança durante e após a tentativa.",
+      "Risco — trombocitopenia e coagulopatia são frequentes em oncologia e podem alterar a relação benefício-risco de uma intervenção invasiva ou trombolítica.",
+      "Comunicação — peso, volume interno, dose total e resposta devem ser confirmados pela equipa autorizada; a aplicação não calcula doses."
     ],
     "precautions": [
       "O esforço para preservar um acesso difícil não justifica prolongar tentativas ou usar força perante sinais de risco."
@@ -3034,7 +3150,9 @@
     "details": [
       "Componentes — cateter, segmento específico do lúmen, conector, prolongador, torneira e conjunto de agulha podem contribuir para o espaço preenchido. O comprimento efetivo também importa.",
       "Identificação — consultar a referência exata implantada e os componentes atualmente ligados. Uma tabela só é operacional quando identifica modelo, configuração e fonte verificável.",
-      "Registo — distinguir volume do cateter isolado de volume total da montagem. Essa distinção evita duplicar ou omitir o espaço de um componente."
+      "Registo — distinguir volume do cateter isolado de volume total da montagem. Essa distinção evita duplicar ou omitir o espaço de um componente.",
+      "Fonte — volume publicado para uma combinação de cateter e extensão não pode ser utilizado quando um componente foi trocado. A alteração de agulha ou conector pode mudar o volume total.",
+      "Biblioteca — mostrar “não verificado” é mais seguro do que preencher uma célula com uma estimativa."
     ],
     "precautions": [
       "Não atribuir um valor universal a uma torneira, a uma agulha ou a todos os dispositivos de 7 Fr."
@@ -3075,7 +3193,9 @@
     "details": [
       "Urgência — dor intensa, edema durante perfusão, fuga, fratura, dispneia, instabilidade ou suspeita de infeção exigem interrupção e avaliação imediata.",
       "Disfunção persistente — comunicar incapacidade de aspirar ou infundir após exclusão de causas externas simples. A equipa pode necessitar de avaliação de posição, estudo do cateter ou investigação de trombose.",
-      "Comunicação estruturada — informar tipo de acesso, lúmen, início da alteração, soluções recentes, resposta a manobras suaves e sinais da criança. Indicar se a terapêutica essencial ficou interrompida."
+      "Comunicação estruturada — informar tipo de acesso, lúmen, início da alteração, soluções recentes, resposta a manobras suaves e sinais da criança. Indicar se a terapêutica essencial ficou interrompida.",
+      "Escalada — comunicar sempre que a tentativa envolve alteplase, suspeita de trombose, extravasamento, fratura, infeção ou risco hemorrágico.",
+      "Informação — indicar se a via é necessária para uma terapêutica imediata e qual alternativa está disponível."
     ],
     "precautions": [
       "Não esperar pelo fim de um ciclo de tentativas farmacológicas para comunicar uma complicação que já apresenta sinais de alarme."
@@ -3116,7 +3236,9 @@
     "details": [
       "Identificação — localizar entrada cutânea, fixação, extensões e marcação de cada lúmen. O ponto de saída na pele fica próximo da entrada venosa, sem uma câmara implantada.",
       "Campos da ficha — modelo, referência, comprimento, French, número de vias e volume de cada lúmen. “Distal” e “proximal” descrevem saídas diferentes e podem ter capacidades diferentes.",
-      "Manutenção — penso, estabilização e vigilância de conexões são essenciais. A seleção de uma via para uma tarefa deve considerar função e terapias em curso."
+      "Manutenção — penso, estabilização e vigilância de conexões são essenciais. A seleção de uma via para uma tarefa deve considerar função e terapias em curso.",
+      "Uso típico — adequado a necessidades agudas e acesso imediato, com segmento externo que requer penso e fixação. A categoria não define um prazo obrigatório para cada criança.",
+      "Ficha de identificação — registar vaso, data de inserção, comprimento, French, lúmens, volumes e componentes ligados. Sem estes dados, a biblioteca não deve fornecer números para execução."
     ],
     "precautions": [
       "Sem referência exata, esta ficha permite identificação da categoria, mas não fornece volumes operacionais."
@@ -3157,7 +3279,9 @@
     "details": [
       "Identificação — reconhecer ponto de saída, segmento de clampagem, extensões e número de vias. Hickman e Broviac identificam famílias, não uma configuração única.",
       "Campos da ficha — referência, calibre, comprimento, material, volume de cada via e características de reparação quando existentes. A cor de uma extensão não pode ser interpretada fora do modelo.",
-      "Manutenção — proteger segmento externo de tração e observar saída e túnel. A integração do cuff não elimina o risco de deslocação ou infeção."
+      "Manutenção — proteger segmento externo de tração e observar saída e túnel. A integração do cuff não elimina o risco de deslocação ou infeção.",
+      "Configurações — podem ser de um ou vários lúmens e ter diferentes materiais, comprimentos e saídas. O nome da família não identifica automaticamente a referência implantada.",
+      "Ficha de identificação — incluir cuff, comprimento externo, volume de cada via, tipo de conector e instruções para reparação ou remoção."
     ],
     "precautions": [
       "Não usar uma tabela de um modelo como referência de volume para outro com o mesmo calibre."
@@ -3198,7 +3322,9 @@
     "details": [
       "Identificação — confirmar documentação do implante e número de câmaras. A palpação ajuda a localizar o septo, mas não identifica volume ou capacidade de injeção sob pressão.",
       "Campos da ficha — referência da câmara e cateter, comprimento implantado, compatibilidade da agulha, volume interno e identificação específica de sistemas injetáveis sob pressão.",
-      "Manutenção — quando puncionado, avaliar também agulha, extensão e fixação. Quando não puncionado, observar pele e sintomas entre sessões."
+      "Manutenção — quando puncionado, avaliar também agulha, extensão e fixação. Quando não puncionado, observar pele e sintomas entre sessões.",
+      "Configurações — câmara única ou múltipla, diferentes tamanhos de reservatório, cateteres e septos alteram punção, fluxo e volume. A agulha e a extensão também fazem parte do conjunto em uso.",
+      "Ficha de identificação — registar modelo implantado, localização, agulha compatível e condição de injeção sob pressão quando documentada."
     ],
     "precautions": [
       "Não concluir que um reservatório é adequado a contraste sob pressão apenas pela sua forma ou localização."
@@ -3239,7 +3365,9 @@
     "details": [
       "Identificação — confirmar categoria central, localização da ponta e comprimento externo de referência. Distinguir PICC de midline antes de escolher uma terapêutica.",
       "Campos da ficha — modelo, referência, French, vias, material, comprimento, volume e limites de utilização. Alterações do comprimento podem modificar o volume interno.",
-      "Manutenção — observar entrada, braço, estabilizador e extensões. Comparar comprimento visível ao longo do seguimento ajuda a reconhecer deslocação."
+      "Manutenção — observar entrada, braço, estabilizador e extensões. Comparar comprimento visível ao longo do seguimento ajuda a reconhecer deslocação.",
+      "Comparação — PICC pode ser de uma ou várias vias e de diferentes comprimentos. A ficha deve permitir confirmar o dispositivo antes de escolher flushing, pressão ou colheita.",
+      "Uso educativo — identificar a categoria é o primeiro passo; o procedimento depende da referência concreta e da competência do profissional."
     ],
     "precautions": [
       "Não utilizar dados de um PICC de outro comprimento nem considerar todas as vias equivalentes."
@@ -3280,7 +3408,9 @@
     "details": [
       "Identificação — verificar designação não cortante, comprimento e calibre antes de abrir. Confirmar que o conjunto permite estabilização adequada à profundidade da câmara.",
       "Campos da ficha — referência, comprimento, calibre, volume da extensão, conexões e eventual compatibilidade com injeção sob pressão.",
-      "Manutenção — a fixação deve evitar movimento e compressão. A proteção contra picada deve ser compreendida antes da retirada, sem posicionar a mão no trajeto da agulha."
+      "Manutenção — a fixação deve evitar movimento e compressão. A proteção contra picada deve ser compreendida antes da retirada, sem posicionar a mão no trajeto da agulha.",
+      "Segurança — comprimento inadequado causa instabilidade ou pressão no septo; calibre inadequado pode limitar fluxo ou aumentar trauma. A escolha deve ser feita antes da punção.",
+      "Manutenção — observar a pele sob a base da agulha e o trajeto da extensão a cada utilização."
     ],
     "precautions": [
       "A designação “Huber” não informa por si só o volume interno ou a duração máxima de utilização."
@@ -3321,7 +3451,9 @@
     "details": [
       "Identificação — registar referência, superfície de acesso, mecanismo de deslocamento e volume interno. Distinguir conector de tampa protetora ou tampa antisséptica.",
       "Campos da ficha — compatibilidades, modo de desinfeção, sequência de clampagem e desconexão, número ou duração de utilizações quando especificados.",
-      "Manutenção — observar sangue residual, fissuras e ligações frouxas. A eficácia depende da técnica de acesso, não apenas da presença do componente."
+      "Manutenção — observar sangue residual, fissuras e ligações frouxas. A eficácia depende da técnica de acesso, não apenas da presença do componente.",
+      "Comparação — a superfície de acesso, deslocamento e volume morto variam entre modelos. A ficha técnica deve acompanhar o componente instalado, mesmo quando o CVC é o mesmo.",
+      "Prevenção — desinfeção, secagem e tampa compatível são mais importantes do que a simples substituição por uma marca conhecida."
     ],
     "precautions": [
       "Não substituir uma sequência específica por regras memorizadas para “pressão positiva” ou “negativa” sem identificar o modelo."
@@ -3362,7 +3494,9 @@
     "details": [
       "Identificação — reconhecer portas, direção do comando, limites de rotação e tipo de ligação. Confirmar visualmente o percurso antes de administrar.",
       "Campos da ficha — referência, volume interno, materiais, conexões, compatibilidade e resistência à pressão. Existem variações que impedem um valor único de espaço morto.",
-      "Manutenção — minimizar portas expostas, proteger vias não utilizadas e evitar montagens que dificultem desinfeção ou identificação da linha."
+      "Manutenção — minimizar portas expostas, proteger vias não utilizadas e evitar montagens que dificultem desinfeção ou identificação da linha.",
+      "Volume — o espaço morto da torneira pode conter medicamento ou sangue e deve ser considerado antes de lavar ou colher.",
+      "Segurança — uma torneira deve ficar acessível para confirmar a posição e reduzir movimentos inadvertidos."
     ],
     "precautions": [
       "Uma posição errada pode interromper uma perfusão ou comunicar com o ambiente; verificar após qualquer manipulação."
@@ -3403,7 +3537,9 @@
     "details": [
       "Identificação — verificar comprimento, diâmetro, número de ramais, clamps e conexões. A extensão instalada pode diferir da inicialmente prevista.",
       "Campos da ficha — referência, volume, material, compatibilidades e limites de pressão. Uma extensão longa ou estreita pode alterar resistência ao fluxo e tempo até o medicamento alcançar a criança.",
-      "Manutenção — fixar sem tração, eliminar voltas desnecessárias e seguir cada ramal até à via correspondente. Considerar o medicamento retido antes de lavar ou desconectar."
+      "Manutenção — fixar sem tração, eliminar voltas desnecessárias e seguir cada ramal até à via correspondente. Considerar o medicamento retido antes de lavar ou desconectar.",
+      "Fluxo — resistência, comprimento e número de ramais podem alterar o tempo de chegada de uma solução e a pressão necessária.",
+      "Segurança — fixar prolongadores para reduzir tração e evitar que fiquem sob o corpo ou presos na roupa."
     ],
     "precautions": [
       "Não ignorar o volume de um prolongador ao avaliar o espaço do sistema nem lavar rapidamente uma extensão com medicamento concentrado residual."
