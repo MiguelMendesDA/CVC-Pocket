@@ -53,6 +53,7 @@ test('final release contains every topic and no review labels',async({page})=>{
  await expect(page.getByText(/rascunho|pendente de revisão clínica/i)).toHaveCount(0);
  expect(records).toHaveLength(83);
  expect(records.every((record:{details:string[];validation:string;version:string})=>record.details.length>=3&&record.validation==='final-educativo'&&record.version==='1.1.0')).toBe(true);
+ await expect(page.getByRole('navigation').getByRole('button',{name:'Formação',exact:true})).toHaveCount(0);
 });
 test('all 83 chapters render their specific text and references',async({page})=>{
  test.setTimeout(120000);
