@@ -4,6 +4,7 @@ import records from './data/content.json';
 import type {Recommendation} from './types';
 import MobileNav from './MobileNav';
 import TopicDialog from './TopicDialog';
+import UpdatePrompt from './UpdatePrompt';
 const pages=['Início','Conhecer os acessos','Manutenção','Prevenção','Complicações','Obstrução','Dispositivos','Periodicidades'];
 const descriptions=['','Fundamentos, anatomia e seleção do dispositivo','Consulta rápida e fundamentação dos procedimentos','Infeção, contaminação e prevenção','Reconhecimento e avaliação das complicações','Aprender a distinguir causas de obstrução','Conhecer dispositivos e componentes','Comparar intervalos e condições de aplicação'];
 const content=records as Recommendation[];
@@ -22,5 +23,5 @@ export default function App(){
  <div className="notice" role="status"><strong>Enfermagem em pediatria oncológica</strong><span>Gestão de CVC na criança e no adolescente com doença oncológica: avaliação, manutenção, prevenção e reconhecimento de complicações.</span></div>
  {page!=='Início'&&<><label className="search"><Search size={18}/><span className="sr-only">Pesquisar conteúdos</span><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Pesquisar tema, procedimento ou dispositivo"/></label>{matching.length===0?<div className="empty"><BookOpen/><h2>{query?'Sem resultados':'Sem temas nesta área'}</h2><p>{query?'Experimenta outro termo de pesquisa.':'Esta área ainda não tem temas no inventário.'}</p></div>:<div className="cards">{matching.map(r=><button key={r.id} className="card" onClick={()=>setDetail(r.id)}><b>{r.title}</b><small>{r.summary}</small></button>)}</div>}</>}
  {selected&&<TopicDialog topic={selected} onClose={()=>setDetail(null)}/>}
- <footer><p>CVC Pocket · Projeto educativo independente</p><p>As preferências e o progresso educativo são guardados apenas neste dispositivo. Não são recolhidos dados pessoais nem registos assistenciais.</p><button className="reset" onClick={()=>{try{Object.keys(localStorage).filter(k=>k.startsWith('cvc-')).forEach(k=>localStorage.removeItem(k))}catch{}setDark(false)}}>Apagar preferências e progresso locais</button></footer></section></main>
+ <footer><p>CVC Pocket · Projeto educativo independente</p><p>As preferências e o progresso educativo são guardados apenas neste dispositivo. Não são recolhidos dados pessoais nem registos assistenciais.</p><button className="reset" onClick={()=>{try{Object.keys(localStorage).filter(k=>k.startsWith('cvc-')).forEach(k=>localStorage.removeItem(k))}catch{}setDark(false)}}>Apagar preferências e progresso locais</button></footer></section><UpdatePrompt/></main>
 }
