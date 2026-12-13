@@ -1,0 +1,8 @@
+.topic-reading{margin-top:24px;border-top:1px solid var(--line,#d6e8e1);padding-top:12px}
+.topic-reading p{margin:0 0 20px;font-size:1rem;line-height:1.8;text-wrap:pretty}
+.topic-essentials{margin:28px 0;padding:18px 22px;border-left:3px solid var(--accent,#0f8278);background:var(--card);border-radius:0 12px 12px 0}
+.topic-content .topic-essentials h3{margin:0 0 10px;font-size:1rem}
+.topic-essentials p:last-child{margin-bottom:0}
+.topic-references{margin:24px 0;border-top:1px solid var(--line,#d6e8e1);padding-top:8px}
+.topic-references summary{font-weight:600;cursor:pointer}
+.topic-content .topic-references p{font-size:.875rem}

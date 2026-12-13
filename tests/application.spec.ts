@@ -41,7 +41,7 @@ test('educational mode exposes all topics with content',async({page})=>{
  const hygiene=page.locator('button.card').filter({hasText:'Higiene das mãos'}).first();
  await expect(hygiene).toBeVisible();
  await hygiene.click();
- await expect(page.locator('.topic-content').getByText(/Oncologia pediátrica — agrupar tarefas/)).toBeVisible();
+ await expect(page.locator('.topic-reading').getByText(/Agrupar tarefas/)).toBeVisible();
  await expect(page.locator('.topic-dialog')).toBeVisible();
  await expect(page.getByRole('button',{name:'Abrir numa nova aba'})).toHaveCount(0);
  await page.getByRole('button',{name:'Fechar'}).click();
@@ -61,7 +61,9 @@ test('all 83 chapters render their specific text and references',async({page})=>
   await page.goto('/?section='+encodeURIComponent(record.category)+'&topic='+record.id);
   const article=page.locator('.topic-content');
   await expect(article.getByRole('heading',{name:record.title,exact:true})).toBeVisible();
-  await expect(article.getByText(record.details[0],{exact:true})).toBeVisible();
+  const firstBody=record.details[0].split(' — ').slice(1).join(' — ')||record.details[0];
+  await expect(article.locator('.topic-reading p').first()).toContainText(firstBody.slice(1));
+  await article.locator('.topic-references summary').click();
   expect(await article.locator('a').count()).toBe(record.references.length);
   await expect(article).not.toContainText(/manual fornecido|de acordo com o fabricante|texto ainda por redigir/i);
  }
