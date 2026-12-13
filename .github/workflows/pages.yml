@@ -25,7 +25,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: node scripts/check-release.mjs --final-educational
+      - run: node scripts/check-release.mjs
       - run: npm run build -- --mode github-pages
       - run: node scripts/check-public-content.mjs
       - uses: actions/configure-pages@v5

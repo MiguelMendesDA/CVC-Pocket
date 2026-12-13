@@ -30,17 +30,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "A-02",
@@ -73,17 +73,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "A-03",
@@ -116,17 +116,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "A-04",
@@ -138,7 +138,8 @@
       "Comparação — um acesso externo facilita utilização frequente; um reservatório reduz componentes externos nos períodos sem tratamento, mas exige punção. O PICC evita uma câmara subcutânea, embora mantenha cuidados com o segmento externo.",
       "Decisão partilhada — ponderar dor, sedação, autonomia, escola, atividade física e capacidade de apoio familiar. A OMS 2026 favorece um lúmen em acessos de longa duração quando não existe necessidade específica de vários.",
       "Compatibilidade — considerar concentração, pH, osmolaridade, viscosidade e necessidade de infusões simultâneas. O número de lúmens deve refletir incompatibilidades reais e previsíveis, não uma preferência abstrata.",
-      "Participação — explicar opções à criança e cuidadores, incluindo cuidados diários, impacto na atividade, necessidade de punções e plano de remoção. A decisão deve ser multidisciplinar."
+      "Participação — explicar opções à criança e cuidadores, incluindo cuidados diários, impacto na atividade, necessidade de punções e plano de remoção. A decisão deve ser multidisciplinar.",
+      "Planeamento oncológico — antecipar fases de tratamento intensivo, terapêuticas incompatíveis, suporte transfusional e nutrição, e reavaliar a escolha nas transições. Integrar antecedentes de infeção ou trombose, necessidade de sedação e opções venosas futuras na decisão multidisciplinar."
     ],
     "precautions": [
       "Mais lúmens não significam automaticamente melhor acesso: cada um acrescenta conexões e trabalho de manutenção."
@@ -159,17 +160,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "A-05",
@@ -202,17 +203,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "A-06",
@@ -247,17 +248,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "A-07",
@@ -292,17 +293,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "A-08",
@@ -335,17 +336,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "A-09",
@@ -378,17 +379,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "A-10",
@@ -421,17 +422,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "A-11",
@@ -464,17 +465,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "A-12",
@@ -486,7 +487,8 @@
       "Desenvolvimento — a criança pode não verbalizar ardor, dor ou dispneia. Observar choro, defesa do membro, mudança de comportamento e associação temporal com a manipulação.",
       "Experiência do procedimento — preparar com linguagem adequada à idade, antecipar analgesia e usar distração e participação familiar. Uma contenção desnecessária pode aumentar sofrimento e tração do acesso.",
       "Comunicação — adaptar a explicação, utilizar escalas de dor adequadas e envolver cuidadores sem transferir para a família decisões técnicas. O medo pode provocar movimentos que comprometem a fixação.",
-      "Sinais não verbais — observar expressão, postura, proteção do membro, choro ao flush e alteração súbita de atividade. Estes sinais devem ser investigados, não atribuídos automaticamente à ansiedade."
+      "Sinais não verbais — observar expressão, postura, proteção do membro, choro ao flush e alteração súbita de atividade. Estes sinais devem ser investigados, não atribuídos automaticamente à ansiedade.",
+      "Preparação do cuidado — planear analgesia antes de procedimentos dolorosos, adaptar linguagem e permitir participação da criança. A preocupação com assepsia não dispensa controlo da dor; movimento por dor ou medo pode comprometer a estabilidade do acesso."
     ],
     "precautions": [
       "Não aplicar automaticamente volumes, limiares ou estratégias estudadas em adultos a todas as idades pediátricas."
@@ -507,42 +509,46 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "B-01",
     "title": "Higiene das mãos",
     "category": "Manutenção",
-    "summary": "Higienizar as mãos antes da tarefa assética e depois da manipulação, incluindo após retirar luvas.",
+    "summary": "Higiene das mãos em cada acesso ao sistema",
     "details": [
-      "Consulta rápida — preparar o material, higienizar as mãos e evitar voltar a tocar em superfícies ambientais antes de aceder ao sistema. Repetir a higiene se o circuito de assepsia for interrompido.",
-      "Fundamentação — as mãos transportam microrganismos entre pele, superfícies e componentes. As luvas funcionam como barreira, mas também se contaminam e não corrigem uma técnica inadequada.",
-      "Execução — friccionar todas as superfícies das mãos com solução alcoólica quando apropriado; utilizar água e sabão perante sujidade visível. Deixar secar antes de calçar luvas. Remover luvas contaminadas antes de tocar em material limpo.",
-      "Momentos críticos — higienizar antes de preparar material, antes de tocar numa parte crítica, antes de aceder ao CVC e depois de terminar. Higienizar também após contacto com o ambiente ou com a criança.",
-      "Erro frequente — calçar luvas depois de tocar em superfícies não preparadas ou manter as mesmas luvas entre tarefa suja e tarefa assética. Planear o procedimento reduz interrupções."
+      "Avaliação — identificar o momento assético dentro da sequência de cuidados. Tocar na criança, regular a cama e abrir embalagens são tarefas diferentes de tocar no ponto preparado para acesso ao CVC.",
+      "Intervenção — higienizar imediatamente antes da tarefa assética e depois de retirar as luvas. Se ocorrer contacto com ambiente, roupa ou equipamento durante a preparação, voltar a higienizar as mãos e adequar a troca das luvas antes de continuar.",
+      "Oncologia pediátrica — agrupar tarefas quando isso reduz interrupções, mantendo a preparação individual de cada conexão. A existência de neutropenia não altera a obrigação de higiene em cada oportunidade nem torna uma luva anteriormente limpa apta para a tarefa seguinte.",
+      "Critério de qualidade — as pontas, membranas preparadas e locais de punção ficam protegidos até ao uso. Se a assepsia for interrompida, corrigir a falha antes de ligar o acesso."
     ],
     "precautions": [
       "Tocar no telemóvel, cortina, cama ou teclado com luvas invalida a pressuposta limpeza dessas luvas para continuar a tarefa."
     ],
     "references": [
       {
-        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
-        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "title": "eviQ — Central venous access devices",
+        "url": "https://www.eviq.org.au/clinical-resources/central-venous-access-devices-cvads/112-central-venous-access-devices",
         "accessed": "2026-12-01"
       },
       {
-        "title": "SHEA/IDSA/APIC — prevenção de CLABSI, atualização de 2022",
-        "url": "https://doi.org/10.1017/ice.2022.87",
+        "title": "Starship — cuidados com acessos centrais na criança",
+        "url": "https://starship.org.nz/guidelines/central-venous-catheter-cvc-care-for-an-infant-child-or-young-person/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
         "accessed": "2026-12-01"
       }
     ],
@@ -550,42 +556,46 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
-    "evidenceCheckedAt": "2026-12-01",
+    "evidenceCheckedAt": "2026-12-13",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "B-02",
     "title": "Superfícies de trabalho",
     "category": "Manutenção",
-    "summary": "Uma área de trabalho organizada reduz a contaminação durante a preparação do acesso.",
+    "summary": "Preparação da área e do material",
     "details": [
-      "Consulta rápida — retirar objetos desnecessários, limpar a sujidade e desinfetar a superfície antes de dispor o material. Manter zonas limpas e usadas fisicamente separadas.",
-      "Execução — permitir que a superfície complete o tempo de contacto do desinfetante e seque. Abrir embalagens sem tocar em pontas, conexões ou superfícies estéreis. Manter líquidos e material usado afastados da área preparada.",
-      "Fundamentação — limpar remove matéria orgânica; desinfetar reduz a carga microbiana. Aplicar álcool sobre sangue ou resíduos não substitui a limpeza prévia. Uma superfície desinfetada não se transforma num campo estéril.",
-      "Preparação — organizar o material pela ordem de utilização e garantir iluminação suficiente. Deixar o material estéril fechado até ao momento de uso reduz exposição desnecessária.",
-      "Reavaliação — se houver derrame, queda de material ou entrada de pessoa na área, parar e decidir que componentes precisam de ser substituídos."
+      "Avaliação — selecionar uma superfície com espaço para separar material limpo e usado; verificar iluminação, acessibilidade às conexões e possibilidade de estabilizar a criança.",
+      "Intervenção — remover sujidade antes de desinfetar, respeitar o tempo de contacto do produto e aguardar secagem. Preparar material de uso único e abrir apenas o necessário, protegendo partes críticas.",
+      "Oncologia pediátrica — antecipar necessidade de outro profissional para conforto ou estabilização. Evitar procurar material com o acesso aberto, apoiar seringas na cama ou aproximar campo limpo de material usado em colheitas.",
+      "Critério de qualidade — o procedimento pode ser concluído sem abandonar a área preparada nem abrir conexões prematuramente."
     ],
     "precautions": [
       "Se uma extremidade estéril tocar na mesa, não a considerar utilizável apenas porque a mesa foi desinfetada."
     ],
     "references": [
       {
-        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
-        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "title": "eviQ — Central venous access devices",
+        "url": "https://www.eviq.org.au/clinical-resources/central-venous-access-devices-cvads/112-central-venous-access-devices",
         "accessed": "2026-12-01"
       },
       {
-        "title": "SHEA/IDSA/APIC — prevenção de CLABSI, atualização de 2022",
-        "url": "https://doi.org/10.1017/ice.2022.87",
+        "title": "Starship — cuidados com acessos centrais na criança",
+        "url": "https://starship.org.nz/guidelines/central-venous-catheter-cvc-care-for-an-infant-child-or-young-person/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
         "accessed": "2026-12-01"
       }
     ],
@@ -593,42 +603,46 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
-    "evidenceCheckedAt": "2026-12-01",
+    "evidenceCheckedAt": "2026-12-13",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "B-03",
     "title": "Técnica assética sem toque",
     "category": "Manutenção",
-    "summary": "A técnica assética sem toque protege os pontos que comunicam com a corrente sanguínea.",
+    "summary": "Técnica assética sem toque aplicada à manutenção",
     "details": [
-      "Consulta rápida — identificar partes críticas antes de começar: ponta da seringa, conexão, superfície desinfetada do conector, extremidade da agulha e local preparado para punção.",
-      "Execução — manipular pelas zonas não críticas, limitar o tempo de exposição e evitar cruzar material usado sobre o campo. Quando o contacto com uma parte crítica for inevitável, utilizar uma barreira estéril adequada.",
-      "Fundamentação — a assepsia depende do percurso de cada componente, não apenas das luvas. A complexidade e duração do procedimento aumentam as oportunidades de contaminação e exigem planeamento do campo.",
-      "Partes críticas — ponta do cateter, ponta da seringa, agulha, septo preparado e extremidade do conector não devem ser tocados. As zonas não críticas servem apenas para segurar e estabilizar.",
-      "Recuperação de falha — declarar a contaminação, afastar o item e substituí-lo. Prosseguir silenciosamente depois de um toque é uma fonte frequente de quebra de assepsia."
+      "Avaliação — identificar partes críticas: ponta da seringa, extremidade da extensão, superfície do conector após desinfeção, agulha e pele preparada. Definir o campo e as barreiras necessárias à complexidade da tarefa.",
+      "Intervenção — segurar componentes nas zonas não críticas, manter a exposição mínima e usar material estéril quando é necessário contacto com partes críticas. Substituir material contaminado; não tentar recuperar uma ponta de seringa com limpeza exterior.",
+      "Oncologia pediátrica — movimentos inesperados podem contaminar o campo ou deslocar a agulha. Preparar analgesia e apoio de acordo com idade, experiência anterior e ansiedade, reavaliando a técnica após qualquer interrupção.",
+      "Critério de qualidade — o percurso entre o material estéril e o lúmen mantém-se protegido em cada conexão. Barreiras máximas de inserção e técnica de manutenção têm âmbitos diferentes."
     ],
     "precautions": [
       "Perante toque acidental, interromper e substituir ou reprocessar o componente conforme a sua natureza; não prosseguir com assepsia duvidosa."
     ],
     "references": [
       {
-        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
-        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "title": "eviQ — Central venous access devices",
+        "url": "https://www.eviq.org.au/clinical-resources/central-venous-access-devices-cvads/112-central-venous-access-devices",
         "accessed": "2026-12-01"
       },
       {
-        "title": "SHEA/IDSA/APIC — prevenção de CLABSI, atualização de 2022",
-        "url": "https://doi.org/10.1017/ice.2022.87",
+        "title": "Starship — cuidados com acessos centrais na criança",
+        "url": "https://starship.org.nz/guidelines/central-venous-catheter-cvc-care-for-an-infant-child-or-young-person/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
         "accessed": "2026-12-01"
       }
     ],
@@ -636,45 +650,46 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
-    "evidenceCheckedAt": "2026-12-01",
+    "evidenceCheckedAt": "2026-12-13",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "B-04",
     "title": "Manipulação",
     "category": "Manutenção",
-    "summary": "Cada manipulação começa pela avaliação e termina com o sistema fechado e estável.",
+    "summary": "Avaliação e manipulação de cada lúmen",
     "details": [
-      "Preparação — identificar o cateter e o lúmen que será utilizado, confirmar a terapêutica e reunir seringas, solução de lavagem compatível, antisséptico e material de proteção. Posicionar a criança e as extensões de modo a observar o local durante toda a manipulação.",
-      "Ambiente — organizar a área antes de abrir o material. Evitar simultaneamente troca de roupa da cama e tarefas que levantem partículas junto ao campo. Preparar distração e apoio para que a criança consiga manter o acesso estável.",
-      "Acesso ao sistema — higienizar as mãos, proteger as partes críticas e desinfetar a conexão. Aguardar secagem completa. Ligar a seringa sem tocar nas pontas e confirmar a função do lúmen sem exercer força.",
-      "Administração — observar a criança e o local enquanto o produto entra. Dor, edema, fuga ou resistência nova exigem interromper; um alarme da bomba não deve ser resolvido aumentando simplesmente a pressão.",
-      "Conclusão — limpar o percurso intraluminal com solução compatível, realizar o lock quando indicado e terminar com a sequência de clampagem correspondente à conexão. Conferir que todas as portas ficam fechadas e as extensões protegidas de tração.",
-      "Consulta rápida — confirmar a tarefa, identificar o lúmen, avaliar criança e acesso, higienizar as mãos e preparar o material. Desinfetar a conexão e deixar secar antes de ligar.",
-      "Execução — seguir visualmente a linha desde o recipiente até à criança, incluindo torneiras e clamps. Confirmar função, compatibilidade e ligações seguras; reduzir desconexões evitáveis e manter as partes críticas protegidas.",
-      "Conclusão — realizar a limpeza intraluminal necessária, terminar com a sequência de desconexão adequada à conexão presente e verificar ausência de tração, fuga ou via aberta."
+      "Antes — confirmar criança, indicação, terapêutica, tipo de cateter e lúmen. Rever estado clínico, dor, penso, fixação, comprimento externo e função anterior. Seguir visualmente a linha até à criança.",
+      "Durante — desinfetar e secar a conexão; avaliar aspiração e infusão com manobras suaves. Administrar apenas quando o acesso é adequado à terapêutica. Vigiar criança, local e circuito; pressão da bomba não substitui avaliação.",
+      "Oncologia pediátrica — planear vias para incompatibilidades, vesicantes, nutrição e suporte. Uma perfusão crítica não deve ser interrompida automaticamente para colheita ou para libertar uma via; coordenar alternativa.",
+      "Parar e comunicar — resistência nova, ausência de retorno inexplicada, dor, edema, fuga, calafrios ou deterioração associados à utilização. Fechar o sistema com segurança e definir via alternativa para tratamento urgente."
     ],
     "precautions": [
       "Um alarme de pressão ou uma resistência nova exige investigação; aumentar o limite da bomba não resolve a causa."
     ],
     "references": [
       {
-        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
-        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "title": "eviQ — Central venous access devices",
+        "url": "https://www.eviq.org.au/clinical-resources/central-venous-access-devices-cvads/112-central-venous-access-devices",
         "accessed": "2026-12-01"
       },
       {
-        "title": "SHEA/IDSA/APIC — prevenção de CLABSI, atualização de 2022",
-        "url": "https://doi.org/10.1017/ice.2022.87",
+        "title": "Starship — cuidados com acessos centrais na criança",
+        "url": "https://starship.org.nz/guidelines/central-venous-catheter-cvc-care-for-an-infant-child-or-young-person/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
         "accessed": "2026-12-01"
       }
     ],
@@ -682,38 +697,43 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
-    "evidenceCheckedAt": "2026-12-01",
+    "evidenceCheckedAt": "2026-12-13",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "B-05",
     "title": "Avaliação do local",
     "category": "Manutenção",
-    "summary": "A vigilância combina observação do local, sintomas da criança e integridade do sistema.",
+    "summary": "Avaliação sistemática do dispositivo e da criança",
     "details": [
-      "Avaliação diária — inspecionar o ponto de entrada ou saída, perguntar por dor e observar rubor, calor, tumefação, sangue e exsudado. Avaliar também penso, estabilização, suturas e comprimento externo.",
-      "Cateter tunelizado — observar separadamente a saída cutânea e o trajeto subcutâneo. Dor ou inflamação que acompanha o túnel exige comunicar uma possível infeção profunda, mesmo que a saída pareça pouco alterada.",
-      "Reservatório — examinar toda a pele sobre a câmara e, quando puncionado, o ponto de entrada e a estabilidade da agulha. Edema durante perfusão pode traduzir extravasamento e exige parar a administração.",
-      "Penso opaco — a palpação através de cobertura íntegra permite procurar sensibilidade. Se houver dor, febre sem origem evidente ou suspeita de infeção, a cobertura deve ser retirada para exame direto.",
-      "Exsudado — descrever aspeto, quantidade e associação a perfusão. Se purulento, comunicar e preparar colheita microbiológica quando indicada. Não aplicar rotineiramente pomada antibiótica no ponto de inserção.",
-      "Consulta rápida — observar o ponto de inserção e perguntar por dor ou desconforto. Verificar humidade, descolamento, secreção e alterações da pele.",
-      "Avaliação — um penso transparente permite inspeção sem desmontar a barreira. A palpação através do penso íntegro ajuda a identificar sensibilidade. A ausência de sinais externos não exclui infeção da corrente sanguínea.",
-      "Perante suspeita — dor local, febre sem origem evidente ou outros sinais sugestivos justificam retirar o penso para examinar o local. A criança deve ser avaliada globalmente, incluindo evolução dos sintomas e tolerância à utilização do acesso.",
-      "Participação da criança — explicar que deve comunicar qualquer dor ou sensação diferente durante a perfusão. A família pode identificar alterações precoces, mas a avaliação clínica cabe à equipa."
+      "Avaliação — verificar indicação, sintomas, local de saída ou punção, pele sobre a câmara, túnel, penso, fixação, comprimento externo, função de cada lúmen e integridade de conexões e linhas. Em internamento, integrar no turno e repetir antes da utilização ou perante alteração.",
+      "Interpretação — rubor, calor, dor ou exsudado podem indicar infeção; edema e dor durante infusão sugerem infiltração ou extravasamento. Alteração de comprimento ou cuff visível sugere deslocação. Estes mecanismos podem coexistir.",
+      "Oncologia pediátrica — relacionar sinais com neutropenia, corticoterapia e trombocitopenia. A resposta inflamatória pode ser discreta; sangue sob o penso pode resultar de plaquetopenia e exige avaliação, sem atribuir automaticamente todos os sinais à doença.",
+      "Registo e escalada — descrever alterações, relação com a infusão, lúmen envolvido e medidas tomadas. Má perfusão, alteração de consciência ou compromisso respiratório exigem resposta urgente mesmo com local aparentemente normal."
     ],
     "references": [
       {
-        "title": "CDC — prevenção de infeções associadas a cateteres: guideline de 2011, resumo atualizado em 2024",
-        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "title": "eviQ — Central venous access devices",
+        "url": "https://www.eviq.org.au/clinical-resources/central-venous-access-devices-cvads/112-central-venous-access-devices",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Starship — cuidados com acessos centrais na criança",
+        "url": "https://starship.org.nz/guidelines/central-venous-catheter-cvc-care-for-an-infant-child-or-young-person/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
         "accessed": "2026-12-01"
       }
     ],
@@ -724,34 +744,38 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
-    "evidenceCheckedAt": "2026-12-01",
+    "evidenceCheckedAt": "2026-12-13",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "B-06",
     "title": "Antissepsia",
     "category": "Manutenção",
-    "summary": "Antissepsia da pele reduz microrganismos; solução salina limpa, mas não substitui um antisséptico.",
+    "summary": "Antissepsia da pele e proteção da barreira cutânea",
     "details": [
-      "Consulta rápida — remover sujidade e resíduos, confirmar alergias, aplicar um antisséptico apropriado à pele e deixar secar completamente antes de puncionar ou colocar o penso.",
-      "Escolha — a cloro-hexidina alcoólica é uma opção central na prevenção. Na contraindicação à cloro-hexidina, existem alternativas antissépticas, como iodóforos ou álcool a 70%; a escolha exige ponderação da idade e tolerância cutânea.",
-      "Pediatria — a pele neonatal, sobretudo prematura, tem maior vulnerabilidade a lesão química. Evitar acumulação de solução sob a criança ou materiais oclusivos e vigiar a pele após utilização.",
-      "Pele vulnerável — avaliar prematuridade, idade, dermatite, lesões, exposição anterior e localização. Retirar excesso de solução acumulada quando o produto e o procedimento o permitirem, evitando lesão química.",
-      "Registo educativo — ensinar que “limpar” e “desinfetar” não são sinónimos. Um produto pode remover sujidade sem reduzir suficientemente os microrganismos para uma punção."
+      "Antes — avaliar alergia conhecida, reação anterior, idade, integridade e humidade da pele. Retirar resíduos de anestésico tópico e sujidade antes de aplicar o antisséptico.",
+      "Intervenção — utilizar preparação antisséptica apropriada, cobrir toda a área necessária e deixar secar completamente antes da punção ou cobertura. Evitar acumulação sob a criança ou material oclusivo, particularmente na pele neonatal.",
+      "Alternativas — na contraindicação à cloro-hexidina, selecionar outro antisséptico com indicação adequada, como iodóforo ou álcool a 70%, considerando idade e risco cutâneo. Solução salina pode limpar, mas não assegura antissepsia.",
+      "Oncologia pediátrica — diferenciar dermatite de contacto, lesão por adesivo e suspeita de infeção. Reação sistémica após exposição requer interrupção, avaliação imediata e identificação do produto utilizado."
     ],
     "precautions": [
       "Não soprar, abanar ou secar com compressa para acelerar a secagem. A alergia a um antisséptico não justifica substituir antissepsia por soro fisiológico."
     ],
     "references": [
+      {
+        "title": "DGS — Norma 022/2015, atualizada em agosto de 2022",
+        "url": "https://www.dgs.pt/normas-orientacoes-e-informacoes/normas-e-circulares-normativas/norma-n-0222015-de-16122015-pdf1.aspx",
+        "accessed": "2026-12-01"
+      },
       {
         "title": "OMS — prevenção de infeções associadas a CVC, 2026",
         "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
@@ -767,46 +791,44 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
-    "evidenceCheckedAt": "2026-12-01",
+    "evidenceCheckedAt": "2026-12-13",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "B-07",
     "title": "Mudança de penso",
     "category": "Manutenção",
-    "summary": "O penso protege a entrada do cateter; a sua substituição depende da integridade e do tipo de cobertura.",
+    "summary": "Mudança de penso com estabilidade do acesso",
     "details": [
-      "Preparar — explicar a troca, planear apoio à criança e reunir cobertura estéril, antisséptico, material de remoção e fixação. Observar o penso antigo antes de o retirar: humidade, sangue e descolamento ajudam a identificar a causa da falha.",
-      "Retirar — estabilizar o cateter ou a agulha e soltar o adesivo lentamente junto da pele. Evitar tração nas extensões e apoiar o segmento externo enquanto a fixação é substituída.",
-      "Examinar — observar pele, ponto de saída, exsudado, suturas e posição. Comparar comprimento visível com a referência. Uma alteração de posição não deve ser escondida sob um penso novo.",
-      "Preparar a pele — remover sujidade, efetuar antissepsia e aguardar secagem completa. Aplicar proteção cutânea apenas na zona apropriada e com produto compatível; não substituir antissepsia por protetor de pele.",
-      "Cobrir — usar película transparente quando o local está seco e é possível manter boa adesão; usar compressa se for necessário absorver sangue ou exsudado. No reservatório, não ocultar o ponto de punção com material colocado sob as aletas.",
-      "Verificar — confirmar adesão, observação do local, estabilidade e ausência de tensão. Substituir sempre que húmido, sujo ou solto. Os intervalos publicados e as particularidades pediátricas estão descritos na fundamentação abaixo.",
-      "Consulta rápida — substituir um penso húmido, solto ou visivelmente sujo. Aguardar pela data programada nestas condições prolonga uma falha da barreira protetora.",
-      "Escolha da cobertura — utilizar compressa estéril ou película transparente estéril semipermeável. Na presença de sangramento, exsudado ou transpiração importante, a compressa permite absorção até resolução.",
-      "Sequência de cuidado — avaliar o local, retirar a cobertura preservando a estabilidade do cateter, realizar antissepsia, deixar secar e aplicar a nova cobertura com técnica assética. Evitar tocar no local já preparado.",
-      "Periodicidade — o CDC apresenta intervalos de dois dias para compressa e até sete dias para película em CVC de curta duração. Em pediatria, o risco de deslocação durante a troca pode justificar uma decisão individual diferente. Estes intervalos pertencem à guideline de 2011; não representam uma recomendação nova de 2024.",
-      "Cateter tunelizado — a necessidade de manter penso num local de saída completamente cicatrizado permanece uma questão não resolvida nessa guideline. A cicatrização, por si só, não permite concluir que todos os locais possam ficar descobertos.",
-      "Atualização de 2026 — a OMS sugere intervalos de três dias ou mais quando se escolhe troca programada, com certeza muito baixa. A evidência desta recomendação refere-se a películas semipermeáveis íntegras e secas; não deve ser aplicada a pensos húmidos, descolados ou com compressa."
+      "Antes — identificar motivo da troca, estado da pele, tipo de cobertura e risco de sangramento ou deslocação. Preparar material e apoio à criança antes de retirar a barreira existente.",
+      "Execução — estabilizar o cateter, remover adesivo com controlo da tração, examinar local e posição, preparar a pele com técnica assética e aguardar secagem. Aplicar cobertura estéril com adesão suficiente, sem compressão ou tensão nas extensões.",
+      "Cobertura — película transparente permite observação; compressa é útil perante exsudado ou sangramento. Substituir imediatamente quando húmido, sujo ou solto. Os intervalos programados dependem do tipo de cobertura e da recomendação adotada; não usar calendário para manter penso comprometido.",
+      "Oncologia pediátrica — proteger pele fragilizada e antecipar hemostase perante trombocitopenia. Não retirar sutura ou reposicionar cateter para facilitar o penso. Suspeita de infeção ou migração exige avaliação antes de ocultar novamente o local.",
+      "Evidência — DGS 2022 apresenta até 48 horas para compressa e sete dias para transparente. OMS 2026 sugere três dias ou mais quando se utiliza troca programada, com evidência de certeza muito baixa referente a películas íntegras e secas. Não são recomendações intercambiáveis para todos os pensos."
     ],
     "references": [
       {
-        "title": "CDC — prevenção de infeções associadas a cateteres: guideline de 2011, resumo atualizado em 2024",
-        "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infections/summary-recommendations.html",
+        "title": "DGS — Norma 022/2015, atualizada em agosto de 2022",
+        "url": "https://www.dgs.pt/normas-orientacoes-e-informacoes/normas-e-circulares-normativas/norma-n-0222015-de-16122015-pdf1.aspx",
         "accessed": "2026-12-01"
       },
       {
         "title": "OMS — prevenção de infeções associadas a CVC, 2026",
         "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "SHEA/IDSA/APIC — prevenção de CLABSI, atualização de 2022",
+        "url": "https://doi.org/10.1017/ice.2022.87",
         "accessed": "2026-12-01"
       }
     ],
@@ -817,42 +839,46 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
-    "evidenceCheckedAt": "2026-12-01",
+    "evidenceCheckedAt": "2026-12-13",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "B-08",
     "title": "Integridade do penso",
     "category": "Manutenção",
-    "summary": "O penso deixa de proteger adequadamente quando perde aderência, limpeza ou capacidade de manter o local seco.",
+    "summary": "Integridade do penso e lesão da pele",
     "details": [
-      "Consulta rápida — observar bordos, janela de inspeção, humidade, sangue e exsudado. Avaliar também se a cobertura exerce pressão sobre a agulha ou se a extensão puxa o cateter.",
-      "Interpretação — distinguir descolamento superficial de perda efetiva da barreira junto ao ponto de entrada. Avaliar a causa de falhas repetidas: transpiração, pele fragilizada, anatomia, adesivo ou fixação insuficiente.",
-      "Intervenção — substituir uma cobertura comprometida e corrigir a causa. Utilizar remoção cuidadosa para proteger a pele; lesão por adesivo pode criar nova porta de entrada e dificultar a manutenção.",
-      "Critérios de falha — humidade, sangue, secreção, bordos levantados, janela deslocada e perda de fixação junto ao cateter exigem substituição ou avaliação.",
-      "Pele — remover adesivos devagar, na direção da pele, e inspecionar descamação ou maceração. Uma barreira cutânea lesada aumenta dor e dificulta adesão das coberturas seguintes."
+      "Avaliação — observar bordos, janela, sangue, exsudado, humidade e posição do ponto de entrada relativamente à cobertura. Avaliar se a extensão puxa o penso ou se a base da agulha comprime a pele.",
+      "Intervenção — substituir cobertura comprometida e corrigir a causa. Remover adesivos de forma atraumática e avaliar maceração, descolamento epidérmico e lesão por pressão.",
+      "Oncologia pediátrica — pele fragilizada e episódios repetidos de troca podem aumentar dor e risco de falha. Escolher estratégia de proteção e fixação que permita inspeção e não esconda o ponto de punção.",
+      "Comunicar — sangramento persistente, ferida progressiva, secreção, dor nova ou impossibilidade de manter uma barreira estável. Não resolver humidade com camadas sucessivas de adesivo."
     ],
     "precautions": [
       "Acrescentar sucessivas camadas de adesivo sobre humidade ou secreção pode esconder o problema e dificultar a observação."
     ],
     "references": [
       {
-        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
-        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "title": "eviQ — Central venous access devices",
+        "url": "https://www.eviq.org.au/clinical-resources/central-venous-access-devices-cvads/112-central-venous-access-devices",
         "accessed": "2026-12-01"
       },
       {
-        "title": "SHEA/IDSA/APIC — prevenção de CLABSI, atualização de 2022",
-        "url": "https://doi.org/10.1017/ice.2022.87",
+        "title": "Starship — cuidados com acessos centrais na criança",
+        "url": "https://starship.org.nz/guidelines/central-venous-catheter-cvc-care-for-an-infant-child-or-young-person/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
         "accessed": "2026-12-01"
       }
     ],
@@ -860,44 +886,46 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
-    "evidenceCheckedAt": "2026-12-01",
+    "evidenceCheckedAt": "2026-12-13",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "B-09",
     "title": "Conectores",
     "category": "Manutenção",
-    "summary": "Um conector sem agulha é uma interface de acesso e um potencial ponto de contaminação.",
+    "summary": "Conectores sem agulha: assepsia e refluxo",
     "details": [
-      "Identificar o mecanismo — deslocamento negativo pode aspirar uma pequena quantidade de sangue ao desligar; deslocamento positivo produz movimento de líquido na desconexão; conectores neutros procuram limitar esse efeito. São comportamentos do conector, não medidas da pressão sanguínea.",
-      "Antes de usar — verificar membrana, ligação e presença de sangue residual. Desinfetar a superfície antes de cada acesso e ligar apenas após secagem.",
-      "Na substituição — preparar primeiro o conector novo e purgado; proteger o lúmen contra entrada de ar e contaminação durante a troca. Examinar e limpar a junção onde podem acumular-se resíduos.",
-      "Depois de usar — verificar fecho e sequência de clampagem. Identificar o modelo quando há refluxo recorrente; trocar por outro mecanismo sem rever a sequência pode manter o problema.",
-      "Consulta rápida — identificar o modelo e o mecanismo, observar resíduos e integridade, desinfetar antes de aceder e manter a conexão seca e fechada.",
-      "Funcionamento — a ligação e retirada da seringa podem deslocar líquido para dentro ou para fora do cateter. Essa característica ajuda a explicar refluxo e a necessidade de uma sequência de clampagem adequada.",
-      "Utilização — não assumir que todos os conectores têm o mesmo volume interno ou comportamento. Uma superfície externa limpa não permite excluir resíduos internos, fissuras ou contaminação por manipulação."
+      "Avaliação — verificar identificação do conector, mecanismo de deslocamento, integridade, sangue residual e ligação ao lúmen. O desenho determina o comportamento no momento de desconectar.",
+      "Intervenção — desinfetar toda a superfície de acesso, deixar secar e conectar sem tocar. Numa troca, preparar e purgar o componente novo antes de abrir o percurso e proteger a via contra ar e contaminação.",
+      "Oncologia pediátrica — manipulações repetidas para medicação e colheitas aumentam oportunidades de contaminação. Reduzir desconexões evitáveis e usar cada acesso com a mesma disciplina assética.",
+      "Parar e substituir — fissura, fuga, porta que não sela ou contaminação evidente. Refluxo recorrente exige rever mecanismo e sequência de fecho; a cor do conector não identifica a técnica."
     ],
     "precautions": [
       "Não escolher a sequência de clampagem pela cor ou pelo nome genérico “bionector”; identificar o componente efetivamente instalado."
     ],
     "references": [
       {
-        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
-        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "title": "eviQ — Central venous access devices",
+        "url": "https://www.eviq.org.au/clinical-resources/central-venous-access-devices-cvads/112-central-venous-access-devices",
         "accessed": "2026-12-01"
       },
       {
-        "title": "SHEA/IDSA/APIC — prevenção de CLABSI, atualização de 2022",
-        "url": "https://doi.org/10.1017/ice.2022.87",
+        "title": "Starship — cuidados com acessos centrais na criança",
+        "url": "https://starship.org.nz/guidelines/central-venous-catheter-cvc-care-for-an-infant-child-or-young-person/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
         "accessed": "2026-12-01"
       }
     ],
@@ -905,42 +933,46 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
-    "evidenceCheckedAt": "2026-12-01",
+    "evidenceCheckedAt": "2026-12-13",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "B-10",
     "title": "Torneiras de três vias",
     "category": "Manutenção",
-    "summary": "A torneira de três vias controla o percurso dos fluidos, mas acrescenta conexões e espaço interno.",
+    "summary": "Torneiras: seleção de percursos e prevenção de erros",
     "details": [
-      "Consulta rápida — identificar as portas, a orientação do comando e a via fechada antes de qualquer administração. Proteger portas não utilizadas e evitar a comunicação do sistema com o ar.",
-      "Execução — seguir o trajeto pretendido e confirmar que a mudança de posição não interrompe uma perfusão essencial nem conduz um medicamento à linha errada. Manter a montagem simples e acessível à inspeção.",
-      "Fundamentação — cada conexão cria uma oportunidade de toque e desconexão. O volume retido pode conter medicamento e ser administrado inadvertidamente ao alterar o fluxo ou realizar flushing.",
-      "Segurança — rotular vias quando existe risco de confusão e manter o comando em posição que possa ser lida sem seguir a linha com a mão. Evitar torneiras escondidas sob o penso.",
-      "Após manipulação — confirmar visualmente o percurso aberto, fechar as portas não usadas e proteger a porta que será reutilizada."
+      "Avaliação — identificar todas as portas, posição do comando, soluções em cada ramal e volume residual potencial. A necessidade de uma torneira deve ser explícita.",
+      "Intervenção — confirmar percurso aberto antes e depois de qualquer alteração. Proteger portas não utilizadas e evitar a comunicação do lúmen com o ar.",
+      "Oncologia pediátrica — um ramal pode conter medicamento concentrado que será administrado quando se altera o fluxo. Antecipar o efeito de flushing, mudança de perfusão e interrupção de uma via.",
+      "Critério de segurança — montagem simples, portas acessíveis e percursos identificados. Não rodar uma torneira para resolver alarme sem compreender o efeito nas administrações simultâneas."
     ],
     "precautions": [
       "Não usar uma porta descoberta e não rodar comandos sem compreender o efeito nas perfusões em curso."
     ],
     "references": [
       {
-        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
-        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "title": "eviQ — Central venous access devices",
+        "url": "https://www.eviq.org.au/clinical-resources/central-venous-access-devices-cvads/112-central-venous-access-devices",
         "accessed": "2026-12-01"
       },
       {
-        "title": "SHEA/IDSA/APIC — prevenção de CLABSI, atualização de 2022",
-        "url": "https://doi.org/10.1017/ice.2022.87",
+        "title": "Starship — cuidados com acessos centrais na criança",
+        "url": "https://starship.org.nz/guidelines/central-venous-catheter-cvc-care-for-an-infant-child-or-young-person/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
         "accessed": "2026-12-01"
       }
     ],
@@ -948,42 +980,46 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
-    "evidenceCheckedAt": "2026-12-01",
+    "evidenceCheckedAt": "2026-12-13",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "B-11",
     "title": "Sistemas fechados",
     "category": "Manutenção",
-    "summary": "Um sistema fechado limita a exposição do percurso intraluminal ao ambiente.",
+    "summary": "Manter um circuito fechado e identificável",
     "details": [
-      "Consulta rápida — manter ligações seguras, utilizar portas apropriadas para acesso e evitar desmontar o circuito para tarefas que possam ser realizadas sem o abrir.",
-      "Vigilância — procurar ligações frouxas, fissuras, líquido nas conexões e componentes não utilizados. Sistemas complexos podem esconder vias abertas ou resíduos de terapias anteriores.",
-      "Fundamentação — fechado não significa estéril indefinidamente. O sistema continua a necessitar de assepsia, avaliação de integridade e substituição quando contaminado ou comprometido.",
-      "Vantagem — reduzir desconexões diminui manipulação e oportunidade de entrada de ar ou microrganismos. O benefício depende de a montagem permanecer íntegra e acessível.",
-      "Limitação — muitos componentes podem aumentar volume morto, resistência e dificuldade de identificação. Simplificar o circuito quando já não existe indicação para cada ramal."
+      "Avaliação — seguir todas as ligações e confirmar ausência de fissuras, portas abertas, conexões frouxas, ramais sem função e pontos de tração.",
+      "Intervenção — utilizar as portas previstas, reduzir aberturas e substituir componentes contaminados ou danificados. Preparar o material de substituição antes de interromper o circuito.",
+      "Oncologia pediátrica — simplificar a montagem quando termina uma terapêutica. Ramais esquecidos acrescentam espaço residual, risco de erro e dificuldade para reconhecer a linha que chega à criança.",
+      "Perante desconexão — interromper o percurso de forma segura, avaliar exposição e substituir o componente contaminado. Não reconectar diretamente uma extremidade que caiu na cama ou no chão."
     ],
     "precautions": [
       "Não reconectar automaticamente uma linha que caiu ou cuja extremidade ficou exposta; preservar a segurança da criança e substituir o componente contaminado."
     ],
     "references": [
       {
-        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
-        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "title": "eviQ — Central venous access devices",
+        "url": "https://www.eviq.org.au/clinical-resources/central-venous-access-devices-cvads/112-central-venous-access-devices",
         "accessed": "2026-12-01"
       },
       {
-        "title": "SHEA/IDSA/APIC — prevenção de CLABSI, atualização de 2022",
-        "url": "https://doi.org/10.1017/ice.2022.87",
+        "title": "Starship — cuidados com acessos centrais na criança",
+        "url": "https://starship.org.nz/guidelines/central-venous-catheter-cvc-care-for-an-infant-child-or-young-person/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
         "accessed": "2026-12-01"
       }
     ],
@@ -991,39 +1027,39 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
-    "evidenceCheckedAt": "2026-12-01",
+    "evidenceCheckedAt": "2026-12-13",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "B-12",
     "title": "Desinfeção de conectores",
     "category": "Manutenção",
-    "summary": "Desinfetar e secar o conector antes de cada acesso reduz a entrada de microrganismos.",
+    "summary": "Desinfeção de cada ponto de acesso",
     "details": [
-      "Antes de cada conexão — preparar material de uso único, higienizar as mãos e verificar se há sangue ou sujidade na membrana e zona acessível da conexão.",
-      "Desinfetar — friccionar toda a superfície de acesso. A Norma DGS 2022 especifica 15 segundos com cloro-hexidina a 2% em álcool ou álcool a 70%, usando material estéril de uso único.",
-      "Secar — aguardar secagem completa sem soprar, abanar com material ou tocar. Ligar a seringa pela zona não crítica; se ocorrer novo toque na membrana, repetir a preparação.",
-      "Trocar conector — preparar a peça nova antes de abrir a linha. Proteger o lúmen, desinfetar a junção e procurar resíduos que ficariam ocultos depois da ligação.",
-      "Terminar — confirmar a ligação segura e a ausência de fuga. Uma peça fissurada ou uma extremidade exposta a superfície contaminada exige substituição, em vez de simples limpeza exterior.",
-      "Consulta rápida — friccionar a superfície de acesso e zonas acessíveis com antisséptico adequado; respeitar o tempo de contacto validado e aguardar secagem completa.",
-      "Execução — manter a superfície protegida após a desinfeção. Se houver novo toque, reiniciar a preparação. Resíduos de sangue ou sujidade exigem atenção antes de ligar uma seringa.",
-      "Fundamentação — a eficácia resulta do produto, fricção, cobertura da superfície e tempo de contacto. Um número isolado de segundos não descreve toda a técnica. Tampas antissépticas também exigem utilização correta e não corrigem um componente danificado.",
-      "Referência nacional — a DGS 2022 especifica fricção durante 15 segundos com cloro-hexidina a 2% em álcool ou álcool a 70%, usando material estéril de uso único, seguida de secagem antes da conexão. A secagem completa continua necessária após a fricção."
+      "Preparação — verificar resíduos, utilizar material estéril de uso único e proteger pontas e conexões. Higiene das mãos precede a tarefa.",
+      "Execução — a DGS 2022 especifica fricção durante 15 segundos com cloro-hexidina a 2% em álcool ou álcool a 70%, seguida de secagem. Abranger a superfície de acesso e ligar apenas após secar completamente.",
+      "Repetição — cada novo acesso requer preparação; múltiplas ligações na mesma sessão não permitem assumir que a membrana continua desinfetada. Novo toque exige repetir a preparação.",
+      "Oncologia pediátrica — sangue residual de colheitas e transfusões deve ser valorizado. Na troca do conector, observar a junção com o lúmen e manter o controlo assético do percurso aberto."
     ],
     "precautions": [
       "Não ligar à superfície ainda molhada nem considerar uma passagem rápida equivalente a desinfeção completa."
     ],
     "references": [
       {
+        "title": "DGS — Norma 022/2015, atualizada em agosto de 2022",
+        "url": "https://www.dgs.pt/normas-orientacoes-e-informacoes/normas-e-circulares-normativas/norma-n-0222015-de-16122015-pdf1.aspx",
+        "accessed": "2026-12-01"
+      },
+      {
         "title": "OMS — prevenção de infeções associadas a CVC, 2026",
         "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
         "accessed": "2026-12-01"
@@ -1032,45 +1068,45 @@
         "title": "SHEA/IDSA/APIC — prevenção de CLABSI, atualização de 2022",
         "url": "https://doi.org/10.1017/ice.2022.87",
         "accessed": "2026-12-01"
-      },
-      {
-        "title": "DGS — Norma 022/2015, atualizada em agosto de 2022",
-        "url": "https://www.dgs.pt/normas-orientacoes-e-informacoes/normas-e-circulares-normativas/norma-n-0222015-de-16122015-pdf1.aspx",
-        "accessed": "2026-12-01"
       }
     ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
-    "evidenceCheckedAt": "2026-12-01",
+    "evidenceCheckedAt": "2026-12-13",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "B-13",
     "title": "Dispositivos de perfusão",
     "category": "Manutenção",
-    "summary": "O intervalo de troca do sistema depende do conteúdo administrado e da continuidade do circuito.",
+    "summary": "Substituição de linhas: distinguir sistema e solução",
     "details": [
-      "Consulta rápida — distinguir perfusão contínua sem sangue ou lípidos, emulsões lipídicas, sangue e administração intermitente. Trocar imediatamente perante contaminação ou perda de integridade.",
-      "Evidência — SHEA 2022 admite até sete dias para sistemas que não administram sangue, componentes sanguíneos ou formulações lipídicas. Esse intervalo não deve ser transferido automaticamente para linhas intermitentemente desligadas.",
-      "Planeamento — coordenar substituição de linhas, extensões e conexões para reduzir aberturas, sem ultrapassar o requisito mais restritivo dos produtos utilizados. A estabilidade da solução e o tempo de utilização do sistema são questões diferentes.",
-      "Comparação de fontes — a DGS 2022 apresenta 96 horas para sistemas e componentes, enquanto SHEA 2022 admite até sete dias nas categorias descritas acima. Esta divergência exige uma escolha institucional explícita; o intervalo mais longo não substitui automaticamente a norma nacional."
+      "Classificar — identificar perfusão contínua sem sangue ou lípidos, administração intermitente, mistura lipídica ou componente sanguíneo. Contaminação, fuga e perda de integridade justificam troca independentemente do calendário.",
+      "Planear — coordenar substituição de linhas e acessórios para reduzir aberturas. Uma bolsa tem estabilidade própria; tempo permitido para o sistema não prolonga a estabilidade do medicamento.",
+      "Comparar recomendações — DGS 2022 descreve 96 horas para sistemas e componentes; SHEA 2022 admite até sete dias em sistemas não utilizados para sangue, produtos sanguíneos ou formulações lipídicas. A implementação exige decisão explícita sobre a norma aplicável.",
+      "Oncologia pediátrica — distinguir mudança de bolsa citotóxica, interrupção de suporte, nutrição e fim de transfusão. Não reutilizar uma linha intermitentemente exposta apenas por ainda estar dentro do intervalo das perfusões contínuas."
     ],
     "precautions": [
       "Não prolongar uma preparação medicamentosa apenas porque o sistema de administração ainda está dentro do seu intervalo de utilização."
     ],
     "references": [
       {
+        "title": "DGS — Norma 022/2015, atualizada em agosto de 2022",
+        "url": "https://www.dgs.pt/normas-orientacoes-e-informacoes/normas-e-circulares-normativas/norma-n-0222015-de-16122015-pdf1.aspx",
+        "accessed": "2026-12-01"
+      },
+      {
         "title": "OMS — prevenção de infeções associadas a CVC, 2026",
         "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
         "accessed": "2026-12-01"
@@ -1079,56 +1115,52 @@
         "title": "SHEA/IDSA/APIC — prevenção de CLABSI, atualização de 2022",
         "url": "https://doi.org/10.1017/ice.2022.87",
         "accessed": "2026-12-01"
-      },
-      {
-        "title": "DGS — Norma 022/2015, atualizada em agosto de 2022",
-        "url": "https://www.dgs.pt/normas-orientacoes-e-informacoes/normas-e-circulares-normativas/norma-n-0222015-de-16122015-pdf1.aspx",
-        "accessed": "2026-12-01"
       }
     ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
-    "evidenceCheckedAt": "2026-12-01",
+    "evidenceCheckedAt": "2026-12-13",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "B-14",
     "title": "Flushing",
     "category": "Manutenção",
-    "summary": "Flushing remove resíduos intraluminais e separa soluções; não é uma técnica para vencer obstruções.",
+    "summary": "Flushing: limpar o percurso e avaliar função",
     "details": [
-      "Antes — confirmar solução compatível com o medicamento e volume definido para a criança e montagem. A capacidade de 10 mL de uma seringa não obriga a administrar 10 mL a todas as crianças.",
-      "Avaliar — observar o local, desinfetar a conexão e testar suavemente a função. Distinguir retorno sanguíneo da capacidade de infusão: uma não garante automaticamente a outra.",
-      "Lavar — usar injeção controlada, com observação contínua de dor, edema, resistência ou fuga. Não tentar vencer uma obstrução com maior força ou com seringa de menor diâmetro.",
-      "Entre produtos — separar soluções incompatíveis com uma lavagem adequada. Cloreto de sódio a 0,9% é frequente, mas algumas formulações medicamentosas requerem outra solução compatível; confirmar a formulação exata.",
-      "Depois — remover resíduos da administração ou colheita e terminar com lock e clampagem quando aplicáveis. Registar dificuldade de aspiração ou resistência, mesmo que tenha sido possível completar parte da lavagem.",
-      "Consulta rápida — avaliar o acesso, utilizar solução estéril compatível e observar a resposta durante a injeção. Interromper perante resistência, dor, edema ou fuga.",
-      "Finalidade — resíduos de sangue, nutrição ou medicamentos podem permanecer no lúmen e nas extensões. A lavagem reduz contacto entre produtos incompatíveis e acumulação de material, mas não esteriliza o cateter.",
-      "Pediatria — definir o volume considerando o percurso completo e o balanço hídrico. A capacidade nominal da seringa não corresponde obrigatoriamente ao volume a administrar. Uma seringa de maior diâmetro também não torna seguro forçar o êmbolo."
+      "Antes — confirmar solução compatível, volume da montagem e restrição hídrica. Preparar seringa apropriada para controlar pressão. Capacidade nominal da seringa e volume administrado são grandezas diferentes.",
+      "Execução — avaliar função com manobras suaves e lavar antes ou depois das administrações quando indicado, incluindo separação de produtos incompatíveis. Observar continuamente dor, edema, fuga e resistência.",
+      "Oncologia pediátrica — contabilizar lavagens repetidas no balanço hídrico, especialmente em lactentes, disfunção renal ou sobrecarga. Após sangue e nutrição, a remoção dos resíduos merece atenção, sem aplicar automaticamente volumes de adulto.",
+      "Parar — resistência nova, dor, edema ou fuga. Ausência de retorno deve ser esclarecida antes de administrar vesicante; a capacidade de infusão isolada não demonstra um acesso seguro."
     ],
     "precautions": [
       "Uma perfusão que entra sem dificuldade não exclui uma disfunção de aspiração ou uma posição inadequada."
     ],
     "references": [
       {
-        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
-        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "title": "eviQ — Central venous access devices",
+        "url": "https://www.eviq.org.au/clinical-resources/central-venous-access-devices-cvads/112-central-venous-access-devices",
         "accessed": "2026-12-01"
       },
       {
-        "title": "SHEA/IDSA/APIC — prevenção de CLABSI, atualização de 2022",
-        "url": "https://doi.org/10.1017/ice.2022.87",
+        "title": "Starship — cuidados com acessos centrais na criança",
+        "url": "https://starship.org.nz/guidelines/central-venous-catheter-cvc-care-for-an-infant-child-or-young-person/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
         "accessed": "2026-12-01"
       }
     ],
@@ -1136,44 +1168,46 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
-    "evidenceCheckedAt": "2026-12-01",
+    "evidenceCheckedAt": "2026-12-13",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "B-15",
     "title": "Push-pause",
     "category": "Manutenção",
-    "summary": "Push-pause é uma forma pulsátil de flushing, diferente da velocidade de administração de medicamentos.",
+    "summary": "Lavagem pulsátil com pressão controlada",
     "details": [
-      "Finalidade — a lavagem pulsátil pretende remover resíduos do percurso interno antes que permaneçam em contacto com sangue ou com a solução seguinte.",
-      "Execução — realizar pequenos impulsos alternados com pausas, controlando o êmbolo. O volume de cada impulso deve caber no volume total autorizado para a criança; não aplicar automaticamente impulsos de 2 ou 2,5 mL em lactentes.",
-      "Pressão — o diâmetro da seringa influencia pressão para a mesma força aplicada. A seringa não deve ser utilizada como ferramenta para vencer resistência.",
-      "Limite — a técnica de lavagem não determina a velocidade de administração de medicamentos. Um fármaco que exige administração lenta mantém esse requisito.",
-      "Consulta rápida — alternar pequenos impulsos e pausas, com controlo do êmbolo, mantendo a observação da criança e do acesso.",
-      "Fundamentação — a interrupção do fluxo modifica o movimento do líquido dentro do lúmen. A técnica procura favorecer remoção de resíduos, mas não permite afirmar que impede, por si só, infeção ou biofilme.",
-      "Aplicação — o tamanho dos impulsos deve caber no volume total definido para a criança. Não transformar “impulsos de 2 mL” numa regra para todos os lactentes, cateteres e situações."
+      "Objetivo — mobilizar resíduos intraluminais mediante impulsos alternados com pausas. A técnica não substitui avaliação de função nem corrige incompatibilidade de fármacos.",
+      "Execução — usar impulsos pequenos e controlados dentro do volume total definido para a criança. Manter observação do local e sensação de resistência; não aplicar força para completar o volume.",
+      "Oncologia pediátrica — impulsos fixos de 2 ou 2,5 mL não são uma regra para todos os pesos. A técnica da lavagem também não define velocidade de administração do medicamento.",
+      "Limite da evidência — não apresentar push-pause como prevenção isolada comprovada de biofilme ou infeção. A segurança depende igualmente de assepsia, compatibilidade e integridade do sistema."
     ],
     "precautions": [
       "Não administrar um medicamento em push-pause só porque essa técnica é usada no flushing: a velocidade do fármaco depende das suas propriedades."
     ],
     "references": [
       {
-        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
-        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "title": "eviQ — Central venous access devices",
+        "url": "https://www.eviq.org.au/clinical-resources/central-venous-access-devices-cvads/112-central-venous-access-devices",
         "accessed": "2026-12-01"
       },
       {
-        "title": "SHEA/IDSA/APIC — prevenção de CLABSI, atualização de 2022",
-        "url": "https://doi.org/10.1017/ice.2022.87",
+        "title": "Starship — cuidados com acessos centrais na criança",
+        "url": "https://starship.org.nz/guidelines/central-venous-catheter-cvc-care-for-an-infant-child-or-young-person/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
         "accessed": "2026-12-01"
       }
     ],
@@ -1181,42 +1215,46 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
-    "evidenceCheckedAt": "2026-12-01",
+    "evidenceCheckedAt": "2026-12-13",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "B-16",
     "title": "Locking",
     "category": "Manutenção",
-    "summary": "Locking mantém uma solução no lúmen durante o período sem utilização.",
+    "summary": "Locking: preencher o lúmen quando não está em utilização",
     "details": [
-      "Consulta rápida — distinguir lavagem de preenchimento final; confirmar solução, concentração quando aplicável e volume do percurso a preencher antes de fechar a via.",
-      "Mecanismo — o lock permanece no espaço interno entre utilizações. Volume insuficiente pode não preencher o percurso; excesso pode levar parte da solução à circulação. As extensões e conexões instaladas fazem parte da avaliação.",
-      "Escolha — lock salino, anticoagulante e antimicrobiano têm finalidades e riscos diferentes. Um lock terapêutico exige indicação específica e não se confunde com manutenção corrente.",
-      "Verificação — calcular ou consultar o volume do sistema inteiro apenas quando todos os componentes estão identificados. Um lock excessivo pode ser administrado à criança quando o acesso é reaberto.",
-      "Seguimento — documentar solução, volume e data da manutenção no sistema assistencial autorizado; a aplicação educativa não guarda registos de doentes."
+      "Antes — distinguir lavagem de preenchimento final. Identificar solução, eventual concentração e volume do percurso, incluindo acessórios relevantes.",
+      "Execução — usar a solução indicada para o dispositivo e terminar com a sequência de fecho apropriada. Volumes insuficientes ou excessivos alteram o preenchimento e podem expor a criança à solução.",
+      "Oncologia pediátrica — lock anticoagulante, antimicrobiano e salino têm objetivos diferentes. Um lock terapêutico exige indicação e plano próprios; não é uma extensão automática da manutenção corrente.",
+      "Segurança — confirmar concentração e quantidade total quando há medicamento. Não transportar volumes conhecidos de um lúmen para outro nem confundir heparina de locking com anticoagulação sistémica."
     ],
     "precautions": [
       "Não confundir concentração com dose total nem usar um volume idêntico em lúmens diferentes sem conhecer a sua capacidade."
     ],
     "references": [
       {
-        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
-        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "title": "eviQ — Central venous access devices",
+        "url": "https://www.eviq.org.au/clinical-resources/central-venous-access-devices-cvads/112-central-venous-access-devices",
         "accessed": "2026-12-01"
       },
       {
-        "title": "SHEA/IDSA/APIC — prevenção de CLABSI, atualização de 2022",
-        "url": "https://doi.org/10.1017/ice.2022.87",
+        "title": "Starship — cuidados com acessos centrais na criança",
+        "url": "https://starship.org.nz/guidelines/central-venous-catheter-cvc-care-for-an-infant-child-or-young-person/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
         "accessed": "2026-12-01"
       }
     ],
@@ -1224,29 +1262,28 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
-    "evidenceCheckedAt": "2026-12-01",
+    "evidenceCheckedAt": "2026-12-13",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "B-17",
     "title": "Salinização",
     "category": "Manutenção",
-    "summary": "Solução salina estéril pode ser usada para lavagem e, em muitos contextos, para locking.",
+    "summary": "Solução salina: manutenção e limitações",
     "details": [
-      "Consulta rápida — utilizar solução compatível com a terapêutica, preparar cada acesso com assepsia e terminar a manipulação prevenindo refluxo e desconexão.",
-      "Atualização — a OMS 2026 sugere solução salina em vez de salina heparinizada para lock-off, numa recomendação condicional com certeza muito baixa. Isso favorece evitar exposição desnecessária à heparina, mas não demonstra equivalência absoluta em todos os dispositivos.",
-      "Interpretação pediátrica — a revisão Cochrane de 2020 encontrou evidência insuficiente para resolver definitivamente a comparação em cateteres de longa duração na criança. Distinguir a preferência geral de uma decisão para um dispositivo específico.",
-      "Escolha — a recomendação da OMS 2026 é condicional e baseada em evidência de certeza muito baixa. A salinização é uma opção de manutenção, não uma promessa de impedir todas as oclusões.",
-      "Boas práticas — usar ampolas ou seringas de uso único, evitar frascos multidose e verificar que a solução é adequada ao procedimento."
+      "Aplicação — solução salina estéril compatível pode servir para lavar o percurso e para lock em determinados dispositivos. Utilizar material de uso único e evitar frascos multidose.",
+      "Evidência — a OMS 2026 sugere salino em vez de salino heparinizado para lock-off, com recomendação condicional e certeza muito baixa. Não significa equivalência demonstrada em cada cateter e população.",
+      "Oncologia pediátrica — rever rotinas de heparinização sistemática com a equipa, considerando modelo, obstruções anteriores e balanço hídrico. A evidência pediátrica permanece limitada.",
+      "Limites — salino não dissolve trombo estabelecido, não esteriliza o lúmen e não substitui antisséptico cutâneo."
     ],
     "precautions": [
       "A solução salina não dissolve trombos estabelecidos nem serve como antisséptico da pele."
@@ -1267,29 +1304,28 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
-    "evidenceCheckedAt": "2026-12-01",
+    "evidenceCheckedAt": "2026-12-13",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "B-18",
     "title": "Heparinização",
     "category": "Manutenção",
-    "summary": "Heparina de locking é um medicamento e deve ter indicação explícita.",
+    "summary": "Heparina de locking: medicamento com indicação definida",
     "details": [
-      "Consulta rápida — confirmar solução prescrita, concentração, volume e antecedentes relevantes. Evitar abreviaturas ou cálculos implícitos que confundam unidades com mililitros.",
-      "Riscos — mesmo usada num lúmen, a heparina pode alcançar a circulação. Considerar hemorragia, hipersensibilidade e trombocitopenia induzida por heparina; “dose pequena” não significa ausência de risco.",
-      "Evidência — a escolha entre salino e heparina não deve assentar apenas no hábito. A incerteza dos estudos pediátricos e a recomendação condicional da OMS 2026 justificam revisão da necessidade de heparinização sistemática.",
-      "Segurança — rever plaquetas, hemorragia, alergias, exposição prévia e risco de trombocitopenia induzida por heparina. Uma concentração local não deve ser copiada para outra preparação.",
-      "Decisão — documentar a razão para usar heparina quando existe alternativa salina. A manutenção do acesso não deve ocultar uma indicação terapêutica de anticoagulação sistémica."
+      "Antes — confirmar prescrição, apresentação, concentração, volume e exposição prévia. Calcular a quantidade total apenas nos circuitos de prescrição e administração autorizados.",
+      "Avaliação de risco — considerar hemorragia, trombocitopenia, suspeita de trombocitopenia induzida por heparina, alergia e outros anticoagulantes. Mesmo um lock pode alcançar a circulação.",
+      "Oncologia pediátrica — plaquetopenia por quimioterapia e procedimentos invasivos exigem avaliação individual. Pequeno volume não demonstra ausência de risco e não justifica uma rotina sem indicação.",
+      "Intervenção — usar preparação identificada e conferida, manter lavagem e fecho do sistema adequados e comunicar sinais de reação ou hemorragia. Não associar heparina à alteplase na mesma instilação."
     ],
     "precautions": [
       "Não reutilizar uma concentração para outro produto nem associar heparina a alteplase na mesma instilação."
@@ -1310,44 +1346,46 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
-    "evidenceCheckedAt": "2026-12-01",
+    "evidenceCheckedAt": "2026-12-13",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "B-19",
     "title": "Clampagem",
     "category": "Manutenção",
-    "summary": "Clampagem e desconexão devem limitar refluxo sem danificar o cateter.",
+    "summary": "Clampagem dependente do mecanismo do conector",
     "details": [
-      "Antes de terminar — identificar o conector e verificar se o cateter possui um segmento próprio de clampagem. Deslocamento negativo, positivo e neutro descrevem mecanismos distintos.",
-      "Conector negativo — a desconexão pode produzir refluxo. A sequência deve preservar o fecho do sistema no momento em que esse refluxo seria gerado.",
-      "Conector positivo — parte do líquido desloca-se ao retirar a conexão; clampar antes desse movimento pode impedir o efeito pretendido. A sequência exata deve corresponder ao modelo instalado.",
-      "Verificação — fechar no segmento macio destinado a isso, sem instrumentos traumáticos, e confirmar tampa, ausência de fuga e montagem sem tensão. O mesmo French ou a mesma cor não identifica a sequência correta.",
-      "Consulta rápida — identificar se o cateter tem clamp e qual o mecanismo do conector. Fechar apenas no segmento destinado à compressão e verificar que a via fica segura.",
-      "Mecanismo — a retirada da seringa pode gerar deslocamento de fluido. Fechar antes ou depois desse momento altera o comportamento do sistema; conectores de deslocamento diferente não partilham necessariamente a mesma sequência.",
-      "Aplicação — disponibilizar junto do material a sequência verificada para o modelo instalado. Se o modelo é desconhecido, identificá-lo antes de ensinar uma regra à equipa ou à família."
+      "Avaliação — identificar conector e segmento próprio de clampagem. Mecanismos de deslocamento diferentes podem exigir momentos diferentes de fecho e desconexão.",
+      "Intervenção — aplicar a sequência verificada para o conjunto instalado, mantendo controlo do cateter e proteção contra ar. Comprimir apenas a zona prevista e evitar instrumentos traumáticos.",
+      "Oncologia pediátrica — refluxo repetido após colheitas ou administrações requer rever montagem e técnica. Não corrigir aumentando força ou frequência de flushing sem investigar.",
+      "Verificação final — portas fechadas, conexões seguras, ausência de fuga, clamp na posição adequada e extensões sem tensão."
     ],
     "precautions": [
       "Não usar pinças dentadas ou comprimir uma zona rígida. Não confundir pressão positiva no fim do flushing com permissão para forçar uma via resistente."
     ],
     "references": [
       {
-        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
-        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "title": "eviQ — Central venous access devices",
+        "url": "https://www.eviq.org.au/clinical-resources/central-venous-access-devices-cvads/112-central-venous-access-devices",
         "accessed": "2026-12-01"
       },
       {
-        "title": "SHEA/IDSA/APIC — prevenção de CLABSI, atualização de 2022",
-        "url": "https://doi.org/10.1017/ice.2022.87",
+        "title": "Starship — cuidados com acessos centrais na criança",
+        "url": "https://starship.org.nz/guidelines/central-venous-catheter-cvc-care-for-an-infant-child-or-young-person/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
         "accessed": "2026-12-01"
       }
     ],
@@ -1355,40 +1393,46 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
-    "evidenceCheckedAt": "2026-12-01",
+    "evidenceCheckedAt": "2026-12-13",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "B-20",
     "title": "Colheita sanguínea",
     "category": "Manutenção",
-    "summary": "Uma colheita por CVC deve obter amostra fiável com o menor desperdício de sangue possível.",
+    "summary": "Colheitas analíticas: fiabilidade e redução de perdas",
     "details": [
-      "Planear — confirmar tubos, exames, volumes mínimos e via de colheita. Rever medicamentos e perfusões que possam diluir a amostra, contaminar um doseamento ou interferir na coagulação.",
-      "Preparar — higienizar as mãos, desinfetar o ponto de acesso e deixar secar. Interromper as perfusões que interferem apenas quando clinicamente seguro; uma perfusão essencial exige decisão coordenada sobre alternativa.",
-      "Obter amostra — remover o conteúdo residual do percurso com o método validado para o exame e o dispositivo. O volume de descarte deve considerar espaço interno, contaminação e perdas acumuladas; não aplicar três vezes o espaço morto a todos os exames como regra universal.",
-      "Situações especiais — evitar doseamento de um fármaco pela via usada para o administrar quando exista risco de contaminação. Em estudos de coagulação, considerar heparina residual no lúmen.",
-      "Concluir — lavar com solução compatível, confirmar função, restabelecer as perfusões corretas e identificar a amostra. Hemoculturas têm finalidade própria e não devem seguir automaticamente a mesma sequência de uma colheita analítica.",
-      "Consulta rápida — confirmar exames, tubos, lúmen escolhido e possibilidade de interferência das perfusões. Preparar e desinfetar a conexão, colher sem força e limpar o lúmen após a colheita.",
-      "Qualidade — fluidos ou fármacos no espaço interno podem diluir a amostra ou alterar resultados. Uma concentração farmacológica não deve ser interpretada sem considerar se a amostra veio da via de administração.",
-      "Pediatria — o volume necessário ao exame, o volume de descarte e as perdas acumuladas devem ser avaliados. Não interromper uma perfusão crítica de modo automático para obter sangue; planear alternativa com a equipa."
+      "Planear — confirmar exame, tubos, volume mínimo e via. Considerar medicamento presente no percurso, doseamentos pela via de administração e heparina residual em provas de coagulação.",
+      "Execução — proteger assepsia, gerir perfusões interferentes com a equipa e obter amostra pelo método validado. Um descarte fixo ou triplo do volume interno não serve indistintamente para todos os exames.",
+      "Oncologia pediátrica — somar perdas por amostras e descartes ao longo dos dias. Agrupar exames clinicamente necessários e usar volumes laboratoriais pediátricos para reduzir perda sanguínea iatrogénica.",
+      "Concluir — lavar com solução compatível, restabelecer as perfusões corretas e comunicar fatores que limitam interpretação. Não interromper automaticamente suporte crítico para obter sangue."
     ],
     "precautions": [
       "Não aplicar a sequência de colheita analítica habitual às hemoculturas sem considerar as diferenças de finalidade e técnica."
     ],
     "references": [
       {
-        "title": "eviQ — colheita sanguínea por CVC",
-        "url": "https://www.eviq.org.au/clinical-resources/central-venous-access-devices-cvads/903-central-venous-access-device-cvad-blood-sa",
+        "title": "eviQ — Central venous access devices",
+        "url": "https://www.eviq.org.au/clinical-resources/central-venous-access-devices-cvads/112-central-venous-access-devices",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "Starship — cuidados com acessos centrais na criança",
+        "url": "https://starship.org.nz/guidelines/central-venous-catheter-cvc-care-for-an-infant-child-or-young-person/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
         "accessed": "2026-12-01"
       }
     ],
@@ -1396,32 +1440,28 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
-    "evidenceCheckedAt": "2026-12-01",
+    "evidenceCheckedAt": "2026-12-13",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "B-21",
     "title": "Hemoculturas",
     "category": "Manutenção",
-    "summary": "Hemoculturas procuram identificar microrganismos e ajudar a localizar a origem da infeção.",
+    "summary": "Hemoculturas na suspeita de infeção ou febre e neutropenia",
     "details": [
-      "Preparar a investigação — na febre e neutropenia oncológica pediátrica, colher dos lúmens indicados pela guideline e considerar amostra periférica simultânea. Identificar cada via, origem e hora exata.",
-      "Preparar os frascos — verificar tipo, validade e volume necessário. Desinfetar o septo imediatamente antes de inocular e evitar toque após a preparação. Escolher volume pediátrico compatível com peso e frasco.",
-      "Colher — utilizar técnica assética e organizar as amostras centrais e periféricas tão próximas no tempo quanto possível. Comunicar colheitas não simultâneas e antibiótico prévio, porque afetam interpretação.",
-      "Interpretar — o isolamento do mesmo agente com positividade central pelo menos duas horas antes da periférica pode apoiar origem no cateter em condições adequadas. Volumes diferentes, horários afastados e tratamento prévio limitam esse raciocínio.",
-      "Concluir — encaminhar prontamente as amostras e apoiar tratamento urgente. A regra de trocar agulha por estar puncionada há mais de 48 horas não deve ser apresentada como consequência universal de febre.",
-      "Consulta rápida — na febre e neutropenia oncológica pediátrica, a guideline de 2023 recomenda colheita de todos os lúmens e considerar colheita periférica simultânea. Identificar claramente origem e momento de cada amostra.",
-      "Técnica — preparar pele ou conexão e frascos com assepsia, escolher frascos adequados e assegurar volume de sangue suficiente para a faixa pediátrica. Volume e contaminação influenciam a capacidade de detetar bacteriemia.",
-      "Interpretação — comparar resultados centrais e periféricos exige condições de colheita comparáveis. Positividade mais precoce no cateter pode contribuir para a avaliação causal, mas não substitui a interpretação microbiológica e clínica."
+      "Indicação — na apresentação de febre e neutropenia em criança com cancro, a guideline internacional 2023 recomenda colheita de todos os lúmens e considerar amostra periférica simultânea. Obter antes de antibiótico quando isso não atrasa tratamento urgente.",
+      "Execução — preparar conexão e septos dos frascos, utilizar volumes pediátricos apropriados e identificar hora e origem de cada amostra. A técnica procura reduzir contaminação sem comprometer sensibilidade por volume insuficiente.",
+      "Interpretação — resultados pareados podem ajudar a investigar origem no cateter; requerem amostras comparáveis. Comunicar antibiótico prévio, colheitas afastadas, volume inadequado e impossibilidade de obter amostra periférica.",
+      "Escalada — criança clinicamente instável deve receber avaliação e tratamento imediato. A dificuldade de colheita não pode atrasar indefinidamente antibiótico e estabilização. Febre não impõe troca automática de agulha apenas pelo tempo de punção."
     ],
     "precautions": [
       "Não atrasar tratamento urgente para completar colheitas difíceis. Febre isolada não estabelece uma regra universal de trocar agulha após 48 horas."
@@ -1437,32 +1477,28 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
-    "evidenceCheckedAt": "2026-12-01",
+    "evidenceCheckedAt": "2026-12-13",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "B-22",
     "title": "Transfusão",
     "category": "Manutenção",
-    "summary": "A transfusão exige identificação rigorosa, circuito apropriado e vigilância da criança.",
+    "summary": "Transfusão pelo CVC: acesso, vigilância e reação",
     "details": [
-      "Confirmar — verificar prescrição, componente, identificação da criança, compatibilidade e integridade da unidade. Avaliar acesso e sinais basais antes de iniciar.",
-      "Montar — usar sistema próprio para componentes sanguíneos com filtro apropriado. Um sistema convencional de soros não substitui o sistema transfusional. Evitar coadministração de fármacos no mesmo percurso.",
-      "Administrar — ajustar a velocidade à prescrição e condição clínica, observando especialmente o início. Volume e velocidade em pediatria exigem atenção ao peso e à sobrecarga circulatória.",
-      "Reconhecer reação — febre, calafrios, erupção, dispneia, dor ou alteração de perfusão exigem parar a transfusão e pedir avaliação. Manter um acesso seguro e preservar unidade e sistema para investigação quando indicado.",
-      "Concluir — registar resposta, volume e horários e tratar o percurso residual de forma planeada. O tempo permitido para uma unidade de sangue não é equivalente ao intervalo de substituição de sistemas comuns.",
-      "Consulta rápida — confirmar prescrição e compatibilidade, verificar identidade à cabeceira, avaliar acesso e parâmetros basais e utilizar sistema próprio para sangue com filtro apropriado.",
-      "Execução — não adicionar medicamentos ao componente. A velocidade depende do produto e da condição clínica. Observar particularmente o início e investigar febre, calafrios, erupção, dispneia, dor ou alteração hemodinâmica.",
-      "Suspeita de reação — parar a transfusão, pedir avaliação, manter acesso venoso seguro com uma linha apropriada e seguir a investigação transfusional. Preservar produto e sistema para avaliação quando indicado."
+      "Antes — conferir criança, prescrição, unidade e compatibilidade à cabeceira. Avaliar sinais basais e função do acesso; usar sistema transfusional com filtro apropriado ao componente.",
+      "Durante — cumprir velocidade prescrita e monitorizar resposta, particularmente no início. Não adicionar medicamentos ao componente nem utilizar a linha de sangue para coadministração sem compatibilidade formal estabelecida.",
+      "Oncologia pediátrica — vigiar sobrecarga, reações e perdas sanguíneas, integrando peso, condição cardiovascular e volume total administrado. Febre durante transfusão exige investigação de reação, sem excluir infeção concomitante.",
+      "Suspeita de reação — parar a transfusão, pedir avaliação, manter acesso seguro por percurso apropriado e preservar materiais para investigação. Registar sinais, horários e medidas adotadas; retoma exige decisão clínica."
     ],
     "precautions": [
       "Não atribuir febre automaticamente à infeção do cateter nem retomar a mesma unidade sem decisão clínica. Não usar os limites de troca de sistemas comuns como tempo permitido para transfundir sangue."
@@ -1478,42 +1514,46 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
-    "evidenceCheckedAt": "2026-12-01",
+    "evidenceCheckedAt": "2026-12-13",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "B-23",
     "title": "Nutrição parentérica",
     "category": "Manutenção",
-    "summary": "A nutrição parentérica combina risco de contaminação, incompatibilidade e resíduos intraluminais.",
+    "summary": "Nutrição parentérica: compatibilidade e exposição do sistema",
     "details": [
-      "Consulta rápida — confirmar formulação, via, identificação da linha, integridade da embalagem e plano de administração. Reduzir manipulações e evitar coadministração sem compatibilidade demonstrada.",
-      "Composição — misturas com lípidos diferem das sem lípidos e têm requisitos próprios de sistema e conservação. Uma mistura visualmente normal pode continuar incompatível com outro medicamento.",
-      "Vigilância — observar sinais locais, resposta à perfusão e parâmetros metabólicos prescritos. Considerar o volume retido no sistema e planear interrupções para evitar alterações bruscas ou atraso nutricional.",
-      "Linha dedicada — reservar a via para nutrição quando essa é a estratégia definida reduz incompatibilidades, mas a OMS não estabelece uma regra universal para um lúmen dedicado.",
-      "Interrupção — proteger a bolsa e o sistema, evitar bolus inadvertido do conteúdo residual e comunicar se a perfusão foi interrompida ou contaminada."
+      "Antes — confirmar criança, formulação, via, ritmo, integridade da bolsa e requisitos de conservação. Identificar se contém lípidos; não aplicar automaticamente as mesmas condições a todas as misturas.",
+      "Execução — minimizar manipulações e evitar coadministração sem compatibilidade demonstrada para a mistura e concentração concretas. Rotular e seguir a linha desde a bolsa até ao lúmen.",
+      "Oncologia pediátrica — mucosite, dificuldade alimentar e imunossupressão tornam a terapêutica relevante, mas a necessidade deve ser reavaliada. Vigiar parâmetros metabólicos prescritos e sinais de infeção sem atribuir febre apenas à nutrição.",
+      "Interrupções — planear com a equipa, considerar medicamento ou nutrientes retidos na extensão e evitar bolus inadvertido. Tempo de utilização do sistema e estabilidade da bolsa são requisitos distintos."
     ],
     "precautions": [
       "Não adicionar medicamentos à bolsa à cabeceira nem utilizar uma linha de nutrição como porta indiferenciada para todas as terapias."
     ],
     "references": [
       {
-        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
-        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "title": "eviQ — Central venous access devices",
+        "url": "https://www.eviq.org.au/clinical-resources/central-venous-access-devices-cvads/112-central-venous-access-devices",
         "accessed": "2026-12-01"
       },
       {
-        "title": "SHEA/IDSA/APIC — prevenção de CLABSI, atualização de 2022",
-        "url": "https://doi.org/10.1017/ice.2022.87",
+        "title": "Starship — cuidados com acessos centrais na criança",
+        "url": "https://starship.org.nz/guidelines/central-venous-catheter-cvc-care-for-an-infant-child-or-young-person/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
         "accessed": "2026-12-01"
       }
     ],
@@ -1521,42 +1561,46 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
-    "evidenceCheckedAt": "2026-12-01",
+    "evidenceCheckedAt": "2026-12-13",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "B-24",
     "title": "Punção e despunção de reservatório",
     "category": "Manutenção",
-    "summary": "Punção e despunção do reservatório são procedimentos asséticos que exigem controlo da dor e da posição da agulha.",
+    "summary": "Punção e despunção de reservatório implantável",
     "details": [
-      "Consulta rápida — avaliar pele e câmara, preparar analgesia e material, purgar a agulha não cortante e extensão, realizar antissepsia e aguardar secagem.",
-      "Punção — estabilizar a câmara e introduzir a agulha através do septo com técnica controlada. Confirmar aspiração e infusão sem sinais de extravasamento antes da terapêutica. Fixar sem pressão excessiva e manter a extensão protegida de tração.",
-      "Despunção — terminar a administração, lavar e realizar o lock indicado, estabilizar a câmara e retirar a agulha com proteção contra picada. Inspecionar pele e hemostase, valorizando trombocitopenia.",
-      "Verificação — refluxo e infusão sem resistência são dados de função, não autorização para ignorar dor ou edema. Em suspeita de extravasamento, parar e seguir o procedimento do medicamento.",
-      "Despunção — manter controlo da agulha até estar completamente retirada, aplicar pressão adequada à hemostase e confirmar que o septo e a pele ficam íntegros."
+      "Preparação — confirmar dispositivo, pele sobre a câmara e ausência de sinais de bolsa infetada. Planear analgesia, distração e apoio, remover resíduos de anestésico e selecionar agulha não cortante com comprimento adequado.",
+      "Punção — purgar o conjunto, preparar a pele, deixar secar e estabilizar a câmara. Inserir com técnica assética, verificar retorno e infusão suave e fixar sem ocultar o ponto nem comprimir excessivamente a pele.",
+      "Durante a utilização — vigiar dor, edema, fuga e estabilidade. Não administrar vesicante por um reservatório com função duvidosa. Suspeita de extravasamento exige parar e manter inicialmente o acesso para avaliação e possível aspiração.",
+      "Despunção — terminar administração, lavar e realizar lock indicado, estabilizar câmara e retirar agulha com proteção contra picada. Aplicar pressão e avaliar hemostase; trombocitopenia pode exigir observação adicional."
     ],
     "precautions": [
       "Ausência de retorno, dor ou edema impedem assumir posição correta. Não corrigir uma agulha suspeita continuando a perfusão."
     ],
     "references": [
       {
-        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
-        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "title": "eviQ — Central venous access devices",
+        "url": "https://www.eviq.org.au/clinical-resources/central-venous-access-devices-cvads/112-central-venous-access-devices",
         "accessed": "2026-12-01"
       },
       {
-        "title": "SHEA/IDSA/APIC — prevenção de CLABSI, atualização de 2022",
-        "url": "https://doi.org/10.1017/ice.2022.87",
+        "title": "Starship — cuidados com acessos centrais na criança",
+        "url": "https://starship.org.nz/guidelines/central-venous-catheter-cvc-care-for-an-infant-child-or-young-person/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
         "accessed": "2026-12-01"
       }
     ],
@@ -1564,44 +1608,46 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
-    "evidenceCheckedAt": "2026-12-01",
+    "evidenceCheckedAt": "2026-12-13",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "B-25",
     "title": "Suturas e fixação",
     "category": "Manutenção",
-    "summary": "A fixação protege a posição do cateter e reduz movimento junto da pele e da veia.",
+    "summary": "Estabilização, suturas e preservação da pele",
     "details": [
-      "Distinguir funções — suturas da incisão aproximam pele; suturas de estabilização sustentam o cateter. Um cuff integrado e um estabilizador externo também têm funções próprias.",
-      "Avaliar — verificar pele junto de cada ponto, tensão, dor, secreção, fio solto e deslocação. Comparar o comprimento externo e observar se o peso das extensões exerce tração.",
-      "Trocar fixação — manter suporte contínuo do cateter enquanto se remove o sistema antigo. Preparar ajuda quando a idade ou a ansiedade dificultam manter o acesso imóvel.",
-      "Remover sutura — confirmar a função do ponto, natureza do fio e plano cirúrgico. Os prazos de 7–10 ou 21 dias não dispensam avaliação da ferida e estabilidade antes da remoção.",
-      "Consulta rápida — avaliar estabilizador, suturas, pele e tensão das extensões. Confirmar que a fixação permite observação e não comprime tecido ou cateter.",
-      "Cicatrização — distinguir sutura da incisão, sutura de estabilização e integração do cuff. Fios absorvíveis e não absorvíveis têm percursos diferentes; a data de remoção depende da função da sutura e da evolução da ferida.",
-      "Durante a troca — preservar suporte do cateter enquanto se substitui a fixação. Pedir ajuda quando movimento, idade ou localização tornam difícil manter o controlo do acesso."
+      "Avaliação — distinguir suturas da incisão, suturas de fixação, estabilizador externo e cuff. Examinar tensão, inflamação, fio solto, comprimento externo e lesão por adesivo.",
+      "Intervenção — manter suporte contínuo durante substituição de fixação e distribuir peso das extensões. Preparar ajuda quando a criança não consegue manter-se imóvel.",
+      "Oncologia pediátrica — hemorragia e cicatrização alteradas podem modificar cuidados. Remover sutura apenas após confirmar função, evolução da ferida e plano, sem aplicar prazos universais por tipo de cateter.",
+      "Comunicar — cuff visível, aumento do segmento externo, fixação incapaz de proteger o acesso ou lesão cutânea progressiva. Não reintroduzir segmento exteriorizado."
     ],
     "precautions": [
       "Não remover uma sutura de estabilização por calendário sem confirmar que existe suporte suficiente; não usar tesoura junto a uma extensão desprotegida."
     ],
     "references": [
       {
-        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
-        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "title": "eviQ — Central venous access devices",
+        "url": "https://www.eviq.org.au/clinical-resources/central-venous-access-devices-cvads/112-central-venous-access-devices",
         "accessed": "2026-12-01"
       },
       {
-        "title": "SHEA/IDSA/APIC — prevenção de CLABSI, atualização de 2022",
-        "url": "https://doi.org/10.1017/ice.2022.87",
+        "title": "Starship — cuidados com acessos centrais na criança",
+        "url": "https://starship.org.nz/guidelines/central-venous-catheter-cvc-care-for-an-infant-child-or-young-person/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
         "accessed": "2026-12-01"
       }
     ],
@@ -1609,42 +1655,46 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
-    "evidenceCheckedAt": "2026-12-01",
+    "evidenceCheckedAt": "2026-12-13",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "B-26",
     "title": "Manutenção periódica",
     "category": "Manutenção",
-    "summary": "Um cateter sem utilização continua a precisar de um plano de manutenção e reavaliação da necessidade.",
+    "summary": "Manutenção entre ciclos e decisão de preservar o acesso",
     "details": [
-      "Consulta rápida — identificar tipo de cateter, última utilização, sintomas, estado da pele e próximo tratamento. Distinguir reservatório despuncionado de acesso externo ou reservatório com agulha.",
-      "Planeamento — programar lavagem, lock, avaliação e cuidados do penso conforme o acesso concreto. Um intervalo estudado em adultos com reservatórios não deve ser transferido automaticamente para crianças com dispositivos externos.",
-      "Seguimento — documentar episódios de resistência, perda de retorno, infeção ou trombose para orientar reavaliação. Se já não houver necessidade clínica, considerar remoção em vez de manutenção indefinida.",
-      "Plano — incluir data, tipo de dispositivo, lúmens, solução, volume, função, pele e estado dos componentes. Alteração de função deve antecipar a manutenção programada.",
-      "Periodicidade — diferenciar intervalo de penso, intervalo de conector, intervalo de lavagem e intervalo de consulta. Cada um responde a um risco diferente."
+      "Planear — relacionar tipo de dispositivo, terapêutica futura, tempo sem uso e função anterior. Distinguir reservatório despuncionado de cateter externo e de reservatório com agulha mantida.",
+      "Intervenção — programar avaliação, lavagem, lock e cuidados dos componentes como elementos distintos. Sintomas e perda de função antecipam a avaliação, mesmo antes da data prevista.",
+      "Oncologia pediátrica — rever necessidade nas transições terapêuticas e após fim de tratamento; ponderar futuras colheitas e suporte com o risco de manter o acesso. Preservação venosa e risco de nova inserção integram a decisão.",
+      "Limite — não apresentar um intervalo único de três a quatro semanas para todas as crianças e dispositivos. O plano deve especificar o modelo e a estratégia clinicamente adotada."
     ],
     "precautions": [
       "Não apresentar “três a quatro semanas” como regra para todos os cateteres não utilizados."
     ],
     "references": [
       {
-        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
-        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "title": "eviQ — Central venous access devices",
+        "url": "https://www.eviq.org.au/clinical-resources/central-venous-access-devices-cvads/112-central-venous-access-devices",
         "accessed": "2026-12-01"
       },
       {
-        "title": "SHEA/IDSA/APIC — prevenção de CLABSI, atualização de 2022",
-        "url": "https://doi.org/10.1017/ice.2022.87",
+        "title": "Starship — cuidados com acessos centrais na criança",
+        "url": "https://starship.org.nz/guidelines/central-venous-catheter-cvc-care-for-an-infant-child-or-young-person/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
         "accessed": "2026-12-01"
       }
     ],
@@ -1652,45 +1702,46 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
-    "evidenceCheckedAt": "2026-12-01",
+    "evidenceCheckedAt": "2026-12-13",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "B-27",
     "title": "Alta e domicílio",
     "category": "Manutenção",
-    "summary": "A alta deve incluir um plano compreensível e treino demonstrado pela família.",
+    "summary": "Alta e continuidade de cuidados entre sessões",
     "details": [
-      "Antes da alta — confirmar tipo de acesso, estado da pele, penso, fixação e necessidade de manter uma agulha. Articular a manutenção com a próxima utilização e entregar um plano escrito.",
-      "Ensinar proteção — manter penso seco e íntegro, evitar imersão e tração, organizar as extensões sob roupa sem compressão e observar diariamente as áreas visíveis.",
-      "Treinar resposta — pedir à família para explicar o que fará perante febre, fuga, desconexão, sangramento, edema ou exteriorização. Entregar contactos e alternativa fora do horário habitual.",
-      "Confirmar capacidade — verificar se há material, apoio e compreensão suficientes no domicílio. Proximidade da consulta seguinte não substitui avaliação para alta com reservatório puncionado.",
-      "Continuidade — transmitir à equipa seguinte o dispositivo, vias, alterações recentes e cuidados previstos. A família deve saber quando procurar ajuda, sem ter de decidir sozinha sobre reparação ou desobstrução.",
-      "Consulta rápida — explicar proteção do penso e das extensões, higiene, atividades permitidas, sinais de alerta e circuito de contacto. Confirmar compreensão por demonstração e repetição pelas próprias palavras.",
-      "Preparação — entregar plano escrito com tipo de acesso, cuidados previstos, próxima manutenção e resposta a febre, fuga, desconexão ou exteriorização. Ajustar à idade, autonomia e condições do domicílio.",
-      "Continuidade — assegurar material e contacto com a equipa que dará seguimento. Um reservatório com agulha exige plano específico; a proximidade da consulta seguinte não é suficiente para decidir alta com punção mantida."
+      "Preparação — confirmar função, pele, penso e fixação, próxima utilização e circuito de apoio. Alta com agulha mantida exige plano específico, material e capacidade de vigilância.",
+      "Ensino — demonstrar proteção no banho e na roupa, prevenção de tração e observação diária. Pedir à criança e cuidadores que expliquem pelas próprias palavras o que farão perante um problema.",
+      "Oncologia pediátrica — reforçar contacto imediato por febre segundo o plano oncológico, calafrios durante uso, dor, edema, fuga ou exteriorização. Entregar contactos disponíveis fora do horário habitual.",
+      "Verificar — família conhece sinais de urgência, próximo cuidado e local de atendimento; equipa recetora recebe tipo de acesso e alterações recentes. Não delegar reparação ou desobstrução improvisada em cuidadores."
     ],
     "precautions": [
       "A família não deve improvisar reparações ou reintroduzir cateter exteriorizado. A aplicação não guarda dados assistenciais da criança."
     ],
     "references": [
       {
-        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
-        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
+        "title": "eviQ — Central venous access devices",
+        "url": "https://www.eviq.org.au/clinical-resources/central-venous-access-devices-cvads/112-central-venous-access-devices",
         "accessed": "2026-12-01"
       },
       {
-        "title": "SHEA/IDSA/APIC — prevenção de CLABSI, atualização de 2022",
-        "url": "https://doi.org/10.1017/ice.2022.87",
+        "title": "Starship — cuidados com acessos centrais na criança",
+        "url": "https://starship.org.nz/guidelines/central-venous-catheter-cvc-care-for-an-infant-child-or-young-person/",
+        "accessed": "2026-12-01"
+      },
+      {
+        "title": "OMS — prevenção de infeções associadas a CVC, 2026",
+        "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK622835/",
         "accessed": "2026-12-01"
       }
     ],
@@ -1698,17 +1749,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
-    "evidenceCheckedAt": "2026-12-01",
+    "evidenceCheckedAt": "2026-12-13",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "C-01",
@@ -1720,7 +1771,8 @@
       "Oncologia — mucosite, neutropenia e alterações de barreiras podem permitir translocação microbiana. A avaliação deve abranger pele, túnel, câmara e possíveis focos extravasculares.",
       "Implicação — reconhecer deterioração cedo, obter amostras adequadas e comunicar contexto terapêutico e relação temporal com a manipulação. A decisão de conservar ou remover o dispositivo exige avaliação do agente, gravidade e evolução.",
       "Avaliação — integrar sinais vitais, perfusão, estado neurológico, pele, mucosas, local do CVC e resultados microbiológicos. A infeção associada ao cateter é um diagnóstico clínico, não apenas uma cultura positiva.",
-      "Prevenção secundária — após um episódio, procurar a falha que permitiu contaminação e rever necessidade, montagem, técnica e educação da equipa."
+      "Prevenção secundária — após um episódio, procurar a falha que permitiu contaminação e rever necessidade, montagem, técnica e educação da equipa.",
+      "Decisão de enfermagem — avaliar primeiro a estabilidade e a possível sépsis. Reunir temperatura, perfusão, respiração, estado de consciência e momento dos sintomas relativamente à manipulação. Colheitas, monitorização e tratamento devem decorrer de forma coordenada; a investigação da origem não pode atrasar estabilização."
     ],
     "precautions": [
       "Não esperar por secreção no ponto de saída para considerar uma infeção sistémica."
@@ -1735,23 +1787,28 @@
         "title": "SHEA/IDSA/APIC — prevenção de CLABSI, atualização de 2022",
         "url": "https://doi.org/10.1017/ice.2022.87",
         "accessed": "2026-12-01"
+      },
+      {
+        "title": "Guideline internacional de febre e neutropenia pediátrica, 2023",
+        "url": "https://doi.org/10.1200/JCO.22.02224",
+        "accessed": "2026-12-01"
       }
     ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "C-02",
@@ -1763,7 +1820,8 @@
       "Dispositivo — duração de exposição, número de vias, condição da pele e integridade do sistema influenciam oportunidades de contaminação. Cada manipulação acrescenta uma nova ocasião para falha técnica.",
       "Prevenção — priorizar fatores modificáveis: indicação, número de acessos, assepsia, fixação e penso. Não usar risco elevado como justificação para inevitabilidade de infeção.",
       "Risco modificável — reduzir lúmens desnecessários, conexões, desconexões, penso comprometido e acessos sem indicação. Treino e competência são intervenções de prevenção, não apenas requisitos administrativos.",
-      "Risco não modificável — doença, idade e intensidade terapêutica devem informar vigilância mais próxima sem justificar falhas básicas de assepsia."
+      "Risco não modificável — doença, idade e intensidade terapêutica devem informar vigilância mais próxima sem justificar falhas básicas de assepsia.",
+      "Risco individual — registar episódios anteriores de bacteriemia, trombose e disfunção, além de mucosite, neutropenia e necessidade de múltiplas administrações. Esses dados ajudam a ajustar vigilância e a planear manipulações, sem transformar um fator de risco num diagnóstico."
     ],
     "precautions": [
       "Um dispositivo de longa duração continua a exigir reavaliação da necessidade, mesmo que tenha sido indispensável no início do tratamento."
@@ -1784,17 +1842,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "C-03",
@@ -1806,7 +1864,8 @@
       "Avaliação — comparar com o estado habitual: atividade, perfusão, respiração, tolerância alimentar e reação à manipulação. Integrar fase de tratamento, medicamentos e antecedentes de infeção.",
       "Comunicação — transmitir alterações objetivas e evolução, evitando descrições vagas como “parece diferente”. Uma criança com pouco eritema pode necessitar de avaliação urgente.",
       "Sinais atenuados — dor, hipotermia, prostração ou alteração de alimentação podem ser mais informativos do que eritema exuberante. Comparar com a linha de base da criança.",
-      "Escalada — comunicar imediatamente alteração nova em criança imunossuprimida, mesmo antes de existir confirmação laboratorial."
+      "Escalada — comunicar imediatamente alteração nova em criança imunossuprimida, mesmo antes de existir confirmação laboratorial.",
+      "Imunossupressão e exame — corticoterapia e neutropenia podem reduzir manifestações inflamatórias. Comparar comportamento, dor, atividade e perfusão com o habitual. Se a criança piora, ausência de pus, rubor ou febre não justifica adiar observação médica."
     ],
     "precautions": [
       "Não usar ausência de pus, rubor ou febre isoladamente para excluir infeção."
@@ -1821,23 +1880,28 @@
         "title": "SHEA/IDSA/APIC — prevenção de CLABSI, atualização de 2022",
         "url": "https://doi.org/10.1017/ice.2022.87",
         "accessed": "2026-12-01"
+      },
+      {
+        "title": "Guideline internacional de febre e neutropenia pediátrica, 2023",
+        "url": "https://doi.org/10.1200/JCO.22.02224",
+        "accessed": "2026-12-01"
       }
     ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "C-04",
@@ -1849,7 +1913,8 @@
       "Primeira abordagem — avaliar sinais vitais, perfusão e estado de consciência, comunicar à equipa e preparar colheitas e tratamento. A classificação de baixo risco exige uma estratégia validada, não apenas boa aparência num momento isolado.",
       "CVC — as colheitas de diferentes lúmens ajudam a documentar bacteriemia. Avaliar simultaneamente mucosas, pele e outros focos; a investigação não deve atrasar terapêutica urgente.",
       "Avaliação inicial — colher hemoculturas de todos os lúmens e considerar periférica em simultâneo segundo a guideline pediátrica de 2023. Fazer avaliação de risco validada e não atrasar antibiótico por colheitas difíceis.",
-      "Reavaliação — acompanhar perfusão, respiração, pressão, estado mental e resposta ao tratamento; a ausência de febre persistente não elimina deterioração."
+      "Reavaliação — acompanhar perfusão, respiração, pressão, estado mental e resposta ao tratamento; a ausência de febre persistente não elimina deterioração.",
+      "Prioridade assistencial — na criança clinicamente instável com febre e neutropenia, iniciar o tratamento empírico indicado tão cedo quanto possível, em articulação com a equipa médica. Não aguardar por todas as amostras se isso atrasa a resposta. Os limiares de febre e o circuito de atendimento devem constar do plano individual entregue à família."
     ],
     "precautions": [
       "Deterioração, hipotermia ou má perfusão também exigem atenção mesmo sem febre documentada."
@@ -1865,17 +1930,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "C-05",
@@ -1908,17 +1973,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "C-06",
@@ -1951,17 +2016,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "C-07",
@@ -1994,17 +2059,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "C-08",
@@ -2016,7 +2081,8 @@
       "Avaliação — reunir agente identificado, resultados de diferentes locais, evolução clínica, tratamento recebido e sinais de infeção do túnel ou da câmara. Considerar também fontes que não envolvem o CVC.",
       "Decisão — conservar o acesso, utilizar tratamento intraluminal específico ou removê-lo depende da gravidade, agente e resposta. É uma decisão clínica multidisciplinar, especialmente quando as opções vasculares são limitadas.",
       "Persistência — repetir bacteriemia pelo mesmo agente, culturas positivas após tratamento ou sinais do túnel sugerem foco não controlado. Avaliar também fontes urinárias, respiratórias, cutâneas e mucosas.",
-      "Decisão — a preservação do acesso deve equilibrar necessidade vascular, gravidade, agente e resposta; não é uma decisão automática de enfermagem."
+      "Decisão — a preservação do acesso deve equilibrar necessidade vascular, gravidade, agente e resposta; não é uma decisão automática de enfermagem.",
+      "Persistência e acesso essencial — transmitir à equipa o agente identificado, culturas de cada origem, tratamentos administrados, resposta e sinais do túnel ou bolsa. A decisão de preservar um acesso difícil não pode ser reduzida à possibilidade de infusão; é necessário avaliar controlo do foco."
     ],
     "precautions": [
       "Não repetir apenas flushing ou troca de conector como resposta suficiente a bacteriemia persistente."
@@ -2037,17 +2103,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "C-09",
@@ -2085,17 +2151,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "C-10",
@@ -2128,17 +2194,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "C-11",
@@ -2150,7 +2216,8 @@
       "Durante a utilização — resistência, perda de retorno, alarmes repetidos, dor ou calafrios associados à manipulação podem revelar complicação. Observar a criança, não apenas a bomba.",
       "Sistémicos — dispneia, alteração de consciência, má perfusão ou instabilidade exigem resposta urgente. Comunicar momento de início, terapia em curso, lúmen utilizado e medidas tomadas.",
       "Prioridade — dispneia, alteração de consciência, má perfusão, sangramento importante ou suspeita de embolia exigem resposta urgente. Dor, edema e fuga durante infusão exigem parar a administração.",
-      "Comunicação — utilizar uma descrição temporal: o que mudou, em que lúmen, durante que produto e que sinais surgiram depois."
+      "Comunicação — utilizar uma descrição temporal: o que mudou, em que lúmen, durante que produto e que sinais surgiram depois.",
+      "Comunicação urgente — descrever alterações e evolução com dados objetivos, incluindo terapêutica em curso e lúmen utilizado. Dispneia, alteração de consciência, má perfusão ou instabilidade exigem ativação da resposta urgente, além de medidas dirigidas ao cateter."
     ],
     "precautions": [
       "Não continuar a administração para testar se os sintomas desaparecem."
@@ -2165,23 +2232,28 @@
         "title": "SHEA/IDSA/APIC — prevenção de CLABSI, atualização de 2022",
         "url": "https://doi.org/10.1017/ice.2022.87",
         "accessed": "2026-12-01"
+      },
+      {
+        "title": "Guideline internacional de febre e neutropenia pediátrica, 2023",
+        "url": "https://doi.org/10.1200/JCO.22.02224",
+        "accessed": "2026-12-01"
       }
     ],
     "catheterTypes": [
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "C-12",
@@ -2193,7 +2265,8 @@
       "CRBSI — procura demonstrar que o cateter é a origem da infeção, através da integração clínica e microbiológica. Colheitas pareadas e comparação do tempo de positividade podem contribuir.",
       "Oncologia — a categoria MBI-LCBI do NHSN reconhece situações com lesão de barreira mucosa e critérios específicos. Não é sinónimo de qualquer bacteriemia numa criança neutropénica.",
       "Uso correto — CLABSI mede associação para vigilância e comparação; CRBSI procura causalidade para decisão clínica. Uma definição não substitui a outra.",
-      "NHSN — a edição de 2026 inclui critérios específicos para LCBI e MBI-LCBI. A aplicação exige a documentação de vigilância correspondente e pessoal treinado."
+      "NHSN — a edição de 2026 inclui critérios específicos para LCBI e MBI-LCBI. A aplicação exige a documentação de vigilância correspondente e pessoal treinado.",
+      "Interpretação na oncologia — mucosite e translocação intestinal podem contribuir para bacteriemia. A classificação MBI-LCBI exige critérios formais; não deve ser assumida por existir neutropenia nem usada para excluir uma infeção relacionada com o cateter."
     ],
     "precautions": [
       "Não usar uma classificação de vigilância isolada para decidir remoção do cateter ou escolher antimicrobianos."
@@ -2209,17 +2282,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "D-01",
@@ -2233,7 +2306,8 @@
       "Avaliação de enfermagem — observar criança, pele, túnel e função; reunir tratamento recente, agente previamente isolado e relação temporal com manipulação.",
       "Intervenção e escalada — comunicar prontamente, preparar hemoculturas indicadas e apoiar o tratamento. Instabilidade exige resposta urgente. Conservação ou remoção depende da avaliação clínica e microbiológica.",
       "Evitar — tratar febre como prova automática de infeção do cateter ou adiar avaliação por a pele estar normal.",
-      "Prevenção — higiene das mãos, conexões desinfetadas, barreira cutânea íntegra e necessidade do dispositivo reavaliada."
+      "Prevenção — higiene das mãos, conexões desinfetadas, barreira cutânea íntegra e necessidade do dispositivo reavaliada.",
+      "Cuidados imediatos — monitorizar estabilidade, obter as colheitas indicadas sem atrasar tratamento urgente e comunicar manifestações locais e sistémicas. Um acesso não deve ser removido, conservado ou submetido a lock antimicrobiano apenas por decisão automática decorrente de uma cultura."
     ],
     "precautions": [
       "Evitar — tratar febre como prova automática de infeção do cateter ou adiar avaliação por a pele estar normal."
@@ -2254,17 +2328,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "D-02",
@@ -2304,17 +2378,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "D-03",
@@ -2349,17 +2423,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "D-04",
@@ -2394,17 +2468,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "D-05",
@@ -2439,17 +2513,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "D-06",
@@ -2484,17 +2558,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "D-07",
@@ -2512,7 +2586,8 @@
       "Avaliação de enfermagem — comparar membros e observar pescoço e tórax, perfusão e sinais respiratórios. Registar evolução e tratamentos em curso.",
       "Intervenção e escalada — comunicar e preparar investigação, frequentemente ecográfica. A decisão de anticoagular ou remover é individual; ASH/ISTH atualiza o tratamento pediátrico em publicação de 2025.",
       "Evitar — massajar o território, remover o acesso por iniciativa isolada ou confundir heparina de locking com anticoagulação sistémica.",
-      "Prevenção — selecionar acesso proporcional à necessidade e retirar quando dispensável. ASH/ISTH 2026 não recomenda profilaxia anticoagulante automática para todo o CVC pediátrico de curta duração."
+      "Prevenção — selecionar acesso proporcional à necessidade e retirar quando dispensável. ASH/ISTH 2026 não recomenda profilaxia anticoagulante automática para todo o CVC pediátrico de curta duração.",
+      "Risco hemorrágico — em oncologia, trombocitopenia e procedimentos recentes podem modificar a decisão de anticoagular. Comunicar contagem de plaquetas disponível, hemorragia e necessidade do CVC à equipa. Lock heparinizado não é tratamento de trombose venosa."
     ],
     "precautions": [
       "Evitar — massajar o território, remover o acesso por iniciativa isolada ou confundir heparina de locking com anticoagulação sistémica."
@@ -2533,17 +2608,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "D-08",
@@ -2578,17 +2653,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "D-09",
@@ -2602,7 +2677,8 @@
       "Avaliação de enfermagem — identificar produto, volume possível e região afetada, avaliando circulação e estado geral.",
       "Intervenção e escalada — parar a administração, suspender uso do acesso e pedir avaliação imediata. Compromisso respiratório ou neurovascular é emergência.",
       "Evitar — continuar a perfusão por a solução ser “apenas soro” ou realizar flushing para testar o acesso.",
-      "Prevenção — avaliar antes e durante a administração e proteger agulha e cateter de tração."
+      "Prevenção — avaliar antes e durante a administração e proteger agulha e cateter de tração.",
+      "Soluções de suporte — volumes elevados ou soluções hiperosmolares podem causar lesão apesar de não se tratar de um citotóxico. Identificar produto e quantidade potencialmente extravascular e observar compromisso respiratório ou circulatório; não testar com nova injeção."
     ],
     "precautions": [
       "Evitar — continuar a perfusão por a solução ser “apenas soro” ou realizar flushing para testar o acesso."
@@ -2623,17 +2699,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "D-10",
@@ -2651,7 +2727,8 @@
       "Avaliação de enfermagem — identificar substância, quantidade estimada, hora e sinais locais e sistémicos; preservar informação sobre a administração.",
       "Intervenção e escalada — parar e pedir ajuda; manter inicialmente cateter ou agulha para possível aspiração e avaliação especializada. A abordagem e eventual antídoto dependem do agente.",
       "Evitar — flushing, pressão sobre a área e aplicação universal de frio ou calor. Não remover precipitadamente a única via para aspiração de resíduos.",
-      "Prevenção — confirmar função e vigiar a criança durante vesicantes; assegurar disponibilidade de resposta ao extravasamento."
+      "Prevenção — confirmar função e vigiar a criança durante vesicantes; assegurar disponibilidade de resposta ao extravasamento.",
+      "Extravasamento de antineoplásico — identificar imediatamente fármaco, concentração, diluente e quantidade possível, pedir ajuda e preservar o acesso para a abordagem inicial. A seleção de antídoto, frio ou calor deve ser específica para o agente, com apoio da equipa e farmácia; as medidas não são universais."
     ],
     "precautions": [
       "Evitar — flushing, pressão sobre a área e aplicação universal de frio ou calor. Não remover precipitadamente a única via para aspiração de resíduos."
@@ -2667,17 +2744,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "D-11",
@@ -2695,7 +2772,8 @@
       "Avaliação de enfermagem — parar utilização, localizar defeito sem manipular agressivamente e avaliar criança. Se houver segmento externo apropriado, impedir comunicação com o ar com clamp atraumático entre defeito e criança.",
       "Intervenção e escalada — avaliação urgente para definir reparação especializada, substituição ou recuperação de fragmento. Sintomas respiratórios ou circulatórios exigem resposta de emergência.",
       "Evitar — cortar, colar ou reconectar partes de forma improvisada; nunca tentar recuperar um fragmento intravascular por tração externa.",
-      "Prevenção — proteger extensões, respeitar zonas de clampagem e não forçar resistência."
+      "Prevenção — proteger extensões, respeitar zonas de clampagem e não forçar resistência.",
+      "Acesso necessário ao tratamento — após tornar segura a criança, informar se o cateter era a única via para tratamento urgente. A necessidade de preservação orienta o planeamento de alternativa e eventual reparação especializada, mas não permite retomar uma linha com integridade comprometida."
     ],
     "precautions": [
       "Evitar — cortar, colar ou reconectar partes de forma improvisada; nunca tentar recuperar um fragmento intravascular por tração externa."
@@ -2716,17 +2794,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "D-12",
@@ -2761,17 +2839,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "D-13",
@@ -2806,17 +2884,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "D-14",
@@ -2851,17 +2929,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "E-01",
@@ -2897,17 +2975,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "E-02",
@@ -2940,17 +3018,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "E-03",
@@ -2963,7 +3041,8 @@
       "Avaliação de segurança — considerar hipersensibilidade, risco de hemorragia e possibilidade de infeção no cateter. A instilação exige prescrição e avaliação clínica; a recuperação do fluxo não elimina a necessidade de investigar uma causa recorrente.",
       "Manipulação — evitar pressão excessiva na instilação e sucção vigorosa na avaliação, devido ao risco de lesão e colapso de cateteres de parede macia. A associação de heparina à alteplase na mesma instilação não é recomendada pelo RCM.",
       "Elegibilidade — confirmar que a disfunção é compatível com obstrução trombótica e que não existe uma causa mecânica ou química corrigível. Avaliar risco hemorrágico, plaquetas, coagulação e terapêutica simultânea.",
-      "Resultado esperado — restaurar a função do dispositivo, não tratar trombose venosa, infeção ou precipitado. Se o acesso continua disfuncional, a causa deve ser reavaliada."
+      "Resultado esperado — restaurar a função do dispositivo, não tratar trombose venosa, infeção ou precipitado. Se o acesso continua disfuncional, a causa deve ser reavaliada.",
+      "Decisão partilhada — antes da alteplase, transmitir à equipa o padrão de disfunção, produtos recentes, sinais locais, risco hemorrágico e necessidade terapêutica. A instilação no lúmen e anticoagulação sistémica têm objetivos distintos."
     ],
     "references": [
       {
@@ -2979,17 +3058,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "E-04",
@@ -3022,17 +3101,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "E-05",
@@ -3065,17 +3144,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "E-06",
@@ -3104,17 +3183,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "E-07",
@@ -3147,17 +3226,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "E-08",
@@ -3169,7 +3248,8 @@
       "Volume — um pequeno erro absoluto pode representar grande diferença proporcional num lúmen pediátrico. Confirmar toda a montagem e a via específica, sem recorrer a tabelas genéricas por calibre.",
       "Vigilância — observar sinais de hemorragia, reação sistémica, dor ou alteração do local. Comunicar qualquer mudança durante e após a tentativa.",
       "Risco — trombocitopenia e coagulopatia são frequentes em oncologia e podem alterar a relação benefício-risco de uma intervenção invasiva ou trombolítica.",
-      "Comunicação — peso, volume interno, dose total e resposta devem ser confirmados pela equipa autorizada; a aplicação não calcula doses."
+      "Comunicação — peso, volume interno, dose total e resposta devem ser confirmados pela equipa autorizada; a aplicação não calcula doses.",
+      "Confirmação pediátrica — peso atual, apresentação do medicamento e volume do lúmen precisam de identificação inequívoca. Plaquetopenia, coagulopatia e risco de perda sanguínea pela aspiração são dados relevantes ao prescritor; a aplicação não gera prescrição ou dose."
     ],
     "precautions": [
       "O esforço para preservar um acesso difícil não justifica prolongar tentativas ou usar força perante sinais de risco."
@@ -3190,17 +3270,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "E-09",
@@ -3233,17 +3313,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "E-10",
@@ -3255,7 +3335,8 @@
       "Disfunção persistente — comunicar incapacidade de aspirar ou infundir após exclusão de causas externas simples. A equipa pode necessitar de avaliação de posição, estudo do cateter ou investigação de trombose.",
       "Comunicação estruturada — informar tipo de acesso, lúmen, início da alteração, soluções recentes, resposta a manobras suaves e sinais da criança. Indicar se a terapêutica essencial ficou interrompida.",
       "Escalada — comunicar sempre que a tentativa envolve alteplase, suspeita de trombose, extravasamento, fratura, infeção ou risco hemorrágico.",
-      "Informação — indicar se a via é necessária para uma terapêutica imediata e qual alternativa está disponível."
+      "Informação — indicar se a via é necessária para uma terapêutica imediata e qual alternativa está disponível.",
+      "Plano alternativo — explicitar que medicação ficou interrompida e quanto tempo pode ser adiada. Manter a criança monitorizada enquanto se decide estudo do acesso ou outra via. Não repetir tentativas de desobstrução para evitar comunicar uma falha."
     ],
     "precautions": [
       "Não esperar pelo fim de um ciclo de tentativas farmacológicas para comunicar uma complicação que já apresenta sinais de alarme."
@@ -3276,17 +3357,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "F-01",
@@ -3319,17 +3400,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "F-02",
@@ -3362,17 +3443,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "F-03",
@@ -3405,17 +3486,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "F-04",
@@ -3448,17 +3529,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "F-05",
@@ -3491,17 +3572,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "F-06",
@@ -3534,17 +3615,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "F-07",
@@ -3577,17 +3658,17 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   },
   {
     "id": "F-08",
@@ -3620,16 +3701,16 @@
       "CVC"
     ],
     "population": [
-      "Pediatria, com especial atenção à oncologia pediátrica"
+      "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
     "reviewedAt": null,
-    "version": "1.1.0",
-    "validation": "final-educativo",
+    "version": "1.2.0",
+    "validation": "pendente-de-revisao-clinica",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": true,
+    "publication": false,
     "clinicalApproval": null,
-    "reviewOnly": false
+    "reviewOnly": true
   }
 ]

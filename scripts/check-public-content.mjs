@@ -7,6 +7,8 @@ const forbidden=new RegExp('\\b'+blocked[0]+'\\b|'+blocked[0]+'porto|'+blocked[1
 const walk=p=>readdirSync(p,{withFileTypes:true}).flatMap(e=>excluded.has(e.name)?[]:e.isDirectory()?walk(join(p,e.name)):[join(p,e.name)]);
 export function auditRecord(item){
  if(!item.id||!item.title||!item.summary||!item.category||!Array.isArray(item.details)||!Array.isArray(item.references))throw Error('Incomplete content record');
+ if(item.details.length<3||!item.references.length||item.details.some(p=>typeof p!=='string'||!p.trim()))throw Error('Missing clinical content: '+item.id);
+ for(const ref of item.references)if(!/^https:\/\//.test(ref.url)||!ref.title||!ref.accessed)throw Error('Invalid scientific reference: '+item.id);
  if(item.reviewOnly===true){if(item.validation!=='pendente-de-revisao-clinica'||item.publication!==false)throw Error('Invalid review-only content');return;}
  if(item.validation==='final-educativo'&&item.publication===true){
   if(item.details.length<3||!/^\d+\.\d+\.\d+$/.test(item.version))throw Error('Incomplete educational record');
