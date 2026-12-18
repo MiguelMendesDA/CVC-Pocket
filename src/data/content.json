@@ -33,14 +33,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "A-02",
@@ -76,14 +80,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "A-03",
@@ -119,14 +127,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "A-04",
@@ -163,14 +175,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "A-05",
@@ -206,14 +222,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "A-06",
@@ -251,14 +271,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "A-07",
@@ -296,14 +320,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "A-08",
@@ -339,14 +367,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "A-09",
@@ -382,14 +414,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "A-10",
@@ -425,14 +461,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "A-11",
@@ -468,14 +508,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "A-12",
@@ -512,14 +556,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "B-01",
@@ -559,14 +607,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-13",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "B-02",
@@ -606,14 +658,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-13",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "B-03",
@@ -653,14 +709,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-13",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "B-04",
@@ -700,14 +760,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-13",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "B-05",
@@ -747,14 +811,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-13",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "B-06",
@@ -794,14 +862,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-13",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "B-07",
@@ -842,14 +914,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-13",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "B-08",
@@ -889,14 +965,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-13",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "B-09",
@@ -936,14 +1016,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-13",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "B-10",
@@ -983,14 +1067,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-13",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "B-11",
@@ -1030,14 +1118,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-13",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "B-12",
@@ -1077,14 +1169,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-13",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "B-13",
@@ -1124,14 +1220,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-13",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "B-14",
@@ -1171,14 +1271,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-13",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "B-15",
@@ -1218,14 +1322,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-13",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "B-16",
@@ -1265,14 +1373,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-13",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "B-17",
@@ -1307,14 +1419,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-13",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "B-18",
@@ -1349,14 +1465,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-13",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "B-19",
@@ -1396,14 +1516,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-13",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "B-20",
@@ -1443,14 +1567,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-13",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "B-21",
@@ -1480,14 +1608,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-13",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "B-22",
@@ -1517,14 +1649,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-13",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "B-23",
@@ -1564,14 +1700,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-13",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "B-24",
@@ -1611,14 +1751,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-13",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "B-25",
@@ -1658,14 +1802,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-13",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "B-26",
@@ -1705,14 +1853,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-13",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "B-27",
@@ -1752,14 +1904,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-13",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "C-01",
@@ -1801,14 +1957,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "C-02",
@@ -1845,14 +2005,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "C-03",
@@ -1894,14 +2058,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "C-04",
@@ -1933,14 +2101,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "C-05",
@@ -1976,14 +2148,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "C-06",
@@ -2019,14 +2195,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "C-07",
@@ -2062,14 +2242,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "C-08",
@@ -2106,14 +2290,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "C-09",
@@ -2154,14 +2342,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "C-10",
@@ -2197,14 +2389,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "C-11",
@@ -2246,14 +2442,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "C-12",
@@ -2285,14 +2485,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "D-01",
@@ -2331,14 +2535,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "D-02",
@@ -2381,14 +2589,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "D-03",
@@ -2426,14 +2638,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "D-04",
@@ -2471,14 +2687,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "D-05",
@@ -2516,14 +2736,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "D-06",
@@ -2561,14 +2785,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "D-07",
@@ -2611,14 +2839,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "D-08",
@@ -2656,14 +2888,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "D-09",
@@ -2702,14 +2938,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "D-10",
@@ -2747,14 +2987,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "D-11",
@@ -2797,14 +3041,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "D-12",
@@ -2842,14 +3090,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "D-13",
@@ -2887,14 +3139,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "D-14",
@@ -2932,14 +3188,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "E-01",
@@ -2978,14 +3238,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "E-02",
@@ -3021,14 +3285,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "E-03",
@@ -3061,14 +3329,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "E-04",
@@ -3104,14 +3376,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "E-05",
@@ -3147,14 +3423,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "E-06",
@@ -3186,14 +3466,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "E-07",
@@ -3229,14 +3513,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "E-08",
@@ -3273,14 +3561,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "E-09",
@@ -3316,14 +3608,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "E-10",
@@ -3360,14 +3656,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "F-01",
@@ -3403,14 +3703,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "F-02",
@@ -3446,14 +3750,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "F-03",
@@ -3489,14 +3797,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "F-04",
@@ -3532,14 +3844,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "F-05",
@@ -3575,14 +3891,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "F-06",
@@ -3618,14 +3938,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "F-07",
@@ -3661,14 +3985,18 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   },
   {
     "id": "F-08",
@@ -3704,13 +4032,17 @@
       "Crianças e adolescentes com doença oncológica; destinatários: enfermeiros de pediatria oncológica"
     ],
     "evidenceCheckedAt": "2026-12-01",
-    "reviewedAt": null,
+    "reviewedAt": "2026-12-18",
     "version": "1.2.0",
-    "validation": "pendente-de-revisao-clinica",
+    "validation": "revisto-clinicamente",
     "institutionalProtocol": true,
     "manufacturerInstructions": true,
-    "publication": false,
-    "clinicalApproval": null,
-    "reviewOnly": true
+    "publication": true,
+    "clinicalApproval": {
+      "reviewer": "Miguel Mendes",
+      "date": "2026-12-18",
+      "version": "1.2.0"
+    },
+    "reviewOnly": false
   }
 ]

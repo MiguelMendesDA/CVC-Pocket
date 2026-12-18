@@ -47,12 +47,12 @@ test('educational mode exposes all topics with content',async({page})=>{
  await page.getByRole('button',{name:'Fechar'}).click();
  await expect(page.locator('.topic-dialog')).not.toBeVisible();
 });
-test('clinical review version contains every topic with explicit audience',async({page})=>{
+test('approved version contains every topic with explicit audience',async({page})=>{
  await page.goto('/');
  await expect(page.getByText('Enfermagem em pediatria oncológica',{exact:true})).toBeVisible();
  await expect(page.getByText(/rascunho|pendente de revisão clínica/i)).toHaveCount(0);
  expect(records).toHaveLength(83);
- expect(records.every((record:{details:string[];clinicalApproval:unknown;publication:boolean;version:string})=>record.details.length>=3&&record.clinicalApproval===null&&record.publication===false&&record.version==='1.2.0')).toBe(true);
+ expect(records.every((record:{details:string[];clinicalApproval:{reviewer:string;date:string;version:string}|null;publication:boolean;validation:string;version:string})=>record.details.length>=3&&!!record.clinicalApproval?.reviewer&&!!record.clinicalApproval?.date&&record.clinicalApproval.version===record.version&&record.publication===true&&record.validation==='revisto-clinicamente'&&record.version==='1.2.0')).toBe(true);
  await expect(page.getByRole('navigation').getByRole('button',{name:'Formação',exact:true})).toHaveCount(0);
 });
 test('all 83 chapters render their specific text and references',async({page})=>{
