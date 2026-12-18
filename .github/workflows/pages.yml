@@ -1,19 +1,13 @@
 name: Publish CVC Pocket
 on:
   workflow_dispatch:
-    inputs:
-      authorized:
-        description: Explicit publication authorization
-        required: true
-        type: boolean
-        default: false
 permissions:
   contents: read
   pages: write
   id-token: write
 jobs:
   publish:
-    if: inputs.authorized && github.repository == 'MiguelMendesDA/CVC-Pocket'
+    if: github.repository == 'MiguelMendesDA/CVC-Pocket'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
