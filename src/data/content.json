@@ -268,8 +268,8 @@
     "details": [
       "Constituição — câmara subcutânea com septo de silicone ligado a um cateter. A câmara pode ser palpada, mas a sua aparência não confirma volume interno nem capacidade de injeção sob pressão.",
       "Preparação da punção — explicar o procedimento, planear analgesia e distração e retirar completamente resíduos de anestésico tópico antes da preparação antisséptica.",
-      "Utilização — aceder apenas com agulha não cortante adequada à profundidade da câmara, avaliar retorno e infusão e fixar a extensão. A agulha deve estar estável, sem compressão excessiva da pele.",
-      "Entre tratamentos — um reservatório despuncionado com pele cicatrizada não exige cobertura como um cateter externo. A pele sobre a bolsa continua a necessitar de observação para dor, inflamação, erosão ou edema.",
+      "Utilização — aceder apenas com agulha de Huber adequada à profundidade da câmara, avaliar retorno e infusão e fixar a extensão. A agulha deve estar estável, sem compressão excessiva da pele.",
+      "Entre tratamentos — um reservatório não puncionado com pele cicatrizada não exige cobertura como um cateter externo. A pele sobre a bolsa continua a necessitar de observação para dor, inflamação, erosão ou edema.",
       "Estrutura — uma câmara com septo puncionável liga-se ao cateter intravascular. Quando a pele está cicatrizada e não existe agulha, o dispositivo não apresenta uma conexão externa aberta.",
       "Acesso — a punção atravessa pele e septo com agulha não cortante. Exige localização da câmara, analgesia adequada, assepsia, estabilização e confirmação de função antes da administração.",
       "Vigilância — observar a pele sobre a câmara e o local da agulha. Edema, dor durante infusão, humidade ou perda de retorno podem indicar deslocação, extravasamento ou outra disfunção, mesmo sem alarme da bomba."
@@ -281,12 +281,12 @@
       {
         "title": "eviQ — Central venous access devices",
         "url": "https://www.eviq.org.au/clinical-resources/central-venous-access-devices-cvads/112-central-venous-access-devices",
-        "accessed": "2026-12-01"
+        "accessed": "2026-12-17"
       },
       {
         "title": "Starship — cuidados com acessos centrais na criança",
         "url": "https://starship.org.nz/guidelines/central-venous-catheter-cvc-care-for-an-infant-child-or-young-person/",
-        "accessed": "2026-12-01"
+        "accessed": "2026-12-17"
       }
     ],
     "catheterTypes": [
@@ -307,15 +307,15 @@
   },
   {
     "id": "A-08",
-    "title": "Agulhas não cortantes",
+    "title": "Agulhas de Huber",
     "category": "Conhecer os acessos",
-    "summary": "A agulha não cortante permite atravessar o septo sem remover um fragmento do material.",
+    "summary": "A agulha de Huber permite atravessar o septo sem remover um fragmento do material.",
     "details": [
       "Seleção — comprimento e calibre são decisões distintas. O comprimento deve permitir alcançar a base da câmara sem deixar instabilidade ou provocar compressão excessiva da pele. O calibre influencia fluxo e requisitos da terapêutica.",
       "Aplicação — preparar e purgar o conjunto, localizar o septo, puncionar com controlo e fixar a agulha. Uma agulha aparentemente bem posicionada continua a exigir avaliação da permeabilidade.",
       "Durante o uso — manter o ponto de punção observável e a extensão sem tração. Se surgir dor, edema ou fuga, parar a administração e esclarecer a causa antes de retomar.",
       "Escolha — verificar profundidade da câmara, calibre necessário, comprimento da agulha e compatibilidade com a pressão prevista. Agulha mais longa não é automaticamente mais segura.",
-      "Cuidados — não rodar ou corrigir a agulha enquanto está ligada. Se a ponta não estiver na câmara, a infusão pode lesar o tecido e o septo pode ser danificado."
+      "Cuidados — não rodar ou corrigir a agulha enquanto está adaptada. Se a ponta não estiver na câmara, a infusão pode lesar o tecido e o septo pode ser danificado."
     ],
     "precautions": [
       "Uma agulha comum pode lesar o septo. A designação “não cortante” também não demonstra compatibilidade com injeção de contraste sob pressão."
@@ -324,12 +324,12 @@
       {
         "title": "eviQ — Central venous access devices",
         "url": "https://www.eviq.org.au/clinical-resources/central-venous-access-devices-cvads/112-central-venous-access-devices",
-        "accessed": "2026-12-01"
+        "accessed": "2026-12-17"
       },
       {
         "title": "Starship — cuidados com acessos centrais na criança",
         "url": "https://starship.org.nz/guidelines/central-venous-catheter-cvc-care-for-an-infant-child-or-young-person/",
-        "accessed": "2026-12-01"
+        "accessed": "2026-12-17"
       }
     ],
     "catheterTypes": [
@@ -357,7 +357,7 @@
       "Estrutura — um cateter longo progride a partir de uma veia periférica até à circulação central. Um midline permanece periférico e não é equivalente a um PICC para a administração de soluções que exigem acesso central.",
       "Manutenção — observar a entrada cutânea, estabilizador, comprimento externo, braço e território venoso. O segmento externo pode sofrer tração durante vestir, brincar ou transferir a criança.",
       "Complicações — edema unilateral, dor, dificuldade de aspiração ou alteração do comprimento externo exigem avaliação de trombose, migração ou obstrução. Não atribuir toda a disfunção a um lúmen estreito.",
-      "Indicações — pode ser opção para tratamentos intermédios ou prolongados quando se pretende evitar um reservatório ou cirurgia torácica. A escolha depende do acesso periférico, duração e características da terapêutica.",
+      "Indicações — pode ser opção para tratamentos intermédios ou prolongados quando se pretende evitar um reservatório ou cirurgia. A escolha depende do acesso periférico, duração e características da terapêutica.",
       "Vigilância — medir o segmento externo, observar braço e penso, proteger da tração e avaliar risco de trombose. O retorno e a infusão devem ser avaliados antes de terapias de risco."
     ],
     "precautions": [
@@ -367,12 +367,12 @@
       {
         "title": "eviQ — Central venous access devices",
         "url": "https://www.eviq.org.au/clinical-resources/central-venous-access-devices-cvads/112-central-venous-access-devices",
-        "accessed": "2026-12-01"
+        "accessed": "2026-12-17"
       },
       {
         "title": "Starship — cuidados com acessos centrais na criança",
         "url": "https://starship.org.nz/guidelines/central-venous-catheter-cvc-care-for-an-infant-child-or-young-person/",
-        "accessed": "2026-12-01"
+        "accessed": "2026-12-17"
       }
     ],
     "catheterTypes": [
